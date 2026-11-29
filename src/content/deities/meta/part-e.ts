@@ -3,7 +3,11 @@ import type { DeityMeta } from "@/types/content";
 export const deklaMeta: DeityMeta = {
   slug: "dekla",
   name: "Dēkla",
-  altNames: { en: "Dekla", lt: "Dėkla", lv: "Dēkla" },
+  altNames: {
+    en: "Dekla",
+    lt: "Dėkla",
+    lv: "Dēkla",
+  },
   domain: "God",
   epithet: {
     en: "Guardian of the Cradle and Infant Luck",
@@ -18,9 +22,18 @@ export const deklaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(107, 156, 126, 0.26)",
   accent: "#9cc29b",
-  keywords: ["cradle", "fate", "newborn", "infant luck", "Kurzeme"],
+  keywords: [
+    "cradle",
+    "fate",
+    "newborn",
+    "infant luck",
+    "Kurzeme",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Cradle, Silk cloth, Spindle, Silver coin" }
+    {
+      label: "Sacred symbols",
+      detail: "Cradle, Silk cloth, Spindle, Silver coin",
+    },
   ],
   locations: [
     {
@@ -33,26 +46,45 @@ export const deklaMeta: DeityMeta = {
       aura: "moss",
       deity: "dekla",
       significance: "Midwives performed the post-natal pirtsāža sauna rite here, seeking Dēkla's blessing for the baby's cradle and long health.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Pattern-woven cradle ribbons", "Silver post-natal sauna coins"],
-  regionDetails: { en: "Latvia (Kurzeme, Western Vidzeme)", lt: "Latvija (Kuršas, Vakarų Vidžemė)", lv: "Latvija (Kurzeme, Rietumvidzeme)" },
-  tribe: { en: "Curonians, Latvians", lt: "Kuršiai, latviai", lv: "Kurši, latvieši" },
-  period: { en: "Ancient Oral Tradition (Latvju dainas)", lt: "Archajiška tautosaka (Latvju dainas)", lv: "Senatnē – Latvju dainas" },
+  materialLegacy: [
+    "Pattern-woven cradle ribbons",
+    "Silver post-natal sauna coins",
+  ],
+  regionDetails: {
+    en: "Latvia (Kurzeme, Western Vidzeme)",
+    lt: "Latvija (Kuršas, Vakarų Vidžemė)",
+    lv: "Latvija (Kurzeme, Rietumvidzeme)",
+  },
+  tribe: {
+    en: "Curonians, Latvians",
+    lt: "Kuršiai, latviai",
+    lv: "Kurši, latvieši",
+  },
+  period: {
+    en: "Ancient Oral Tradition (Latvju dainas)",
+    lt: "Archajiška tautosaka (Latvju dainas)",
+    lv: "Senatnē – Latvju dainas",
+  },
   references: [
     "Krišjānis Barons: Latvju dainas (1894–1915)",
     "Haralds Biezais: Die Hauptgöttinnen der alten Letten (Uppsala, 1955)",
     "Pēteris Šmits: Latviešu mitoloģija (Rīga, 1926)",
     "Visuotinė lietuvių enciklopedija: Dēkla (https://www.vle.lt/)",
-    "Latvijas Nacionālā enciklopēdija: Laima (https://enciklopedija.lv/skirklis/135948)"
+    "Latvijas Nacionālā enciklopēdija: Laima (https://enciklopedija.lv/skirklis/135948)",
   ],
 };
 
 export const kartaMeta: DeityMeta = {
   slug: "karta",
   name: "Kārta",
-  altNames: { en: "Karta", lt: "Karta", lv: "Kārta" },
+  altNames: {
+    en: "Karta",
+    lt: "Karta",
+    lv: "Kārta",
+  },
   domain: "God",
   epithet: {
     en: "Weaver of Life Strands and Duration",
@@ -67,9 +99,18 @@ export const kartaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(107, 156, 126, 0.26)",
   accent: "#9cc29b",
-  keywords: ["fate", "weaving", "life strand", "duration", "lot"],
+  keywords: [
+    "fate",
+    "weaving",
+    "life strand",
+    "duration",
+    "lot",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Warp beam, Spindle, Thread strand, Pillow" }
+    {
+      label: "Sacred symbols",
+      detail: "Warp beam, Spindle, Thread strand, Pillow",
+    },
   ],
   locations: [
     {
@@ -82,25 +123,44 @@ export const kartaMeta: DeityMeta = {
       aura: "amber",
       deity: "karta",
       significance: "Woven patterns created here reflected Kārta's life-strand decrees and protected households from sudden misfortune.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Warp-beam fate tokens", "Pattern-woven linen belts"],
-  regionDetails: { en: "Latvia (Kurzeme)", lt: "Latvija (Kuršas)", lv: "Latvija (Kurzeme)" },
-  tribe: { en: "Curonians, Latvians", lt: "Kuršiai, latviai", lv: "Kurši, latvieši" },
-  period: { en: "Ancient Oral Tradition (Latvju dainas)", lt: "Archajiška tautosaka (Latvju dainas)", lv: "Senatnē – Latvju dainas" },
+  materialLegacy: [
+    "Warp-beam fate tokens",
+    "Pattern-woven linen belts",
+  ],
+  regionDetails: {
+    en: "Latvia (Kurzeme)",
+    lt: "Latvija (Kuršas)",
+    lv: "Latvija (Kurzeme)",
+  },
+  tribe: {
+    en: "Curonians, Latvians",
+    lt: "Kuršiai, latviai",
+    lv: "Kurši, latvieši",
+  },
+  period: {
+    en: "Ancient Oral Tradition (Latvju dainas)",
+    lt: "Archajiška tautosaka (Latvju dainas)",
+    lv: "Senatnē – Latvju dainas",
+  },
   references: [
     "Krišjānis Barons: Latvju dainas (1894–1915)",
     "Haralds Biezais: Die Hauptgöttinnen der alten Letten (Uppsala, 1955)",
     "Pēteris Šmits: Latviešu mitoloģija (Rīga, 1926)",
-    "Visuotinė lietuvių enciklopedija: Kārta (https://www.vle.lt/)"
+    "Visuotinė lietuvių enciklopedija: Kārta (https://www.vle.lt/)",
   ],
 };
 
 export const cerklicingMeta: DeityMeta = {
   slug: "cerklicing",
   name: "Cerklicing",
-  altNames: { en: "Ceroklis", lt: "Ceroklis", lv: "Ceroklis" },
+  altNames: {
+    en: "Ceroklis",
+    lt: "Ceroklis",
+    lv: "Ceroklis",
+  },
   domain: "God",
   epithet: {
     en: "Latgalian Spirit of Agricultural Harvest and Kitchen Hearth",
@@ -115,9 +175,18 @@ export const cerklicingMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["agriculture", "kitchen hearth", "harvest", "Latgale", "offerings"],
+  keywords: [
+    "agriculture",
+    "kitchen hearth",
+    "harvest",
+    "Latgale",
+    "offerings",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Black rooster, Cooking pot, First morsel, Ale drop" }
+    {
+      label: "Sacred symbols",
+      detail: "Black rooster, Cooking pot, First morsel, Ale drop",
+    },
   ],
   locations: [
     {
@@ -130,25 +199,44 @@ export const cerklicingMeta: DeityMeta = {
       aura: "amber",
       deity: "cerklicing",
       significance: "The primary site where Joannes Stribingus observed black rooster sacrifices made to Ceroklis before communal harvest meals.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Sacrificial hearth spoons", "Iron cooking tripods"],
-  regionDetails: { en: "Latvia (Latgale / Rēzekne / Ludza)", lt: "Latvija (Latgala / Rėzeknė / Ludza)", lv: "Latvija (Latgale / Rēzekne / Ludza)" },
-  tribe: { en: "Latgalians, Latvians", lt: "Latgaliai, latviai", lv: "Latgaļi, latvieši" },
-  period: { en: "17th Century Records (1606 Stribingus, 1649 Einhorn)", lt: "XVII a. šaltiniai (1606 m. Stribingas, 1649 m. Einhornas)", lv: "17. gadsimta avoti (1606. g. Stribings, 1649. g. Einhorns)" },
+  materialLegacy: [
+    "Sacrificial hearth spoons",
+    "Iron cooking tripods",
+  ],
+  regionDetails: {
+    en: "Latvia (Latgale / Rēzekne / Ludza)",
+    lt: "Latvija (Latgala / Rėzeknė / Ludza)",
+    lv: "Latvija (Latgale / Rēzekne / Ludza)",
+  },
+  tribe: {
+    en: "Latgalians, Latvians",
+    lt: "Latgaliai, latviai",
+    lv: "Latgaļi, latvieši",
+  },
+  period: {
+    en: "17th Century Records (1606 Stribingus, 1649 Einhorn)",
+    lt: "XVII a. šaltiniai (1606 m. Stribingas, 1649 m. Einhornas)",
+    lv: "17. gadsimta avoti (1606. g. Stribings, 1649. g. Einhorns)",
+  },
   references: [
     "Joannes Stribingus: Relatio de initio et progressu missionis Livonicae (1606)",
     "Paul Einhorn: Historia Lettica (Dorpat, 1649)",
     "Pēteris Šmits: Latviešu mitoloģija (Rīga, 1926)",
-    "Haralds Biezais: Die Hauptgöttinnen der alten Letten (Uppsala, 1955)"
+    "Haralds Biezais: Die Hauptgöttinnen der alten Letten (Uppsala, 1955)",
   ],
 };
 
 export const puskaitisMeta: DeityMeta = {
   slug: "puskaitis",
   name: "Puškaitis",
-  altNames: { en: "Puschkaitis", lt: "Puškaitis", lv: "Puškaitis" },
+  altNames: {
+    en: "Puschkaitis, Puškaitis, Puschkayts, Puszkaitis",
+    lt: "Puškaitis, Puschkaitis, Svirno dievas",
+    lv: "Puškaitis, Puškaitss, Puschkayts, Zemes gars, Puschkaitis",
+  },
   domain: "God",
   epithet: {
     en: "Lord of the Earth and Subterranean Kaukai",
@@ -163,9 +251,41 @@ export const puskaitisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 148, 110, 0.24)",
   accent: "#9bb07a",
-  keywords: ["earth", "subterranean", "elderberry", "kaukai", "Prussia"],
+  keywords: [
+    "earth",
+    "subterranean",
+    "elderberry",
+    "kaukai",
+    "Prussia",
+    "Puschkaitis",
+    "Puškaitis",
+    "Old Prussia",
+    "Elder tree",
+    "Markopoles",
+    "Barzdukai",
+    "Fertility",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Elderberry bush, Stone altar, Beer bowl, Porridge dish" }
+    {
+      label: "Sacred symbols",
+      detail: "Elderberry bush, Stone altar, Beer bowl, Porridge dish",
+    },
+    {
+      label: "Dendrological sacred emblem",
+      detail: "Black elder tree (Sambucus nigra / bezds), Juniper bush (kadagys)",
+    },
+    {
+      label: "Ritual offerings",
+      detail: "Porridge bowl, beer pitcher, fresh bread, butter and cheese",
+    },
+    {
+      label: "Chthonic companions",
+      detail: "Kaukai (wealth-bringing hearth spirits), Markopoles (subterranean beings), Barzdukai (bearded earth dwarfs)",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Elder tree roots, clean granary tables, cellar sanctuaries",
+    },
   ],
   locations: [
     {
@@ -178,69 +298,70 @@ export const puskaitisMeta: DeityMeta = {
       aura: "moss",
       deity: "puskaitis",
       significance: "Prussian farmers left food under the elderberry branches here so Puškaitis would send his Kaukai to fill their granaries.",
-    }
+    },
+    {
+      id: "sambia-elder-tree-site",
+      name: "Sambian Elder Tree Sanctuary (Sambia Peninsula)",
+      coordinates: [54.92, 20.45],
+      region: "Old Prussia",
+      description: "An ancient sacred elder grove on the Sambia Peninsula where Prussian households placed nocturnal food tables for Puschkaitis and his spirit host.",
+      siteType: "\"World tree\" analog sites",
+      aura: "moss",
+      deity: "puskaitis",
+      significance: "Site of nocturnal feast offerings (vaišės) where bread, beer, and porridge were set out at elder roots to invite Kaukai blessings for the granary.",
+    },
   ],
   gallery: [],
-  materialLegacy: ["Carved stone elderberry altars", "Clay porridge bowls"],
-  regionDetails: { en: "Old Prussia (Sambia, Natangia, Sūduva)", lt: "Senovės Prūsija (Sembai, Natanga, Sūduva)", lv: "Senprūsija (Samba, Natanga, Sūduva)" },
-  tribe: { en: "Old Prussians, Yotvingians", lt: "Senovės prūsai, jotvingiai", lv: "Senprūši, jatvagi" },
-  period: { en: "16th-17th Century Records (1561 Sudovian Book, 1690 Praetorius)", lt: "XVI-XVII a. šaltiniai (1561 m. Sūduvių knygelė, 1690 m. Pretorijus)", lv: "16.-17. gs. avoti (1561. g. Sūduvu grāmata)" },
+  materialLegacy: [
+    "Carved stone elderberry altars",
+    "Clay porridge bowls",
+    "Sudauer Büchlein (c. 1520–1530) recording Puschkayts as earth lord dwelling under elder trees",
+    "Matthäus Praetorius's Deliciae Prussicae (1690) detailing nocturnal food offerings and the worship of elder and juniper trees",
+    "Jan Łasicki's De diis Samagitarum (1582) and Maciej Stryjkowski's 1582 chronicle accounts of Prussian-Lithuanian earth cults",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Sambia, Natangia, Sūduva); Sudovia, Nadruvia)",
+    lt: "Senovės Prūsija (Sembai, Natanga, Sūduva); Senoji Prūsija (Semba, Natangija, Nadruva)",
+    lv: "Senprūsija (Samba, Natanga, Sūduva); Senprūsija (Sambija, Natangija, Sūdava, Nadrava)",
+  },
+  tribe: {
+    en: "Old Prussians, Yotvingians; Old Prussians (Sambians, Natangians, Sudovians/Yotvingians)",
+    lt: "Senovės prūsai, jotvingiai; Prūsai (sambiai, natangai, sūduviai/jotvingiai)",
+    lv: "Senprūši, jatvagi; Prūši (sambieši, natangi, sudāvieši/jotvingi)",
+  },
+  period: {
+    en: "16th-17th Century Records (1561 Sudovian Book, 1690 Praetorius)",
+    lt: "XVI-XVII a. šaltiniai (1561 m. Sūduvių knygelė, 1690 m. Pretorijus)",
+    lv: "16.-17. gs. avoti (1561. g. Sūduvu grāmata)",
+  },
   references: [
     "Sudovian Book (Sudauer Büchlein, c. 1520–1561)",
     "Jan Łasicki: De Diis Samagitarum (1582; publ. 1615)",
     "Matthäus Praetorius: Deliciae Prussicae (ms. c. 1690)",
-    "Visuotinė lietuvių enciklopedija: Puškaitis (https://www.vle.lt/straipsnis/puskaitis/)"
+    "Visuotinė lietuvių enciklopedija: Puškaitis (https://www.vle.lt/straipsnis/puskaitis/)",
+    "Sudauer Büchlein / Sudovian Book (c. 1520–1530; ed. BRMŠ II, Vilnius, 2001)",
+    "Jan Malecki: Libellus de sacrificiis et idolatria veterum Borussorum (Königsberg, 1551)",
+    "Jan Łasicki: De diis Samagitarum caeterorumque Sarmatarum... (1582; publ. Basel 1615)",
+    "Lucas David: Preussische Chronik (1583; ed. E. Hennig, Königsberg 1812)",
+    "Jonas Bretkūnas: Chronicon Prussiae (1588)",
+    "Matthäus Praetorius: Deliciae Prussicae oder Preussische Schaubühne (c. 1690; ed. W. Pierson, Berlin 1871)",
+    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka i wszystkiej Rusi (Kraków, 1582)",
+    "Norbertas Vėlius: Chtoniškasis lietuvių mitologijos pasaulis (Vilnius: Vaga, 1987)",
+    "Vladimir Toporov: Prusskij jazyk: Slovar' (Moskva: Nauka, 1980)",
+    "Visuotinė lietuvių enciklopedija: Puškaitis (https://www.vle.lt/straipsnis/puskaitis-1/)",
   ],
-};
-
-export const andajusMeta: DeityMeta = {
-  slug: "andajus",
-  name: "Andajus",
-  altNames: { en: "Andajus / Andajas / Andojus", lt: "Andajus / Andajas / Andojus", lv: "Andajs / Andajus" },
-  domain: "God",
-  epithet: {
-    en: "Sacred Taboo Euphemism for the Supreme Sky God",
-    lt: "Šventasis tabu epitetas aukščiausiajam Dievui",
-    lv: "Svētais tabu epitets augstākajam Dievam",
+  keywordsByLang: {
+    Puschkaitis: {
+      en: "Puschkaitis",
+      lt: "Puškaitis",
+      lv: "Puškaitis",
+    },
+    "Puškaitis": {
+      en: "Puschkaitis",
+      lt: "Puškaitis",
+      lv: "Puškaitis",
+    },
   },
-  summary: {
-    en: "Andajus is the historical 13th-century sacred taboo epithet for Dievas recorded in the 1252 & 1258 Hypatian Codex and 1261 Malalas Chronicle as invoked by King Mindaugas and warrior elites. Etymologically derived from *an-deivas (the sky-god on high), it reflects Baltic sacred name-taboo rules.",
-    lt: "Andajus yra istorinis XIII a. šventasis tabu epitetas Dievui, užfiksuotas 1252 ir 1258 m. Hipato metraštyje bei 1261 m. Malalos kronikoje, kuomet jį šaukė karalius Mindaugas ir kariai. Etimologiškai kilęs iš *an-deivas (aukštybių Dievas).",
-    lv: "Andajs ir vēsturisks 13. gadsimta svētais tabu epitets Dievam, kas fiksēts 1252. un 1258. gada Hypatijas hronikā un 1261. g. Malalas hronikā. Etimoloģiski cēlies no *an-deivas.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(118, 138, 152, 0.2)",
-  accent: "#b3c0c9",
-  keywords: ["supreme god", "Mindaugas", "Hypatian codex", "Malalas chronicle", "taboo name", "Aukštaitija"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Sky vault, Royal scepter, High oak, Sacred fire" }
-  ],
-  locations: [
-    {
-      id: "voruta-mindaugas-castle",
-      name: "Vorūta Royal Sanctuary, Anykščiai",
-      coordinates: [55.52, 25.1],
-      region: "Lithuania",
-      description: "The historic hillfort site of King Mindaugas' Vorūta castle where secret oaths were sworn invoking Andajus.",
-      siteType: "Sacred hilltops",
-      aura: "sky",
-      deity: "andajus",
-      significance: "The 1252 Hypatian Codex records King Mindaugas making private sacrifices to Andajus before royal military campaigns.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: ["Royal silver bulla", "Sacred fire ashes"],
-  regionDetails: { en: "Lithuania (Aukštaitija, Mindaugas Realm)", lt: "Lietuva (Aukštaitija, Mindaugo valda)", lv: "Lietuva (Augštaitija, Mindauga valsts)" },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "13th Century (1252 Hypatian Codex, 1261 Malalas)", lt: "XIII a. (1252 m. Hipato metraštis, 1261 m. Malala)", lv: "13. gadsimts (1252. g. Hypatijas hronika, 1261. g. Malalas)" },
-  references: [
-    "Hypatian Chronicle (Ipat'evskaja Letopis', entries 1252, 1258)",
-    "John Malalas Chronicle (Slavonic translation, 1261)",
-    "Gintaras Beresnevičius: Lietuvių religija ir mitologija (Vilnius, 2004)",
-    "Dainius Razauskas: Andajas, Nunadievis (ir Perkūnas): dar viena interpretacija (Tautosakos darbai, 1999, t. 11 (18), p. 105–117)",
-    "Algirdas Julius Greimas: Apie dievus ir žmones (Chicago, 1979 / Vilnius, 1992)",
-    "Visuotinė lietuvių enciklopedija: Andajus (https://www.vle.lt/straipsnis/andajus/)"
-  ],
 };
 
 export const sumpurnisMeta: DeityMeta = {
@@ -280,7 +401,11 @@ export const sumpurnisMeta: DeityMeta = {
   ],
   symbols: [
     {
-      label: { en: "Sacred symbols", lt: "Šventie simboliai", lv: "Svētie simboli" },
+      label: {
+        en: "Sacred symbols",
+        lt: "Šventie simboliai",
+        lv: "Svētie simboli",
+      },
       detail: {
         en: "Dog snout, Leaf cloak, Long noble tail, Ash-filled reverse shoes, Enchanted belt, Iron claws (dzelzs nagi)",
         lt: "Šuns snukis, lapų apsiaustas, ilga uodega, pelenais pripildyti atvirkšti batai, užburtas diržas, geležiniai nagai",
@@ -294,21 +419,18 @@ export const sumpurnisMeta: DeityMeta = {
       name: "Džūkste–Pienava Folktale Landscape, Semigallia",
       coordinates: [56.79, 23.25],
       region: "Latvia",
-      description:
-        "District where Ansis Lerhis-Puškaitis recorded the long Kurbads cycle in which the hero fights a meadow-owning Sumpurnis and his guardian bird.",
+      description: "District where Ansis Lerhis-Puškaitis recorded the long Kurbads cycle in which the hero fights a meadow-owning Sumpurnis and his guardian bird.",
       siteType: "Legendary creation sites",
       aura: "moss",
       deity: "sumpurnis",
-      significance:
-        "Primary recorded narrative arena for Sumpurnis as a named antagonist; later etched by Rihards Zariņš as Kurbads un sumpurnis (1908–1911).",
+      significance: "Primary recorded narrative arena for Sumpurnis as a named antagonist; later etched by Rihards Zariņš as Kurbads un sumpurnis (1908–1911).",
     },
     {
       id: "vecpiebalga-atu327a",
       name: "Vecpiebalga, Vidzeme",
       coordinates: [57.06, 25.82],
       region: "Latvia",
-      description:
-        "Recording place of Cilvēku bērni pie sumpurņiem (ATU 327A): fattened girl, oven trick, ash-filled reverse shoes.",
+      description: "Recording place of Cilvēku bērni pie sumpurņiem (ATU 327A): fattened girl, oven trick, ash-filled reverse shoes.",
       siteType: "Legendary creation sites",
       aura: "moss",
       deity: "sumpurnis",
@@ -319,8 +441,7 @@ export const sumpurnisMeta: DeityMeta = {
       name: "Cesvaine, Vidzeme",
       coordinates: [56.97, 26.32],
       region: "Latvia",
-      description:
-        "Belief recording locus for Sumpurņu zeme: dog-snout people, bark-speech, and paired one-limbed runners who move like the wind.",
+      description: "Belief recording locus for Sumpurņu zeme: dog-snout people, bark-speech, and paired one-limbed runners who move like the wind.",
       siteType: "Legendary creation sites",
       aura: "mist",
       deity: "sumpurnis",
@@ -353,8 +474,7 @@ export const sumpurnisMeta: DeityMeta = {
       name: "Bauska District, Semigallia",
       coordinates: [56.41, 24.19],
       region: "Latvia",
-      description:
-        "Provenance for the sorcerer’s belt curse that turns people into sumpurņi or vilkači (LTT ~3902; G. Pols).",
+      description: "Provenance for the sorcerer’s belt curse that turns people into sumpurņi or vilkači (LTT ~3902; G. Pols).",
       siteType: "Legendary creation sites",
       aura: "amber",
       deity: "sumpurnis",
@@ -365,8 +485,7 @@ export const sumpurnisMeta: DeityMeta = {
       name: "Kronvalda Park Fountain Group, Riga",
       coordinates: [56.96, 24.11],
       region: "Latvia",
-      description:
-        "Site of Rihards Maurs's 1933 artificial-stone fountain sculptures Sumpurnis, Bārenīte, Mātesmeita — a modern fairy-tale monument, not a folk cult shrine.",
+      description: "Site of Rihards Maurs's 1933 artificial-stone fountain sculptures Sumpurnis, Bārenīte, Mātesmeita — a modern fairy-tale monument, not a folk cult shrine.",
       siteType: "Legendary creation sites",
       aura: "amber",
       deity: "sumpurnis",
@@ -441,7 +560,11 @@ export const sumpurnisMeta: DeityMeta = {
     lt: "Latvija (visame krašte; Vidžemė — Cesvainė, Gulbene, Vecpiebalga, Rauna, Salaca; Žiemgala — Bauskos diržas, Džūkste–Pienava; taip pat Nīgrandes leksika)",
     lv: "Latvija (visā teritorijā; Vidzeme — Cesvaine, Gulbene, Vecpiebalga, Rauna, Salaca; Zemgale — Bauskas josta, Džūkste–Pienava; arī Nīgrandes leksika)",
   },
-  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
   period: {
     en: "19th–early 20th c. oral tradition (Šmits beliefs & Lerhis-Puškaitis / Šmits tale collections)",
     lt: "XIX–XX a. pr. tautosaka (Šmito ticējumi ir Lerhio-Puškaičio / Šmito pasakos)",
@@ -463,7 +586,11 @@ export const sumpurnisMeta: DeityMeta = {
 export const vadatajsMeta: DeityMeta = {
   slug: "vadatajs",
   name: "Vadātājs",
-  altNames: { en: "Vadatajs", lt: "Vadātājas", lv: "Vadātājs" },
+  altNames: {
+    en: "Vadatajs",
+    lt: "Vadātājas",
+    lv: "Vadātājs",
+  },
   domain: "Creature",
   epithet: {
     en: "Disorienting Forest and Marsh Spirit",
@@ -478,9 +605,18 @@ export const vadatajsMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509024121564-13f14ac0b9b9?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(86, 102, 90, 0.3)",
   accent: "#8fa687",
-  keywords: ["disorientation", "marsh spirit", "bog", "forest ghost", "wandering"],
+  keywords: [
+    "disorientation",
+    "marsh spirit",
+    "bog",
+    "forest ghost",
+    "wandering",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Turned jacket, Circular track, Peat haze, Wisp of mist" }
+    {
+      label: "Sacred symbols",
+      detail: "Turned jacket, Circular track, Peat haze, Wisp of mist",
+    },
   ],
   locations: [
     {
@@ -493,72 +629,43 @@ export const vadatajsMeta: DeityMeta = {
       aura: "mist",
       deity: "vadatajs",
       significance: "Folk superstitions instructed lost travelers to stop at a bog pine, turn their coat inside out, and recite a counter-spell to break Vadātājs' spell.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Inverted wool coats", "Crossroads bread crusts"],
-  regionDetails: { en: "Latvia (Kurzeme, Vidzeme, Latgale)", lt: "Latvija (Kuršas, Vidžemė, Latgala)", lv: "Latvija (Kurzeme, Vidzeme, Latgale)" },
-  tribe: { en: "Latvians, Curonians", lt: "Latviai, kuršiai", lv: "Latvieši, kurši" },
-  period: { en: "Traditional Oral Legends (Latviešu tautas ticējumi)", lt: "Tautosakos sakmės ir ticējumi", lv: "Mutes folklora un ticējumi" },
+  materialLegacy: [
+    "Inverted wool coats",
+    "Crossroads bread crusts",
+  ],
+  regionDetails: {
+    en: "Latvia (Kurzeme, Vidzeme, Latgale)",
+    lt: "Latvija (Kuršas, Vidžemė, Latgala)",
+    lv: "Latvija (Kurzeme, Vidzeme, Latgale)",
+  },
+  tribe: {
+    en: "Latvians, Curonians",
+    lt: "Latviai, kuršiai",
+    lv: "Latvieši, kurši",
+  },
+  period: {
+    en: "Traditional Oral Legends (Latviešu tautas ticējumi)",
+    lt: "Tautosakos sakmės ir ticējumi",
+    lv: "Mutes folklora un ticējumi",
+  },
   references: [
     "Pēteris Šmits: Latviešu tautas ticējumi (4 vols, 1939–1941)",
     "Kārlis Straubergs: Latviešu tautas pasūtījumi un lūgšanas (1939)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/136733)"
-  ],
-};
-
-export const barzdukaiMeta: DeityMeta = {
-  slug: "barzdukai",
-  name: "Barzdukai",
-  altNames: { en: "Barstukai", lt: "Barzdukai", lv: "Barstuki" },
-  domain: "Creature",
-  epithet: {
-    en: "Bearded Earth Dwarves of the Elder Trees",
-    lt: "Barzdotie šeivamedžių žemės nykštukai",
-    lv: "Bārdainie plūškoka zemes rūķi",
-  },
-  summary: {
-    en: "Barzdukai (Barstukai) are Old Prussian and Lithuanian subterranean dwarves living beneath elderberry trees (sambucus). Serving the earth god Puškaitis, these bearded earth-wights secretly fill the granaries of industrious peasants.",
-    lt: "Barzdukai (Barstukai) yra senovės prūsų ir lietuvių požemio nykštukai, gyvenantys po šeivamedžiais. Tarnaudami žemės dievui Puškaičiui, šie barzdoti žemės padarai slapta pripildo darbščių ūkininkų klėtis.",
-    lv: "Barzdukai (Barstukai) ir senprūšu un lietuviešu pazemes rūķi, kas dzīvo zem plūškoka. Kalpojot zemes dievam Puškaitim, šie bārdainie zemes gari klusi piepilda strādīgu zemnieku klētis.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(118, 148, 110, 0.24)",
-  accent: "#9bb07a",
-  keywords: ["earth gnomes", "elderberry", "Puškaitis", "granary wealth", "Prussia"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Elderberry root, Grain sack, Porridge bowl, Beard" }
-  ],
-  locations: [
-    {
-      id: "suduva-elder-grove",
-      name: "Sūduva Elder Mound, Marijampolė",
-      coordinates: [54.55, 23.35],
-      region: "Lithuania",
-      description: "A sacred elderberry grove in Sūduva where stone altars were set up for nightly milk and bread offerings to the Barzdukai.",
-      siteType: "Field altars",
-      aura: "moss",
-      deity: "barzdukai",
-      significance: "First documented in the 1561 Sudovian Book as the subterranean helpers who brought harvest abundance to kind farmsteads.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: ["Clay milk bowls", "Elder-wood carved figurines"],
-  regionDetails: { en: "Lithuania (Sūduva, Suvalkija), Old Prussia", lt: "Lietuva (Sūduva, Suvalkija), Senovės Prūsija", lv: "Lietuva (Sūduva), Senprūsija" },
-  tribe: { en: "Yotvingians, Lithuanians, Old Prussians", lt: "Jotvingiai, lietuviai, prūsai", lv: "Jatvagi, lietuvieši, prūši" },
-  period: { en: "16th Century Records (1561 Sudovian Book, 1582 Łasicki)", lt: "XVI a. šaltiniai (1561 m. Sūduvių knygelė, 1582 m. Lasickis)", lv: "16. gadsimta avoti (1561. g. Sūduvu grāmata)" },
-  references: [
-    "Sudovian Book (Sudauer Büchlein, c. 1520–1561)",
-    "Jan Łasicki: De Diis Samagitarum (1582; publ. 1615)",
-    "Norbertas Vėlius: Mitinės būtybės: kaukai, aitvarai (Vilnius, 1977)",
-    "Visuotinė lietuvių enciklopedija: Barstukai (https://www.vle.lt/straipsnis/barstukai/)"
+    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/136733)",
   ],
 };
 
 export const lizdeikaMeta: DeityMeta = {
   slug: "lizdeika",
   name: "Lizdeika",
-  altNames: { en: "Lizdeika", lt: "Lizdeika", lv: "Lizdeika" },
+  altNames: {
+    en: "Lizdeika",
+    lt: "Lizdeika",
+    lv: "Lizdeika",
+  },
   domain: "Person",
   epithet: {
     en: "High Priest of Vilnius and Interpreter of the Iron Wolf",
@@ -573,9 +680,18 @@ export const lizdeikaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(216, 150, 70, 0.22)",
   accent: "#d6a74f",
-  keywords: ["high priest", "krivis", "iron wolf", "Gediminas", "Vilnius"],
+  keywords: [
+    "high priest",
+    "krivis",
+    "iron wolf",
+    "Gediminas",
+    "Vilnius",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Eagle nest, Iron wolf, Krivūlė staff, Flame" }
+    {
+      label: "Sacred symbols",
+      detail: "Eagle nest, Iron wolf, Krivūlė staff, Flame",
+    },
   ],
   locations: [
     {
@@ -588,25 +704,44 @@ export const lizdeikaMeta: DeityMeta = {
       aura: "amber",
       deity: "lizdeika",
       significance: "Site of the legendary prophecy that led to the founding of Vilnius as Grand Duchy capital in 1323.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Priestly curved staff (Krivūlė)", "Bronze eagle charm"],
-  regionDetails: { en: "Lithuania (Aukštaitija / Vilnius)", lt: "Lietuva (Aukštaitija / Vilnius)", lv: "Lietuva (Augštaitija / Viļņa)" },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "14th Century Context (Chronicle of Bychowiec & Stryjkowski 1582)", lt: "XIV a. kontekstas (Bychovco kronika, Strijkovskis 1582 m.)", lv: "14. gs. konteksts (Bihovcas hronika, Strijkovskis 1582)" },
+  materialLegacy: [
+    "Priestly curved staff (Krivūlė)",
+    "Bronze eagle charm",
+  ],
+  regionDetails: {
+    en: "Lithuania (Aukštaitija / Vilnius)",
+    lt: "Lietuva (Aukštaitija / Vilnius)",
+    lv: "Lietuva (Augštaitija / Viļņa)",
+  },
+  tribe: {
+    en: "Lithuanians",
+    lt: "Lietuviai",
+    lv: "Lietuvieši",
+  },
+  period: {
+    en: "14th Century Context (Chronicle of Bychowiec & Stryjkowski 1582)",
+    lt: "XIV a. kontekstas (Bychovco kronika, Strijkovskis 1582 m.)",
+    lv: "14. gs. konteksts (Bihovcas hronika, Strijkovskis 1582)",
+  },
   references: [
     "Chronicle of Bychowiec (Bychovco kronika, 16th c.)",
     "Maciej Stryjkowski: Kronika polska, litewska, żmódzka (1582)",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 2",
-    "Visuotinė lietuvių enciklopedija: Lizdeika (https://www.vle.lt/straipsnis/lizdeika/)"
+    "Visuotinė lietuvių enciklopedija: Lizdeika (https://www.vle.lt/straipsnis/lizdeika/)",
   ],
 };
 
 export const pajautaMeta: DeityMeta = {
   slug: "pajauta",
   name: "Pajauta",
-  altNames: { en: "Pajauta", lt: "Pajauta", lv: "Pajauta" },
+  altNames: {
+    en: "Pajauta",
+    lt: "Pajauta",
+    lv: "Pajauta",
+  },
   domain: "Person",
   epithet: {
     en: "Legendary Duchess of Kernavė",
@@ -621,9 +756,18 @@ export const pajautaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(228, 172, 84, 0.26)",
   accent: "#e3b45c",
-  keywords: ["duchess", "Kernavė", "Pajauta valley", "idol", "legend"],
+  keywords: [
+    "duchess",
+    "Kernavė",
+    "Pajauta valley",
+    "idol",
+    "legend",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Wooden idol, Valley river, Crown of flax, Linden branch" }
+    {
+      label: "Sacred symbols",
+      detail: "Wooden idol, Valley river, Crown of flax, Linden branch",
+    },
   ],
   locations: [
     {
@@ -636,25 +780,44 @@ export const pajautaMeta: DeityMeta = {
       aura: "moss",
       deity: "pajauta",
       significance: "Historic ritual site documented by 16th-century chroniclers where maidens left floral crowns to honor Duchess Pajauta.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Carved wooden memorial idols", "Linen dowry cloths"],
-  regionDetails: { en: "Lithuania (Kernavė / Aukštaitija)", lt: "Lietuva (Kernavė / Aukštaitija)", lv: "Lietuva (Ķernava / Augštaitija)" },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "Legendary Medieval Epoch (Chronicle of Bychowiec & Stryjkowski 1582)", lt: "Legendinis viduramžių laikotarpis (Bychovco kronika)", lv: "Leģendārais viduslaiku laikmets (Bihovcas hronika)" },
+  materialLegacy: [
+    "Carved wooden memorial idols",
+    "Linen dowry cloths",
+  ],
+  regionDetails: {
+    en: "Lithuania (Kernavė / Aukštaitija)",
+    lt: "Lietuva (Kernavė / Aukštaitija)",
+    lv: "Lietuva (Ķernava / Augštaitija)",
+  },
+  tribe: {
+    en: "Lithuanians",
+    lt: "Lietuviai",
+    lv: "Lietuvieši",
+  },
+  period: {
+    en: "Legendary Medieval Epoch (Chronicle of Bychowiec & Stryjkowski 1582)",
+    lt: "Legendinis viduramžių laikotarpis (Bychovco kronika)",
+    lv: "Leģendārais viduslaiku laikmets (Bihovcas hronika)",
+  },
   references: [
     "Chronicle of Bychowiec (Bychovco kronika, 16th c.)",
     "Maciej Stryjkowski: Kronika polska, litewska, żmódzka (1582)",
     "Kernavė Archaeological Reserve Archives",
-    "Visuotinė lietuvių enciklopedija: Pajauta (https://www.vle.lt/straipsnis/pajauta/)"
+    "Visuotinė lietuvių enciklopedija: Pajauta (https://www.vle.lt/straipsnis/pajauta/)",
   ],
 };
 
 export const sventaragisMeta: DeityMeta = {
   slug: "sventaragis",
   name: "Šventaragis",
-  altNames: { en: "Sventaragis", lt: "Šventaragis", lv: "Šventaragis" },
+  altNames: {
+    en: "Sventaragis",
+    lt: "Šventaragis",
+    lv: "Šventaragis",
+  },
   domain: "Person",
   epithet: {
     en: "Legendary Duke who Founded the Vilnius Cremation Valley",
@@ -669,9 +832,18 @@ export const sventaragisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["cremation valley", "Vilnius", "Šventaragis valley", "pyre", "ruler"],
+  keywords: [
+    "cremation valley",
+    "Vilnius",
+    "Šventaragis valley",
+    "pyre",
+    "ruler",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Cremation pyre, Horn, River confluence, Royal ash" }
+    {
+      label: "Sacred symbols",
+      detail: "Cremation pyre, Horn, River confluence, Royal ash",
+    },
   ],
   locations: [
     {
@@ -684,25 +856,44 @@ export const sventaragisMeta: DeityMeta = {
       aura: "amber",
       deity: "sventaragis",
       significance: "The central cremation sanctuary of pagan Lithuania established by Duke Šventaragis and recorded by 16th-century chroniclers.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Cremation urns", "Bronze belt fittings"],
-  regionDetails: { en: "Lithuania (Vilnius / Aukštaitija)", lt: "Lietuva (Vilnius / Aukštaitija)", lv: "Lietuva (Viļņa / Augštaitija)" },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "Legendary Pre-14th Century (Chronicle of Bychowiec & Stryjkowski)", lt: "Legendinis laikotarpis (Bychovco kronika, Strijkovskis)", lv: "Leģendārais laikmets (Bihovcas hronika, Strijkovskis)" },
+  materialLegacy: [
+    "Cremation urns",
+    "Bronze belt fittings",
+  ],
+  regionDetails: {
+    en: "Lithuania (Vilnius / Aukštaitija)",
+    lt: "Lietuva (Vilnius / Aukštaitija)",
+    lv: "Lietuva (Viļņa / Augštaitija)",
+  },
+  tribe: {
+    en: "Lithuanians",
+    lt: "Lietuviai",
+    lv: "Lietuvieši",
+  },
+  period: {
+    en: "Legendary Pre-14th Century (Chronicle of Bychowiec & Stryjkowski)",
+    lt: "Legendinis laikotarpis (Bychovco kronika, Strijkovskis)",
+    lv: "Leģendārais laikmets (Bihovcas hronika, Strijkovskis)",
+  },
   references: [
     "Chronicle of Bychowiec (Bychovco kronika, 16th c.)",
     "Maciej Stryjkowski: Kronika polska, litewska, żmódzka (1582)",
     "Vykintas Vaitkevičius: Senosios Lietuvos šventvietės (Vilnius, 2006)",
-    "Visuotinė lietuvių enciklopedija: Šventaragis (https://www.vle.lt/straipsnis/sventaragis/)"
+    "Visuotinė lietuvių enciklopedija: Šventaragis (https://www.vle.lt/straipsnis/sventaragis/)",
   ],
 };
 
 export const videvutisMeta: DeityMeta = {
   slug: "videvutis",
   name: "Videvutis",
-  altNames: { en: "Widowuto", lt: "Videvutis", lv: "Videvuts" },
+  altNames: {
+    en: "Widowuto",
+    lt: "Videvutis",
+    lv: "Videvuts",
+  },
   domain: "Person",
   epithet: {
     en: "Mythic King and Unifier of the Twelve Prussian Tribes",
@@ -717,9 +908,18 @@ export const videvutisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 138, 152, 0.2)",
   accent: "#b3c0c9",
-  keywords: ["Old Prussia", "Widowuto", "Romove", "king", "twelve tribes"],
+  keywords: [
+    "Old Prussia",
+    "Widowuto",
+    "Romove",
+    "king",
+    "twelve tribes",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Twelve-branch oak, Royal flag, Sacred flame, Horn" }
+    {
+      label: "Sacred symbols",
+      detail: "Twelve-branch oak, Royal flag, Sacred flame, Horn",
+    },
   ],
   locations: [
     {
@@ -732,25 +932,44 @@ export const videvutisMeta: DeityMeta = {
       aura: "amber",
       deity: "videvutis",
       significance: "Site of King Videvutis' legendary ritual self-immolation alongside High Priest Prutenis.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Prussian tribal law tablets", "Sacred oak charcoal"],
-  regionDetails: { en: "Old Prussia (Nadrovia, Sambia)", lt: "Senovės Prūsija (Nadruva, Semba)", lv: "Senprūsija (Nadrova, Samba)" },
-  tribe: { en: "Old Prussians", lt: "Senovės prūsai", lv: "Senprūši" },
-  period: { en: "16th Century Chronicle Record (Simon Grunau 1526)", lt: "XVI a. kronikos įrašas (Simonas Grunau 1526 m.)", lv: "16. gs. hronikas ieraksts (Sīmanis Grunavs 1526)" },
+  materialLegacy: [
+    "Prussian tribal law tablets",
+    "Sacred oak charcoal",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Nadrovia, Sambia)",
+    lt: "Senovės Prūsija (Nadruva, Semba)",
+    lv: "Senprūsija (Nadrova, Samba)",
+  },
+  tribe: {
+    en: "Old Prussians",
+    lt: "Senovės prūsai",
+    lv: "Senprūši",
+  },
+  period: {
+    en: "16th Century Chronicle Record (Simon Grunau 1526)",
+    lt: "XVI a. kronikos įrašas (Simonas Grunau 1526 m.)",
+    lv: "16. gs. hronikas ieraksts (Sīmanis Grunavs 1526)",
+  },
   references: [
     "Simon Grunau: Preussische Chronik (c. 1526)",
     "Lucas David: Preussische Chronik (1575)",
     "Wilhelm Mannhardt: Letto-Preussische Götterlehre (1936)",
-    "Visuotinė lietuvių enciklopedija: Videvutis (https://www.vle.lt/straipsnis/videvutis/)"
+    "Visuotinė lietuvių enciklopedija: Videvutis (https://www.vle.lt/straipsnis/videvutis/)",
   ],
 };
 
 export const prutenisMeta: DeityMeta = {
   slug: "prutenis",
   name: "Prutenis",
-  altNames: { en: "Brutenus", lt: "Prutenis", lv: "Prutenis" },
+  altNames: {
+    en: "Brutenus",
+    lt: "Prutenis",
+    lv: "Prutenis",
+  },
   domain: "Person",
   epithet: {
     en: "First High Priest of Romove and Brother of Videvutis",
@@ -765,9 +984,18 @@ export const prutenisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(216, 150, 70, 0.22)",
   accent: "#d6a74f",
-  keywords: ["high priest", "Romove", "Old Prussia", "Prutenis", "triad"],
+  keywords: [
+    "high priest",
+    "Romove",
+    "Old Prussia",
+    "Prutenis",
+    "triad",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Krivūlė staff, Triple oak, Sacred fire, White turban" }
+    {
+      label: "Sacred symbols",
+      detail: "Krivūlė staff, Triple oak, Sacred fire, White turban",
+    },
   ],
   locations: [
     {
@@ -780,25 +1008,44 @@ export const prutenisMeta: DeityMeta = {
       aura: "amber",
       deity: "prutenis",
       significance: "The foundation site of the Prussian priestly lineage (Kriviai) established by Prutenis.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Sacred oak fire tongs", "Krivūlė staff replicas"],
-  regionDetails: { en: "Old Prussia (Nadrovia)", lt: "Senovės Prūsija (Nadruva)", lv: "Senprūsija (Nadrova)" },
-  tribe: { en: "Old Prussians", lt: "Senovės prūsai", lv: "Senprūši" },
-  period: { en: "16th Century Chronicle Record (Simon Grunau 1526)", lt: "XVI a. kronikos įrašas (Simonas Grunau 1526 m.)", lv: "16. gs. hronikas ieraksts (Sīmanis Grunavs 1526)" },
+  materialLegacy: [
+    "Sacred oak fire tongs",
+    "Krivūlė staff replicas",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Nadrovia)",
+    lt: "Senovės Prūsija (Nadruva)",
+    lv: "Senprūsija (Nadrova)",
+  },
+  tribe: {
+    en: "Old Prussians",
+    lt: "Senovės prūsai",
+    lv: "Senprūši",
+  },
+  period: {
+    en: "16th Century Chronicle Record (Simon Grunau 1526)",
+    lt: "XVI a. kronikos įrašas (Simonas Grunau 1526 m.)",
+    lv: "16. gs. hronikas ieraksts (Sīmanis Grunavs 1526)",
+  },
   references: [
     "Simon Grunau: Preussische Chronik (c. 1526)",
     "Peter von Dusburg: Chronicon Terrae Prussiae (1326)",
     "Wilhelm Mannhardt: Letto-Preussische Götterlehre (1936)",
-    "Visuotinė lietuvių enciklopedija: Brutenis (https://www.vle.lt/straipsnis/brutenis/)"
+    "Visuotinė lietuvių enciklopedija: Brutenis (https://www.vle.lt/straipsnis/brutenis/)",
   ],
 };
 
 export const herkusMonteMeta: DeityMeta = {
   slug: "herkus-monte",
   name: "Herkus Monte",
-  altNames: { en: "Henricus Monte", lt: "Herkus Mantas", lv: "Herkus Mants" },
+  altNames: {
+    en: "Henricus Monte",
+    lt: "Herkus Mantas",
+    lv: "Herkus Mants",
+  },
   domain: "Person",
   epithet: {
     en: "Leader of the Great Prussian Insurrection (1260–1274)",
@@ -813,9 +1060,18 @@ export const herkusMonteMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["Herkus Mantas", "Prussian uprising", "Natangia", "Teutonic Order", "hero"],
+  keywords: [
+    "Herkus Mantas",
+    "Prussian uprising",
+    "Natangia",
+    "Teutonic Order",
+    "hero",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Prussian spear, War horn, Broken cross, Oak shield" }
+    {
+      label: "Sacred symbols",
+      detail: "Prussian spear, War horn, Broken cross, Oak shield",
+    },
   ],
   locations: [
     {
@@ -828,25 +1084,44 @@ export const herkusMonteMeta: DeityMeta = {
       aura: "amber",
       deity: "herkus-monte",
       significance: "Site of Herkus Monte's greatest military victory during the Great Prussian Insurrection.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Prussian iron spearheads", "Natangian warrior rings"],
-  regionDetails: { en: "Old Prussia (Natangia)", lt: "Senovės Prūsija (Natanga)", lv: "Senprūsija (Natanga)" },
-  tribe: { en: "Natangians, Old Prussians", lt: "Natangai, prūsai", lv: "Natangi, prūši" },
-  period: { en: "13th Century (1260–1274 Great Prussian Insurrection)", lt: "XIII a. (1260–1274 m. Didysis prūsų sukilimas)", lv: "13. gs. (1260–1274 Lielā prūšu sacelšanās)" },
+  materialLegacy: [
+    "Prussian iron spearheads",
+    "Natangian warrior rings",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Natangia)",
+    lt: "Senovės Prūsija (Natanga)",
+    lv: "Senprūsija (Natanga)",
+  },
+  tribe: {
+    en: "Natangians, Old Prussians",
+    lt: "Natangai, prūsai",
+    lv: "Natangi, prūši",
+  },
+  period: {
+    en: "13th Century (1260–1274 Great Prussian Insurrection)",
+    lt: "XIII a. (1260–1274 m. Didysis prūsų sukilimas)",
+    lv: "13. gs. (1260–1274 Lielā prūšu sacelšanās)",
+  },
   references: [
     "Peter von Dusburg: Chronicon Terrae Prussiae (1326)",
     "Livonian Rhymed Chronicle (late 13th c.)",
     "Stephen C. Rowell: Lithuania Ascending (Cambridge, 1994)",
-    "Visuotinė lietuvių enciklopedija: Herkus Mantas (https://www.vle.lt/straipsnis/herkus-mantas/)"
+    "Visuotinė lietuvių enciklopedija: Herkus Mantas (https://www.vle.lt/straipsnis/herkus-mantas/)",
   ],
 };
 
 export const spidolaMeta: DeityMeta = {
   slug: "spidola",
   name: "Spīdola",
-  altNames: { en: "Spidola", lt: "Spīdola", lv: "Spīdola" },
+  altNames: {
+    en: "Spidola",
+    lt: "Spīdola",
+    lv: "Spīdola",
+  },
   domain: "Person",
   epithet: {
     en: "Enchantress of the Night and Daughter of Burtnieks",
@@ -861,9 +1136,18 @@ export const spidolaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 138, 152, 0.2)",
   accent: "#b3c0c9",
-  keywords: ["witch", "enchantress", "Spīdola", "Burtnieks", "Rainis"],
+  keywords: [
+    "witch",
+    "enchantress",
+    "Spīdola",
+    "Burtnieks",
+    "Rainis",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Glowing eyes, Flying dragon, Amber crystal, Rune scroll" }
+    {
+      label: "Sacred symbols",
+      detail: "Glowing eyes, Flying dragon, Amber crystal, Rune scroll",
+    },
   ],
   locations: [
     {
@@ -876,24 +1160,43 @@ export const spidolaMeta: DeityMeta = {
       aura: "mist",
       deity: "spidola",
       significance: "Site where Lāčplēsis raised the sunken castle of wisdom with Spīdola's aid.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Amber crystal amulets", "Rune-engraved silver rings"],
-  regionDetails: { en: "Latvia (Vidzeme)", lt: "Latvija (Vidžemė)", lv: "Latvija (Vidzeme)" },
-  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
-  period: { en: "19th-20th Century Literary Tradition (Pumpurs 1888, Rainis 1905)", lt: "XIX-XX a. literatūros tradicija (Pumpurs, Rainis)", lv: "19.-20. gs. literatūras tradīcija (Pumpurs, Rainis)" },
+  materialLegacy: [
+    "Amber crystal amulets",
+    "Rune-engraved silver rings",
+  ],
+  regionDetails: {
+    en: "Latvia (Vidzeme)",
+    lt: "Latvija (Vidžemė)",
+    lv: "Latvija (Vidzeme)",
+  },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "19th-20th Century Literary Tradition (Pumpurs 1888, Rainis 1905)",
+    lt: "XIX-XX a. literatūros tradicija (Pumpurs, Rainis)",
+    lv: "19.-20. gs. literatūras tradīcija (Pumpurs, Rainis)",
+  },
   references: [
     "Pumpurs, Andrejs: Lāčplēsis (1888)",
     "Rainis, Jānis: Uguns un nakts (1905)",
-    "Latvijas Nacionālā enciklopēdija: Spīdola (https://enciklopedija.lv/skirklis/136745)"
+    "Latvijas Nacionālā enciklopēdija: Spīdola (https://enciklopedija.lv/skirklis/136745)",
   ],
 };
 
 export const kangarsMeta: DeityMeta = {
   slug: "kangars",
   name: "Kangars",
-  altNames: { en: "Kangars", lt: "Kangaras", lv: "Kangars" },
+  altNames: {
+    en: "Kangars",
+    lt: "Kangaras",
+    lv: "Kangars",
+  },
   domain: "Person",
   epithet: {
     en: "Traitor Priest of the Latvian Epic",
@@ -908,9 +1211,18 @@ export const kangarsMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509024121564-13f14ac0b9b9?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(86, 102, 90, 0.3)",
   accent: "#8fa687",
-  keywords: ["traitor", "Kangars", "treachery", "crusaders", "epic"],
+  keywords: [
+    "traitor",
+    "Kangars",
+    "treachery",
+    "crusaders",
+    "epic",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Broken staff, Silver pieces, Dark mantle" }
+    {
+      label: "Sacred symbols",
+      detail: "Broken staff, Silver pieces, Dark mantle",
+    },
   ],
   locations: [
     {
@@ -923,23 +1235,41 @@ export const kangarsMeta: DeityMeta = {
       aura: "mist",
       deity: "kangars",
       significance: "Geological esker ridge associated with Kangars' downfall in folk tradition.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Iron collar chains"],
-  regionDetails: { en: "Latvia (Vidzeme)", lt: "Latvija (Vidžemė)", lv: "Latvija (Vidzeme)" },
-  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
-  period: { en: "19th Century Epic (Andrejs Pumpurs 1888)", lt: "XIX a. epas (Andrejs Pumpurs 1888 m.)", lv: "19. gs. eposu tradīcija (Pumpurs 1888)" },
+  materialLegacy: [
+    "Iron collar chains",
+  ],
+  regionDetails: {
+    en: "Latvia (Vidzeme)",
+    lt: "Latvija (Vidžemė)",
+    lv: "Latvija (Vidzeme)",
+  },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "19th Century Epic (Andrejs Pumpurs 1888)",
+    lt: "XIX a. epas (Andrejs Pumpurs 1888 m.)",
+    lv: "19. gs. eposu tradīcija (Pumpurs 1888)",
+  },
   references: [
     "Pumpurs, Andrejs: Lāčplēsis (1888)",
-    "Latvijas Nacionālā enciklopēdija: Kangars (https://enciklopedija.lv)"
+    "Latvijas Nacionālā enciklopēdija: Kangars (https://enciklopedija.lv)",
   ],
 };
 
 export const kurbadsMeta: DeityMeta = {
   slug: "kurbads",
   name: "Kurbads",
-  altNames: { en: "Kurbads", lt: "Kurbadas", lv: "Kurbads" },
+  altNames: {
+    en: "Kurbads",
+    lt: "Kurbadas",
+    lv: "Kurbads",
+  },
   domain: "Person",
   epithet: {
     en: "Mare-Born Hero and Monster Slayer of Folktales",
@@ -954,9 +1284,19 @@ export const kurbadsMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["fairytale hero", "mare-born", "iron club", "Kurbads", "dragon-slayer", "Sumpurnis"],
+  keywords: [
+    "fairytale hero",
+    "mare-born",
+    "iron club",
+    "Kurbads",
+    "dragon-slayer",
+    "Sumpurnis",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Iron club, Mare hoof, Nine-headed dragon skull, Dog-throated Sumpurnis" }
+    {
+      label: "Sacred symbols",
+      detail: "Iron club, Mare hoof, Nine-headed dragon skull, Dog-throated Sumpurnis",
+    },
   ],
   locations: [
     {
@@ -969,24 +1309,42 @@ export const kurbadsMeta: DeityMeta = {
       aura: "amber",
       deity: "kurbads",
       significance: "Traditional site cited in Lerhis-Puškaitis' fairy tale collections.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Iron club amulets"],
-  regionDetails: { en: "Latvia (Vidzeme, Kurzeme)", lt: "Latvija (Vidžemė, Kuršas)", lv: "Latvija (Vidzeme, Kurzeme)" },
-  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
-  period: { en: "Traditional Folktale Codification (Ansis Lerhis-Puškaitis 1891)", lt: "Pasakų kodifikacija (Ansis Lerhis-Puškaitis 1891 m.)", lv: "Pasaku kodifikācija (Ansis Lerhis-Puškaitis 1891)" },
+  materialLegacy: [
+    "Iron club amulets",
+  ],
+  regionDetails: {
+    en: "Latvia (Vidzeme, Kurzeme)",
+    lt: "Latvija (Vidžemė, Kuršas)",
+    lv: "Latvija (Vidzeme, Kurzeme)",
+  },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "Traditional Folktale Codification (Ansis Lerhis-Puškaitis 1891)",
+    lt: "Pasakų kodifikacija (Ansis Lerhis-Puškaitis 1891 m.)",
+    lv: "Pasaku kodifikācija (Ansis Lerhis-Puškaitis 1891)",
+  },
   references: [
     "Lerhis-Puškaitis, Ansis: Latviešu tautas pasakas (7 vols, 1891–1903)",
     "Šmits, Pēteris: Latviešu pasakas un teikas (1925–1937)",
-    "Latvijas Nacionālā enciklopēdija: Kurbads (https://enciklopedija.lv)"
+    "Latvijas Nacionālā enciklopēdija: Kurbads (https://enciklopedija.lv)",
   ],
 };
 
 export const roseOfTuraidaMeta: DeityMeta = {
   slug: "rose-of-turaida",
   name: "Rose of Turaida",
-  altNames: { en: "Turaidas Roze", lt: "Turaidos Rožė", lv: "Turaidas Roze" },
+  altNames: {
+    en: "Turaidas Roze",
+    lt: "Turaidos Rožė",
+    lv: "Turaidas Roze",
+  },
   domain: "Person",
   epithet: {
     en: "Maija — Maiden of Inviolable Virtue and Eternal Fidelity",
@@ -1001,9 +1359,18 @@ export const roseOfTuraidaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(228, 172, 84, 0.26)",
   accent: "#e3b45c",
-  keywords: ["Turaida", "Maija", "Gutmanis cave", "fidelity", "legend"],
+  keywords: [
+    "Turaida",
+    "Maija",
+    "Gutmanis cave",
+    "fidelity",
+    "legend",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Red rose, Magic scarf, Gutmanis cave spring, Linden blossom" }
+    {
+      label: "Sacred symbols",
+      detail: "Red rose, Magic scarf, Gutmanis cave spring, Linden blossom",
+    },
   ],
   locations: [
     {
@@ -1016,25 +1383,44 @@ export const roseOfTuraidaMeta: DeityMeta = {
       aura: "moss",
       deity: "rose-of-turaida",
       significance: "Latvia's most famous romantic pilgrimage site where newlyweds leave flowers at Maija's grave.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Engraved scarf amulets", "Woven rose ribbons"],
-  regionDetails: { en: "Latvia (Vidzeme / Sigulda / Turaida)", lt: "Latvija (Vidžemė / Sigulda / Turaida)", lv: "Latvija (Vidzeme / Sigulda / Turaida)" },
-  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
-  period: { en: "17th Century Historical Event (1620 Court Record, Vidzeme)", lt: "XVII a. istorinis įvykis (1620 m. teismo protokolas)", lv: "17. gadsimta vēsturisks notikums (1620. g. tiesas protokols)" },
+  materialLegacy: [
+    "Engraved scarf amulets",
+    "Woven rose ribbons",
+  ],
+  regionDetails: {
+    en: "Latvia (Vidzeme / Sigulda / Turaida)",
+    lt: "Latvija (Vidžemė / Sigulda / Turaida)",
+    lv: "Latvija (Vidzeme / Sigulda / Turaida)",
+  },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "17th Century Historical Event (1620 Court Record, Vidzeme)",
+    lt: "XVII a. istorinis įvykis (1620 m. teismo protokolas)",
+    lv: "17. gadsimta vēsturisks notikums (1620. g. tiesas protokols)",
+  },
   references: [
     "Magnus von Wolffeldt: Turaidas Rozes tiesas protokoli (1620; publ. 1848)",
     "Adalbert Cammerer: Die Jungfrau von Treiden (1820)",
     "Latvijas Nacionālā enciklopēdija: Turaidas Roze (https://enciklopedija.lv/skirklis/136746)",
-    "Visuotinė lietuvių enciklopedija: Turaidos Rožė (https://www.vle.lt)"
+    "Visuotinė lietuvių enciklopedija: Turaidos Rožė (https://www.vle.lt)",
   ],
 };
 
 export const namejsMeta: DeityMeta = {
   slug: "namejs",
   name: "Namejs",
-  altNames: { en: "Nameisis", lt: "Nameisis", lv: "Namejs" },
+  altNames: {
+    en: "Nameisis",
+    lt: "Nameisis",
+    lv: "Namejs",
+  },
   domain: "Person",
   epithet: {
     en: "Duke of Semigallia and Leader of Freedom Fighters",
@@ -1049,9 +1435,18 @@ export const namejsMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["Namejs", "Semigallia", "Traidenis", "Nameja gredzens", "freedom"],
+  keywords: [
+    "Namejs",
+    "Semigallia",
+    "Traidenis",
+    "Nameja gredzens",
+    "freedom",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Braided silver ring, Semigallian shield, War battleaxe" }
+    {
+      label: "Sacred symbols",
+      detail: "Braided silver ring, Semigallian shield, War battleaxe",
+    },
   ],
   locations: [
     {
@@ -1064,73 +1459,44 @@ export const namejsMeta: DeityMeta = {
       aura: "amber",
       deity: "namejs",
       significance: "The central stronghold of Semigallian freedom under Duke Namejs.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Braided silver Namejs rings", "Semigallian bronze fibulae"],
-  regionDetails: { en: "Latvia (Semigallia / Zemgale)", lt: "Latvija (Žiemgala)", lv: "Latvija (Zemgale)" },
-  tribe: { en: "Semigallians, Lithuanians", lt: "Žiemgaliai, lietuviai", lv: "Zemgaļi, lietuvieši" },
-  period: { en: "13th Century Historical Records (Livonian Rhymed Chronicle 1279–1281)", lt: "XIII a. istoriniai šaltiniai (Eiliuotoji Livonijos kronika)", lv: "13. gs. vēsturiskie avoti (Atskaņu hronika)" },
+  materialLegacy: [
+    "Braided silver Namejs rings",
+    "Semigallian bronze fibulae",
+  ],
+  regionDetails: {
+    en: "Latvia (Semigallia / Zemgale)",
+    lt: "Latvija (Žiemgala)",
+    lv: "Latvija (Zemgale)",
+  },
+  tribe: {
+    en: "Semigallians, Lithuanians",
+    lt: "Žiemgaliai, lietuviai",
+    lv: "Zemgaļi, lietuvieši",
+  },
+  period: {
+    en: "13th Century Historical Records (Livonian Rhymed Chronicle 1279–1281)",
+    lt: "XIII a. istoriniai šaltiniai (Eiliuotoji Livonijos kronika)",
+    lv: "13. gs. vēsturiskie avoti (Atskaņu hronika)",
+  },
   references: [
     "Livonian Rhymed Chronicle (Atskaņu hronika, late 13th c.)",
     "Biļķins, Vilis: Zemgaļu brīvības cīņas (1960)",
     "Latvijas Nacionālā enciklopēdija: Namejs (https://enciklopedija.lv/skirklis/136747)",
-    "Visuotinė lietuvių enciklopedija: Nameisis (https://www.vle.lt/straipsnis/nameisis/)"
-  ],
-};
-
-export const curcheMeta: DeityMeta = {
-  slug: "curche",
-  name: "Curche",
-  altNames: { en: "Kurke / Curcho", lt: "Kurka / Kurkė", lv: "Kurķis" },
-  domain: "God",
-  epithet: {
-    en: "Oldest Documented Prussian Harvest and Idol Deity (1249)",
-    lt: "Seniausias dokumentuotas prūsų derliaus ir stabo dievas (1249 m.)",
-    lv: "Visvecākais dokumentētais prūšu ražas dievs (1249)",
-  },
-  summary: {
-    en: "Curche (Curcho / Kurke) is the earliest historically documented Old Prussian deity, explicitly recorded in the February 7, 1249 Treaty of Christburg (*Treaty of Dzierzgoń*). The Teutonic Order forced converted Prussians to destroy their annual straw-and-grain idol of Curche.",
-    lt: "Curche (Kurka) yra pati seniausia istorinėje dokumentacijoje užfiksuota prūsų dievybė, paminėta 1249 m. vasario 7 d. Christburgo sutartyje.",
-    lv: "Curche (Kurķis) ir pati vecākā vēsturiski dokumentētā senprūšu dievība, kas minēta 1249. gada Kristburgas miera līgumā.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(210, 126, 66, 0.26)",
-  accent: "#d78d52",
-  keywords: ["1249 treaty", "Christburg", "straw idol", "harvest", "Prussia"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Straw grain idol, First sheaf, Harvest bowl, Fire ash" }
-  ],
-  locations: [
-    {
-      id: "christburg-treaty-field",
-      name: "Christburg Harvest Ground, Pomesania",
-      coordinates: [53.92, 19.35],
-      region: "Old Prussia",
-      description: "The historic Pomesanian field where the 1249 Treaty of Christburg forced Prussian clans to renounce the straw idol of Curche.",
-      siteType: "Field altars",
-      aura: "amber",
-      deity: "curche",
-      significance: "Site of the earliest written record of a Baltic deity idol in medieval treaties.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: ["Woven straw harvest idols"],
-  regionDetails: { en: "Old Prussia (Pomesania, Pogesania, Warmia)", lt: "Senovės Prūsija (Pamedė, Pagudė, Varmė)", lv: "Senprūsija (Pamedija, Pogedija, Vārmija)" },
-  tribe: { en: "Pomesanians, Old Prussians", lt: "Pamedėnai, prūsai", lv: "Pamedieši, prūši" },
-  period: { en: "13th Century Document (1249 Treaty of Christburg)", lt: "XIII a. dokumentas (1249 m. Christburgo sutartis)", lv: "13. gs. dokuments (1249. g. Kristburgas līgums)" },
-  references: [
-    "Treaty of Christburg (Vertrag von Christburg, Feb 7, 1249)",
-    "Peter von Dusburg: Chronicon Terrae Prussiae (1326)",
-    "Rowell, Stephen C.: Lithuania Ascending (Cambridge, 1994)",
-    "Visuotinė lietuvių enciklopedija: Kurka (https://www.vle.lt/straipsnis/kurka/)"
+    "Visuotinė lietuvių enciklopedija: Nameisis (https://www.vle.lt/straipsnis/nameisis/)",
   ],
 };
 
 export const markopolesMeta: DeityMeta = {
   slug: "markopoles",
   name: "Markopoles",
-  altNames: { en: "Marcopoles", lt: "Markopoliai", lv: "Markopoles" },
+  altNames: {
+    en: "Marcopoles",
+    lt: "Markopoliai",
+    lv: "Markopoles",
+  },
   domain: "Creature",
   epithet: {
     en: "Noble Subterranean Earth Spirits of Old Prussia",
@@ -1145,9 +1511,18 @@ export const markopolesMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 148, 110, 0.24)",
   accent: "#9bb07a",
-  keywords: ["earth spirit", "subterranean", "Old Prussia", "Praetorius 1690", "stones"],
+  keywords: [
+    "earth spirit",
+    "subterranean",
+    "Old Prussia",
+    "Praetorius 1690",
+    "stones",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Field stone, Underground silver, Earth root, Milk bowl" }
+    {
+      label: "Sacred symbols",
+      detail: "Field stone, Underground silver, Earth root, Milk bowl",
+    },
   ],
   locations: [
     {
@@ -1160,24 +1535,42 @@ export const markopolesMeta: DeityMeta = {
       aura: "moss",
       deity: "markopoles",
       significance: "Traditional ritual stone site recorded by Matthäus Praetorius in 1690.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Carved stone offering dishes"],
-  regionDetails: { en: "Old Prussia (Sambia, Nadrovia)", lt: "Senovės Prūsija (Semba, Nadruva)", lv: "Senprūsija (Samba, Nadrova)" },
-  tribe: { en: "Old Prussians", lt: "Senovės prūsai", lv: "Senprūši" },
-  period: { en: "17th Century Record (Matthäus Praetorius c. 1690)", lt: "XVII a. šaltinis (Matthäus Praetorius 1690 m.)", lv: "17. gs. avots (Matthäus Praetorius 1690)" },
+  materialLegacy: [
+    "Carved stone offering dishes",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Sambia, Nadrovia)",
+    lt: "Senovės Prūsija (Semba, Nadruva)",
+    lv: "Senprūsija (Samba, Nadrova)",
+  },
+  tribe: {
+    en: "Old Prussians",
+    lt: "Senovės prūsai",
+    lv: "Senprūši",
+  },
+  period: {
+    en: "17th Century Record (Matthäus Praetorius c. 1690)",
+    lt: "XVII a. šaltinis (Matthäus Praetorius 1690 m.)",
+    lv: "17. gs. avots (Matthäus Praetorius 1690)",
+  },
   references: [
     "Matthäus Praetorius: Deliciae Prussicae (ms. c. 1690)",
     "Wilhelm Mannhardt: Letto-Preussische Götterlehre (1936)",
-    "Visuotinė lietuvių enciklopedija: Markopoles (https://www.vle.lt)"
+    "Visuotinė lietuvių enciklopedija: Markopoles (https://www.vle.lt)",
   ],
 };
 
 export const smokMeta: DeityMeta = {
   slug: "smok",
   name: "Smok",
-  altNames: { en: "Smok / Zmey", lt: "Smakas", lv: "Smoks" },
+  altNames: {
+    en: "Smok / Zmey",
+    lt: "Smakas",
+    lv: "Smoks",
+  },
   domain: "Creature",
   epithet: {
     en: "Old Prussian Lake and Swamp Serpent Dragon",
@@ -1192,9 +1585,18 @@ export const smokMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509024121564-13f14ac0b9b9?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(86, 102, 90, 0.3)",
   accent: "#8fa687",
-  keywords: ["serpent", "dragon", "lake monster", "Smok", "Old Prussia"],
+  keywords: [
+    "serpent",
+    "dragon",
+    "lake monster",
+    "Smok",
+    "Old Prussia",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Serpent scale, Bog water, Gold hoard, Marsh reed" }
+    {
+      label: "Sacred symbols",
+      detail: "Serpent scale, Bog water, Gold hoard, Marsh reed",
+    },
   ],
   locations: [
     {
@@ -1207,24 +1609,42 @@ export const smokMeta: DeityMeta = {
       aura: "mist",
       deity: "smok",
       significance: "Traditional marsh lake associated with lake-dragon offerings in 17th-century Prussian accounts.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Serpent-coiled bronze rings"],
-  regionDetails: { en: "Old Prussia (Pomesania, Pogesania)", lt: "Senovės Prūsija (Pamedė, Pagudė)", lv: "Senprūsija (Pamedija, Pogedija)" },
-  tribe: { en: "Old Prussians", lt: "Senovės prūsai", lv: "Senprūši" },
-  period: { en: "17th Century Record (Matthäus Praetorius c. 1690)", lt: "XVII a. šaltinis (Matthäus Praetorius 1690 m.)", lv: "17. gs. avots (Matthäus Praetorius 1690)" },
+  materialLegacy: [
+    "Serpent-coiled bronze rings",
+  ],
+  regionDetails: {
+    en: "Old Prussia (Pomesania, Pogesania)",
+    lt: "Senovės Prūsija (Pamedė, Pagudė)",
+    lv: "Senprūsija (Pamedija, Pogedija)",
+  },
+  tribe: {
+    en: "Old Prussians",
+    lt: "Senovės prūsai",
+    lv: "Senprūši",
+  },
+  period: {
+    en: "17th Century Record (Matthäus Praetorius c. 1690)",
+    lt: "XVII a. šaltinis (Matthäus Praetorius 1690 m.)",
+    lv: "17. gs. avots (Matthäus Praetorius 1690)",
+  },
   references: [
     "Matthäus Praetorius: Deliciae Prussicae (ms. c. 1690)",
     "Toporov, Vladimir: Prusskij Jazyk (1975–1990)",
-    "Visuotinė lietuvių enciklopedija: Smakas (https://www.vle.lt)"
+    "Visuotinė lietuvių enciklopedija: Smakas (https://www.vle.lt)",
   ],
 };
 
 export const velesMeta: DeityMeta = {
   slug: "veles",
   name: "Vėlės",
-  altNames: { en: "Vėlės / Veļi", lt: "Vėlės", lv: "Veļi" },
+  altNames: {
+    en: "Vėlės / Veļi",
+    lt: "Vėlės",
+    lv: "Veļi",
+  },
   domain: "Creature",
   epithet: {
     en: "Ancestral Shades and Departed Souls of the Baltic World",
@@ -1239,9 +1659,18 @@ export const velesMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 138, 152, 0.2)",
   accent: "#b3c0c9",
-  keywords: ["ancestors", "Vėlinės", "Veļu laiks", "shades", "souls"],
+  keywords: [
+    "ancestors",
+    "Vėlinės",
+    "Veļu laiks",
+    "shades",
+    "souls",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Wax candle, Linen towel, Warm sauna bench, Porridge bowl" }
+    {
+      label: "Sacred symbols",
+      detail: "Wax candle, Linen towel, Warm sauna bench, Porridge bowl",
+    },
   ],
   locations: [
     {
@@ -1254,25 +1683,44 @@ export const velesMeta: DeityMeta = {
       aura: "mist",
       deity: "veles",
       significance: "Central Baltic ancestral soul-gathering hillfort site.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Clay Vėlinės oil lamps", "Woven commemorative towels"],
-  regionDetails: { en: "Lithuania, Latvia, Old Prussia", lt: "Lietuva, Latvija, Senovės Prūsija", lv: "Lietuva, Latvija, Senprūsija" },
-  tribe: { en: "All Baltic tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
-  period: { en: "Archaic Tradition to Present Day", lt: "Archajiška tradicija iki šių dienų", lv: "Arhaiska tradīcija līdz mūsdienām" },
+  materialLegacy: [
+    "Clay Vėlinės oil lamps",
+    "Woven commemorative towels",
+  ],
+  regionDetails: {
+    en: "Lithuania, Latvia, Old Prussia",
+    lt: "Lietuva, Latvija, Senovės Prūsija",
+    lv: "Lietuva, Latvija, Senprūsija",
+  },
+  tribe: {
+    en: "All Baltic tribes",
+    lt: "Visos baltų gentys",
+    lv: "Visas baltu ciltis",
+  },
+  period: {
+    en: "Archaic Tradition to Present Day",
+    lt: "Archajiška tradicija iki šių dienų",
+    lv: "Arhaiska tradīcija līdz mūsdienām",
+  },
   references: [
     "Norbertas Vėlius: Senovės baltų pasaulėžiūra (1983)",
     "Pēteris Šmits: Latviešu mitoloģija (1926)",
     "Visuotinė lietuvių enciklopedija: Vėlės (https://www.vle.lt/straipsnis/veles/)",
-    "Latvijas Nacionālā enciklopēdija: Veļi (https://enciklopedija.lv/skirklis/136749)"
+    "Latvijas Nacionālā enciklopēdija: Veļi (https://enciklopedija.lv/skirklis/136749)",
   ],
 };
 
 export const milzinaiMeta: DeityMeta = {
   slug: "milzinai",
   name: "Milžinai",
-  altNames: { en: "Giants", lt: "Milžinai", lv: "Milži" },
+  altNames: {
+    en: "Giants",
+    lt: "Milžinai",
+    lv: "Milži",
+  },
   domain: "Creature",
   epithet: {
     en: "Ancient Primordial Giants who Molded Baltic Hillforts and Rivers",
@@ -1287,9 +1735,18 @@ export const milzinaiMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(210, 126, 66, 0.26)",
   accent: "#d78d52",
-  keywords: ["giants", "hillforts", "landscape creation", "Milžinai", "geography"],
+  keywords: [
+    "giants",
+    "hillforts",
+    "landscape creation",
+    "Milžinai",
+    "geography",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Hillfort mound, Giant shoe, Boulder stone, Plowshare" }
+    {
+      label: "Sacred symbols",
+      detail: "Hillfort mound, Giant shoe, Boulder stone, Plowshare",
+    },
   ],
   locations: [
     {
@@ -1302,24 +1759,42 @@ export const milzinaiMeta: DeityMeta = {
       aura: "amber",
       deity: "milzinai",
       significance: "Famous Samogitian hillfort site created by mythic giants in popular folklore.",
-    }
+    },
   ],
   gallery: [],
-  materialLegacy: ["Giant boulder altars"],
-  regionDetails: { en: "Lithuania, Latvia", lt: "Lietuva, Latvija", lv: "Lietuva, Latvija" },
-  tribe: { en: "All Baltic tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
-  period: { en: "Primordial Mythic Era (Folklore collections)", lt: "Pirmapradis mitinis laikotarpis (Tautosakos rinkiniai)", lv: "Pirmatnējais mitiskais laikmets" },
+  materialLegacy: [
+    "Giant boulder altars",
+  ],
+  regionDetails: {
+    en: "Lithuania, Latvia",
+    lt: "Lietuva, Latvija",
+    lv: "Lietuva, Latvija",
+  },
+  tribe: {
+    en: "All Baltic tribes",
+    lt: "Visos baltų gentys",
+    lv: "Visas baltu ciltis",
+  },
+  period: {
+    en: "Primordial Mythic Era (Folklore collections)",
+    lt: "Pirmapradis mitinis laikotarpis (Tautosakos rinkiniai)",
+    lv: "Pirmatnējais mitiskais laikmets",
+  },
   references: [
     "Norbertas Vėlius: Senovės baltų pasaulėžiūra (1983)",
     "Pēteris Šmits: Latviešu pasakas un teikas (1925–1937)",
-    "Visuotinė lietuvių enciklopedija: Milžinai (https://www.vle.lt/straipsnis/milzinai/)"
+    "Visuotinė lietuvių enciklopedija: Milžinai (https://www.vle.lt/straipsnis/milzinai/)",
   ],
 };
 
 export const kaukasMeta: DeityMeta = {
   slug: "kaukas",
   name: "Kaukas",
-  altNames: { en: "Kaukai", lt: "Kaukas", lv: "Kaukas" },
+  altNames: {
+    en: "Kaukai, Barstukai, Barzdukai",
+    lt: "Kaukas, Kaukai, Barzdukai",
+    lv: "Kaukas, Kauki, Kaukai, Barstuki, Barzdukai",
+  },
   domain: "Creature",
   epithet: {
     en: "Household Earth Dwarf and Wealth-Bringing Wight",
@@ -1334,9 +1809,32 @@ export const kaukasMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(118, 148, 110, 0.24)",
   accent: "#9bb07a",
-  keywords: ["Kaukas", "household spirit", "gnome", "Mažvydas 1547", "granary"],
+  keywords: [
+    "Kaukas",
+    "household spirit",
+    "gnome",
+    "Mažvydas 1547",
+    "granary",
+    "Kaukai",
+    "Kauki",
+    "Barzdukai",
+    "Barstuki",
+    "Underground",
+    "Farm help",
+    "Prosperity",
+    "Dwarves",
+    "Elder tree",
+    "earth gnomes",
+    "elderberry",
+    "Puškaitis",
+    "granary wealth",
+    "Prussia",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Linen shirt, Milk bowl, Grain sheaf, Hearth threshold" }
+    {
+      label: "Sacred symbols",
+      detail: "Linen shirt, Milk bowl, Grain sheaf, Hearth threshold",
+    },
   ],
   locations: [
     {
@@ -1349,75 +1847,82 @@ export const kaukasMeta: DeityMeta = {
       aura: "moss",
       deity: "kaukas",
       significance: "Site of 16th-century household offerings to Kaukai documented by Martynas Mažvydas.",
-    }
+    },
+    {
+      id: "lithuania-elder-threshold",
+      name: "Lithuanian Elder-Tree Threshold",
+      coordinates: [55.5, 24],
+      region: "Lithuania",
+      description: "The root hollow beneath the elder tree at the farmstead threshold, regarded as the underground home of the Kaukai household spirits.",
+      siteType: "Household ritual sites",
+      aura: "green",
+      deity: "kaukas",
+      significance: "Each evening, small bowls of milk and porridge were left under the elder tree; the Kaukai who received these offerings would invisibly complete farmwork during the night.",
+    },
+    {
+      id: "suduva-elder-grove",
+      name: "Sūduva Elder Mound, Marijampolė",
+      coordinates: [54.55, 23.35],
+      region: "Lithuania",
+      description: "A sacred elderberry grove in Sūduva where stone altars were set up for nightly milk and bread offerings to the Barzdukai.",
+      siteType: "Field altars",
+      aura: "moss",
+      deity: "kaukas",
+      significance: "First documented in the 1561 Sudovian Book as the subterranean helpers who brought harvest abundance to kind farmsteads.",
+    },
   ],
   gallery: [],
-  materialLegacy: ["Tiny woven linen shirts", "Clay milk bowls"],
-  regionDetails: { en: "Lithuania (Samogitia, Aukštaitija), Old Prussia", lt: "Lietuva (Žemaitija, Aukštaitija), Senovės Prūsija", lv: "Lietuva (Žemaitija, Augštaitija), Senprūsija" },
-  tribe: { en: "Lithuanians, Samogitians, Old Prussians", lt: "Lietuviai, žemaičiai, prūsai", lv: "Lietuvieši, žemaiši, prūši" },
-  period: { en: "16th Century Historical Records (Mažvydas 1547, Łasicki 1582)", lt: "XVI a. istoriniai šaltiniai (Mažvydas 1547 m., Lasickis 1582 m.)", lv: "16. gs. vēsturiskie avoti (Mažvīds 1547, Lasickis 1582)" },
+  materialLegacy: [
+    "Tiny woven linen shirts",
+    "Clay milk bowls",
+    "Elder-wood carved figurines",
+  ],
+  regionDetails: {
+    en: "Lithuania (Samogitia, Aukštaitija), Old Prussia; Lithuania & Old Prussia (Pan-Baltic), Lithuania (Sūduva, Suvalkija)",
+    lt: "Lietuva (Žemaitija, Aukštaitija), Senovės Prūsija; Lietuva ir Senoji Prūsija (visos Baltijos žemės), Lietuva (Sūduva, Suvalkija)",
+    lv: "Lietuva (Žemaitija, Augštaitija), Senprūsija; Lietuva un Vecā Prūsija (visas Baltijas zemes), Lietuva (Sūduva)",
+  },
+  tribe: {
+    en: "Lithuanians, Samogitians, Old Prussians; Yotvingians",
+    lt: "Lietuviai, žemaičiai, prūsai; Jotvingiai",
+    lv: "Lietuvieši, žemaiši, prūši; Jatvagi",
+  },
+  period: {
+    en: "16th Century Historical Records (Mažvydas 1547, Łasicki 1582)",
+    lt: "XVI a. istoriniai šaltiniai (Mažvydas 1547 m., Lasickis 1582 m.)",
+    lv: "16. gs. vēsturiskie avoti (Mažvīds 1547, Lasickis 1582)",
+  },
   references: [
     "Martynas Mažvydas: Catechismusa Prasty Szadei (1547)",
     "Jan Łasicki: De Diis Samagitarum (1582; publ. 1615)",
     "Norbertas Vėlius: Mitinės būtybės: kaukai, aitvarai (Vilnius, 1977)",
-    "Visuotinė lietuvių enciklopedija: Kaukai (https://www.vle.lt/straipsnis/kaukai/)"
+    "Visuotinė lietuvių enciklopedija: Kaukai (https://www.vle.lt/straipsnis/kaukai/)",
+    "Sudauer Büchlein / Sudovian Book (c. 1520–1530)",
+    "Matthäus Praetorius: Deliciae Prussicae (c. 1690)",
+    "Norbertas Vėlius: Mitinės lietuvių sakmių būtybės (1977)",
+    "Sudovian Book (Sudauer Büchlein, c. 1520–1561)",
+    "Visuotinė lietuvių enciklopedija: Barstukai (https://www.vle.lt/straipsnis/barstukai/)",
   ],
+  keywordsByLang: {
+    Kaukai: {
+      en: "Kaukai",
+      lt: "Kaukai",
+      lv: "Kauki",
+    },
+    Kauki: {
+      en: "Kaukai",
+      lt: "Kaukai",
+      lv: "Kauki",
+    },
+    Barzdukai: {
+      en: "Barstukai",
+      lt: "Barzdukai",
+      lv: "Barstuki",
+    },
+    Barstuki: {
+      en: "Barstukai",
+      lt: "Barzdukai",
+      lv: "Barstuki",
+    },
+  },
 };
-
-export const nunasalisMeta: DeityMeta = {
-  slug: "nunasalis",
-  name: "Nunadievis",
-  altNames: {
-    en: "Nunadievis / Nonadievis / Nanadievis / Numadievis",
-    lt: "Nunadievis / Nonadievis / Nanadievis / Numadievis",
-    lv: "Nunadievis / Nonadievis / Nanadievis / Numadievis",
-  },
-  domain: "God",
-  epithet: {
-    en: "God of the Domestic Hearth and Present Day (Nūnainykštis)",
-    lt: "Namų židinio ir nūnainykštis (dabarties) dievas",
-    lv: "Mājas pavarda un tagadnes dievs",
-  },
-  summary: {
-    en: "Nunadievis (also recorded in 13th-century manuscripts as Nonadievis, Nanadievis, or Numadievis) is an archaic epithet for the supreme Sky God (Dievas) recorded in the 1252 Hypatian Codex as head of King Mindaugas' royal pantheon.",
-    lt: "Nunadievis (kronikose rašomas Nonadievis, Nanadievis arba Numadievis) yra archajiškas XIII a. Dievo epitetas, užfiksuotas 1252 m. Ipatijaus metraštyje kaip pirmoji Lietuvos karaliaus Mindaugo slapta garbinta dievybė.",
-    lv: "Nunadievis (hronikās rakstīts arī kā Nonadievis, Nanadievis vai Numadievis) ir arhaisks 13. gadsimta Dieva epitets, kas fiksēts 1252. gada Hypatijas hronikā kā karaļa Mindauga slepenā panteona galva.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(95, 120, 105, 0.22)",
-  accent: "#8fa396",
-  keywords: ["Nunadievis", "Nonadievis", "Numadievis", "Mindaugas", "Hypatian codex", "taboo title", "home and land god", "Lithuania"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Boundary stone, Hearth fire, Royal seal, Oak branch" }
-  ],
-  locations: [
-    {
-      id: "kernave-mindaugas-hearth",
-      name: "Kernavė Royal Hearth Hillfort",
-      coordinates: [54.88, 24.85],
-      region: "Lithuania",
-      description: "Ancient hillfort complex of Kernavė where royal offerings to domestic and land deities were performed during Mindaugas' era.",
-      siteType: "Sacred hilltops",
-      aura: "moss",
-      deity: "nunasalis",
-      significance: "Site of 13th-century Lithuanian statecraft rituals where domestic oaths invoking Nunadievis took place.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: ["Boundary marker stones", "Domestic hearth ashes"],
-  regionDetails: { en: "Lithuania (Aukštaitija, Mindaugas Realm)", lt: "Lietuva (Aukštaitija, Mindaugo valda)", lv: "Lietuva (Augštaitija, Mindauga valsts)" },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "13th Century (1252 Hypatian Codex)", lt: "XIII a. (1252 m. Ipatijaus metraštis)", lv: "13. gadsimts (1252. g. Hypatijas hronika)" },
-  references: [
-    "Hypatian Chronicle (Ipat'evskaja Letopis', 1252 entry)",
-    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 1 (Vilnius, 1996)",
-    "Gintaras Beresnevičius: Baltų religinės reformos (Vilnius, 1995)",
-    "Dainius Razauskas: Andajas, Nunadievis (ir Perkūnas): dar viena interpretacija (Tautosakos darbai, 1999, t. 11 (18), p. 105–117)",
-    "Visuotinė lietuvių enciklopedija: Mindaugas (https://www.vle.lt/straipsnis/mindaugas/)"
-  ],
-};
-
-
-
-
-

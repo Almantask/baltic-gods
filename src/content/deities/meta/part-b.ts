@@ -14,8 +14,7 @@ export const vejopatisMeta: DeityMeta = {
     lt: "Vėjopatis — vakarų lietuvių vėjo dievas, pirmą kartą Matas Pretorijus (~1690) aprašė iš dviveidės sparnuotos stovylos Karklėje prie Kuršių marių.",
     lv: "Vējopatis ir rietumlietuviešu vēja dievs, ko Matejs Pretorijs (~1690) pirmoreiz fiksēja pēc divsejainas spārnotas kulta figūras Karklē pie Kuršu jomas.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(100, 149, 200, 0.24)",
   accent: "#7ab0d4",
   altNames: {
@@ -23,13 +22,30 @@ export const vejopatisMeta: DeityMeta = {
     lt: "Wejopatis, Wejpons, Wejdiews, Vėjo dievas",
     lv: "Wejopatis, Wejpons, Wejdiews",
   },
-  keywords: ["wind", "fishermen", "Curonian Lagoon", "Praetorius"],
+  keywords: [
+    "wind",
+    "fishermen",
+    "Curonian Lagoon",
+    "Praetorius",
+  ],
   gallery: [
     {
-      title: { en: "Curonian Lagoon shore at Karklė", lt: "Kuršių marių krantas ties Karkle", lv: "Kuršu jomas krasts pie Karkles" },
-      medium: { en: "natural", lt: "gamtinis", lv: "dabisks" },
-      note: { en: "Praetorius saw the bark Vėjopatis figure fastened to a fisherman’s mast at Karklė.", lt: "Pretorijus Karklėje matė žievių Vėjopačio stovylą, pritvirtintą prie žvejo stiebo.", lv: "Pretorijs Karklē redzēja mizas Vējopatis figūru, piestiprinātu pie zvejnieka stieņa." },
-    }
+      title: {
+        en: "Curonian Lagoon shore at Karklė",
+        lt: "Kuršių marių krantas ties Karkle",
+        lv: "Kuršu jomas krasts pie Karkles",
+      },
+      medium: {
+        en: "natural",
+        lt: "gamtinis",
+        lv: "dabisks",
+      },
+      note: {
+        en: "Praetorius saw the bark Vėjopatis figure fastened to a fisherman’s mast at Karklė.",
+        lt: "Pretorijus Karklėje matė žievių Vėjopačio stovylą, pritvirtintą prie žvejo stiebo.",
+        lv: "Pretorijs Karklē redzēja mizas Vējopatis figūru, piestiprinātu pie zvejnieka stieņa.",
+      },
+    },
   ],
   locations: [
     {
@@ -42,12 +58,21 @@ export const vejopatisMeta: DeityMeta = {
       aura: "sky",
       deity: "vejopatis",
       significance: "Primary find-spot of the Praetorius cult image; storm-time fishermen’s wind worship.",
-    }
+    },
   ],
-  materialLegacy: ["Bark mast cult figures", "Weather vanes (vėjukas / vėjones)"],
+  materialLegacy: [
+    "Bark mast cult figures",
+    "Weather vanes (vėjukas / vėjones)",
+  ],
   symbols: [
-    { label: "Element", detail: "Storm wind over lagoon waters" },
-    { label: "Cult image", detail: "Two faces, wings, fish, barrel, rooster on head" }
+    {
+      label: "Element",
+      detail: "Storm wind over lagoon waters",
+    },
+    {
+      label: "Cult image",
+      detail: "Two faces, wings, fish, barrel, rooster on head",
+    },
   ],
   regionDetails: {
     en: "Lithuania Minor / Curonian Lagoon",
@@ -69,7 +94,7 @@ export const vejopatisMeta: DeityMeta = {
     "Visuotinė lietuvių enciklopedija: Vėjopatis (https://www.vle.lt/straipsnis/vejopatis/)",
     "Mažosios Lietuvos enciklopedija: Vėjopatis (https://www.mle.lt/straipsniai/vejopatis)",
     "Dainius Razauskas: Vėjūkas (LLTI, 2004)",
-    "Rimantas Balsys: Prūsų ir lietuvių vandens dievai bei dvasios (2005/06)"
+    "Rimantas Balsys: Prūsų ir lietuvių vandens dievai bei dvasios (2005/06)",
   ],
 };
 
@@ -87,8 +112,7 @@ export const vaizgantasMeta: DeityMeta = {
     lt: "Vaižgantas – lietuvių linų ir kanapių dievas, garbintas žemaičių merginų trečią dieną po Ilgių alumi, paplotėliais ir stovėjimu ant vienos kojos.",
     lv: "Vaižgants ir lietuviešu linu un kaņepju dievs, ko žemaišu meitenes godināja trešajā dienā pēc Ilģiem ar alu, plāceņiem un stāvēšanu uz vienas kājas.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(190, 200, 140, 0.26)",
   accent: "#b8c87a",
   altNames: {
@@ -96,35 +120,58 @@ export const vaizgantasMeta: DeityMeta = {
     lt: "Waizganthos, Vaisgamta, Vaisgamtis",
     lv: "Vaižgants, Waizganthos, Vaisgamta",
   },
-  keywords: ["flax", "hemp", "Ilgės", "fibres"],
+  keywords: [
+    "flax",
+    "hemp",
+    "Ilgės",
+    "fibres",
+  ],
   gallery: [
     {
-      title: { en: "Sikės cakes and ale jug", lt: "Sikės ir alaus ąsotis", lv: "Sikės plāceņi un ala krūze" },
-      medium: { en: "ritual offering props", lt: "apeiginiai aukojimo atributai", lv: "rituāla ziedojuma rekvizīti" },
+      title: {
+        en: "Sikės cakes and ale jug",
+        lt: "Sikės ir alaus ąsotis",
+        lv: "Sikės plāceņi un ala krūze",
+      },
+      medium: {
+        en: "ritual offering props",
+        lt: "apeiginiai aukojimo atributai",
+        lv: "rituāla ziedojuma rekvizīti",
+      },
       note: {
         en: "Łasicki: tallest maiden stands on one foot after Ilgės, offering sikės cakes and ale for tall flax.",
         lt: "Łasickis: aukščiausia mergina po Ilgių stovi ant vienos kojos, aukoja sikės ir alų už aukštus linus.",
         lv: "Łasickis: garākā meita pēc Ilģiem stāv uz vienas kājas, ziedo sikės un alu par gariem liniem.",
       },
-    }
+    },
   ],
   locations: [
     {
       id: "samogitia-ilges-flax-rite",
       name: "Samogitian post-Ilgės flax rite",
-      coordinates: [55.7, 22.0],
+      coordinates: [55.7, 22],
       region: "Lithuania",
       description: "Household rite among Samogitian maidens on the third day after Ilgės, with ale libation and sikės cakes for flax and hemp.",
       siteType: "Household ritual sites",
       aura: "green",
       deity: "vaizgantas",
       significance: "Primary written setting of the Waizganthos cult in Łasicki’s De diis Samagitarum.",
-    }
+    },
   ],
-  materialLegacy: ["Post-Ilgės one-legged rite", "Sikės cake offerings", "Ale libations for flax"],
+  materialLegacy: [
+    "Post-Ilgės one-legged rite",
+    "Sikės cake offerings",
+    "Ale libations for flax",
+  ],
   symbols: [
-    { label: "Element", detail: "Growing flax stalk" },
-    { label: "Offerings", detail: "Sikės cakes, ale; cock and lamb (Praetorius)" }
+    {
+      label: "Element",
+      detail: "Growing flax stalk",
+    },
+    {
+      label: "Offerings",
+      detail: "Sikės cakes, ale; cock and lamb (Praetorius)",
+    },
   ],
   regionDetails: {
     en: "Samogitia / Lithuania",
@@ -145,7 +192,7 @@ export const vaizgantasMeta: DeityMeta = {
     "Jan Łasicki: De diis Samagitarum (c. 1582; printed 1615)",
     "Visuotinė lietuvių enciklopedija: Vaižgantas (https://www.vle.lt/straipsnis/vaizgantas/)",
     "Matthäus Praetorius: Deliciae Prussicae (fertility offerings)",
-    "Mitoloģijas enciklopēdija, vol. 2 (Rīga, 1994)"
+    "Mitoloģijas enciklopēdija, vol. 2 (Rīga, 1994)",
   ],
 };
 
@@ -163,27 +210,77 @@ export const ragutisMeta: DeityMeta = {
     lt: "Ragutis (populiarioji Rūgučio / Raugupatio / Raugų Žemėpačio komplekso forma) globoja namų rūgimą: alų, midų ir kylančią tešlą.",
     lv: "Ragutis (populārā Rūgutis / Raugupatis / Raugų Žemėpatis kompleksa forma) pārrauga mājas rūgšanu: alu, medu un ceļošos mīklas.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1471039497385-b6d6ba609f9c?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1471039497385-b6d6ba609f9c?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(180, 130, 60, 0.28)",
   accent: "#c49a3a",
   altNames: {
-    en: "Ragutis, Rūgutis, Raugupatis, Raugų Žemėpatis, Ruguczis",
-    lt: "Ragutis, Rūgutis, Raugupatis, Raugų Žemėpatis, Ruguczis",
-    lv: "Ragutis, Rūgutis, Raugupatis, Rugučis, Raugų Žemėpatis",
+    en: "Ragutis, Rūgutis, Raugupatis, Raugų Žemėpatis, Ruguczis, Rugučys, Raugo Žemėpatis, Ruguczys",
+    lt: "Ragutis, Rūgutis, Raugupatis, Raugų Žemėpatis, Ruguczis, Rugučys, Raugo Žemėpatis, Ruguczys",
+    lv: "Ragutis, Rūgutis, Raugupatis, Rugučis, Raugų Žemėpatis, Rugučys, Ruguczys",
   },
-  keywords: ["beer", "brewing", "mead", "fermentation", "sourdough", "household"],
+  keywords: [
+    "beer",
+    "brewing",
+    "mead",
+    "fermentation",
+    "sourdough",
+    "household",
+    "Ruguczys",
+    "Rugučys",
+    "Yeast",
+    "Raugas",
+    "Transformation",
+    "Samogitia",
+  ],
   gallery: [],
-  locations: [],
-  materialLegacy: [],
+  locations: [
+    {
+      id: "samogitia-rye-brewery",
+      name: "Samogitian Farmstead Bakehouse & Brewery (Žemaitija)",
+      coordinates: [55.9, 22.5],
+      region: "Lithuania",
+      description: "Traditional timber farmstead bakehouse and domestic brewery in Samogitia where sourdough culture was cultivated and respected under the guardianship of Rugučys.",
+      siteType: "Household ritual sites",
+      aura: "amber",
+      deity: "ragutis",
+      significance: "Bakers and brewers maintained strict silence and cleanliness around the dough trough, dedicating first dough bubbles and beer libations to Rugučys to ensure successful rising and fermentation.",
+    },
+  ],
+  materialLegacy: [
+    "16th-century historical chronicles: Jan Łasicki (1582: 'Raugozemepatis fermenti praeses', 'Rugucium pro aceto') and Maciej Stryjkowski (1582: 'Ruguczis')",
+    "Generational transmission of live sourdough starters (duonos raugas) and traditional timber bread trough craftsmanship in Baltic ethnography",
+    "Household brewing rituals and first-froth libations documented across Lithuanian folklore archives",
+  ],
   symbols: [
-    { label: "Element", detail: "Fermentation and sourdough starter (raugas)" },
-    { label: "Offerings", detail: "First draught of ale or mead; speckled young hens" }
+    {
+      label: "Element",
+      detail: "Fermentation and sourdough starter (raugas)",
+    },
+    {
+      label: "Offerings",
+      detail: "First draught of ale or mead; speckled young hens",
+    },
+    {
+      label: "Culinary emblems",
+      detail: "Wooden sourdough trough (duonkubilis), bubbling yeast starter, sourdough loaf, hops (apyniai)",
+    },
+    {
+      label: "Fermentation vessels",
+      detail: "Carved wooden dough paddle (mentė), beer fermentation vat, linen bread cloth (duondrobė)",
+    },
+    {
+      label: "Sacred offerings",
+      detail: "First dough bubble, first cup of freshly brewed ale, bread crusts",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Domestic kitchen bakehouse, bread oven hearth, farmstead brewery pantry",
+    },
   ],
   regionDetails: {
-    en: "Samogitia / Lithuania",
-    lt: "Žemaitija / Lietuva",
-    lv: "Žemaitija / Lietuva",
+    en: "Samogitia / Lithuania; Lithuania (Samogitia, Aukštaitija)",
+    lt: "Žemaitija / Lietuva; Lietuva (Žemaitija, Aukštaitija)",
+    lv: "Žemaitija / Lietuva; Lietuva (Žemaitija, Augštaitija)",
   },
   tribe: {
     en: "Samogitians & Lithuanians",
@@ -201,8 +298,26 @@ export const ragutisMeta: DeityMeta = {
     "Matthäus Prätorius: Deliciae Prussicae (Raugupatis)",
     "Daiva Vaitkevičienė: Raugpatis — Mitologijos Lietuvoje enciklopedija (mle.lt)",
     "Visuotinė lietuvių enciklopedija: Ragutis (https://www.vle.lt/straipsnis/ragutis/)",
-    "Mitoloģijas enciklopēdija 2 (Rīga, 1994: Raugupatis / Rugučis)"
+    "Mitoloģijas enciklopēdija 2 (Rīga, 1994: Raugupatis / Rugučis)",
+    "Jan Łasicki: De diis Samagitarum caeterorumque Sarmatarum... (1582; publ. Basel 1615: 'Raugozemepatis fermenti praeses')",
+    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka i wszystkiej Rusi (Kraków, 1582: 'Ruguczis')",
+    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 2 (Vilnius: Mokslo ir enciklopedijų leidykla, 2001)",
+    "Vytautas Ališauskas: Jono Lasickio pasakojimas apie žemaičių dievus: tekstas ir kontekstai (Vilnius: Aidai, 2006)",
+    "Gintaras Beresnevičius: Lietuvių religija ir mitologija (Vilnius: Tyto alba, 2004)",
+    "Visuotinė lietuvių enciklopedija: Ragutis / Rugučys (https://www.vle.lt/straipsnis/ragutis/)",
   ],
+  keywordsByLang: {
+    Ruguczys: {
+      en: "Rugučys",
+      lt: "Rugučys",
+      lv: "Rugučys",
+    },
+    "Rugučys": {
+      en: "Rugučys",
+      lt: "Rugučys",
+      lv: "Rugučys",
+    },
+  },
 };
 
 export const dimstipatisMeta: DeityMeta = {
@@ -219,8 +334,7 @@ export const dimstipatisMeta: DeityMeta = {
     lt: "Dimstipatis — lietuvių sodybos ir židinio viešpats, saugantis būstą nuo gaisro ir ginantis turtą bei šeimyną.",
     lv: "Dimstipatis ir lietuviešu sētas un pavarda kungs, kas sargā mājokli no ugunsgrēka un aizstāv mantu un saimi.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(120, 100, 70, 0.26)",
   accent: "#9e8b68",
   altNames: {
@@ -228,17 +342,31 @@ export const dimstipatisMeta: DeityMeta = {
     lt: "Dimstipatis, Dimstipan; latvių atitikmuo Mājas kungs / mājas gars",
     lv: "Dimstipatis, Dimstipan; Mājas kungs, mājas gars",
   },
-  keywords: ["household", "farmstead", "hearth", "fire-protection", "homestead"],
+  keywords: [
+    "household",
+    "farmstead",
+    "hearth",
+    "fire-protection",
+    "homestead",
+  ],
   gallery: [
     {
-      title: { en: "Homestead hearth", lt: "Sodybos židinys", lv: "Sētas pavards" },
-      medium: { en: "hearth fire", lt: "židinio ugnis", lv: "pavarda uguns" },
+      title: {
+        en: "Homestead hearth",
+        lt: "Sodybos židinys",
+        lv: "Sētas pavards",
+      },
+      medium: {
+        en: "hearth fire",
+        lt: "židinio ugnis",
+        lv: "pavarda uguns",
+      },
       note: {
         en: "Bones, scraps, and dish-wash water from Dimstipatis feasts were poured into the hearth.",
         lt: "Dimstipačio puotos kaulai, likučiai ir indų plovimo vanduo būdavo pilami į židinį.",
         lv: "Dimstipatis mielasta kaulus, atliekas un trauku mazgāšanas ūdeni ielēja pavardā.",
       },
-    }
+    },
   ],
   locations: [
     {
@@ -251,7 +379,7 @@ export const dimstipatisMeta: DeityMeta = {
       aura: "moss",
       deity: "dimstipatis",
       significance: "Earliest named cult area for Dimstipatis (Dimstipan) among the Aukštaitians.",
-    }
+    },
   ],
   materialLegacy: [
     "Black hen hearth offerings",
@@ -259,8 +387,14 @@ export const dimstipatisMeta: DeityMeta = {
     "Housewives’ piglet feast rites",
   ],
   symbols: [
-    { label: "Element", detail: "Homestead hearth fire" },
-    { label: "Offerings", detail: "Black hens, rooster, piglet; wash-water poured into the hearth" }
+    {
+      label: "Element",
+      detail: "Homestead hearth fire",
+    },
+    {
+      label: "Offerings",
+      detail: "Black hens, rooster, piglet; wash-water poured into the hearth",
+    },
   ],
   regionDetails: {
     en: "Aukštaitija / Lithuania",
@@ -301,8 +435,7 @@ export const janisMeta: DeityMeta = {
     lt: "Jānis — latvių vasarvidžio dievas, kurio šventė Jāņi surenka visą tautą laužų kurti, ąžuolų lapų vainikų pinti ir giedoti trumpą saulėgrįžos naktį.",
     lv: "Jānis ir latviešu vasarsvētku dievība; viņa svētki Jāņi aicina visu tautu kopā kurts ugunskurus, pīt ozollapu vainagus un dziedāt īsajā saulgriežu naktī.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1469722064285-b88c8e8e1e5a?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1469722064285-b88c8e8e1e5a?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(220, 180, 60, 0.25)",
   accent: "#e0b840",
   altNames: {
@@ -310,31 +443,60 @@ export const janisMeta: DeityMeta = {
     lt: "Jānis, Janiai",
     lv: "Jānis",
   },
-  keywords: ["midsummer", "solstice", "bonfire", "fertility"],
+  keywords: [
+    "midsummer",
+    "solstice",
+    "bonfire",
+    "fertility",
+  ],
   gallery: [
     {
-      title: { en: "Oak-leaf wreath", lt: "Ąžuolo lapų vainikas", lv: "Ozola lapu vainags" },
-      medium: { en: "oak leaves, grass", lt: "ąžuolo lapai, žolė", lv: "ozola lapas, zāle" },
-      note: { en: "Woven by women before the festival and worn throughout the night.", lt: "Moterų pintas prieš šventę ir dėvimas visą naktį.", lv: "Austas sievietēm pirms svētkiem un nests cauru nakti." },
+      title: {
+        en: "Oak-leaf wreath",
+        lt: "Ąžuolo lapų vainikas",
+        lv: "Ozola lapu vainags",
+      },
+      medium: {
+        en: "oak leaves, grass",
+        lt: "ąžuolo lapai, žolė",
+        lv: "ozola lapas, zāle",
+      },
+      note: {
+        en: "Woven by women before the festival and worn throughout the night.",
+        lt: "Moterų pintas prieš šventę ir dėvimas visą naktį.",
+        lv: "Austas sievietēm pirms svētkiem un nests cauru nakti.",
+      },
     },
     {
-      title: { en: "Midsummer bonfire", lt: "Joninių laužas", lv: "Vasaras saulgriežu ugunskurs" },
-      medium: { en: "oak wood", lt: "ąžuolo medis", lv: "ozola malka" },
-      note: { en: "Lit on hilltops so neighboring homesteads can see the glow.", lt: "Uždegamas ant kalvų, kad kaimyniniai ūkiai galėtų matyti liepsną.", lv: "Aizdedzināts uz pakalniem, lai kaimiņu mājas varētu redzēt mirdzumu." },
-    }
+      title: {
+        en: "Midsummer bonfire",
+        lt: "Joninių laužas",
+        lv: "Vasaras saulgriežu ugunskurs",
+      },
+      medium: {
+        en: "oak wood",
+        lt: "ąžuolo medis",
+        lv: "ozola malka",
+      },
+      note: {
+        en: "Lit on hilltops so neighboring homesteads can see the glow.",
+        lt: "Uždegamas ant kalvų, kad kaimyniniai ūkiai galėtų matyti liepsną.",
+        lv: "Aizdedzināts uz pakalniem, lai kaimiņu mājas varētu redzēt mirdzumu.",
+      },
+    },
   ],
   locations: [
     {
       id: "gauja-corridor",
       name: "Gauja Shadow Corridor",
-      coordinates: [57.1, 25.0],
+      coordinates: [57.1, 25],
       region: "Latvia",
       description: "A river valley where Jāņi bonfires are still lit on midsummer eve.",
       siteType: "Seasonal festival locations",
       aura: "amber",
       deity: "janis",
       significance: "Couples leap over fire for luck; cheese and ale are shared at dawn.",
-    }
+    },
   ],
   materialLegacy: [
     "Oak-leaf wreaths (ozollapu vainagi)",
@@ -343,10 +505,22 @@ export const janisMeta: DeityMeta = {
     "Protective birch and rowan branches (zāļošana)",
   ],
   symbols: [
-    { label: "Element", detail: "Midsummer fire and solar light" },
-    { label: "Sacred foods", detail: "Round caraway cheese (Jāņu siers), barley beer (Jāņu alus)" },
-    { label: "Flora", detail: "Oak leaves, birch boughs, fern blossom (papardes zieds), calamus, rowan" },
-    { label: "Fauna & Mount", detail: "Golden / dapple-grey steed (kumeļš), rooster (gailis)" }
+    {
+      label: "Element",
+      detail: "Midsummer fire and solar light",
+    },
+    {
+      label: "Sacred foods",
+      detail: "Round caraway cheese (Jāņu siers), barley beer (Jāņu alus)",
+    },
+    {
+      label: "Flora",
+      detail: "Oak leaves, birch boughs, fern blossom (papardes zieds), calamus, rowan",
+    },
+    {
+      label: "Fauna & Mount",
+      detail: "Golden / dapple-grey steed (kumeļš), rooster (gailis)",
+    },
   ],
   regionDetails: {
     en: "Pan-Latvian",
@@ -373,169 +547,6 @@ export const janisMeta: DeityMeta = {
   ],
 };
 
-export const mezaMateMeta: DeityMeta = {
-  slug: "meza-mate",
-  name: "Meža māte",
-  domain: "God",
-  epithet: {
-    en: "Mother of the deep forest silence",
-    lt: "Gilios miško tylos motina",
-    lv: "Dziļā meža klusuma māte",
-  },
-  summary: {
-    en: "Meža māte is the Latvian spirit guardian of forests, the mother of all woodland creatures and sacred trees, whose permission must be sought before felling timber or hunting game.",
-    lt: "Meža māte — latvių miškų sargybinė dvasia, visų miško gyvūnų ir šventų medžių motina, kurios sutikimo reikia prieš kertant medžius ar medžiojant.",
-    lv: "Meža māte ir latviešu meža sargātāja, visu meža radību un svēto koku māte, kuras atļauju jālūdz pirms koku ciršanas vai medīšanas.",
-  },
-  heroImage:
-    "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(40, 90, 50, 0.28)",
-  accent: "#5a9e6f",
-  altNames: {
-    en: "Meza mate, Forest Mother",
-    lt: "Miško Motina",
-    lv: "Meža māte",
-  },
-  keywords: ["forest", "nature", "trees", "animals"],
-  gallery: [
-    {
-      title: { en: "Old-growth linden shrine", lt: "Senos liepos šventovė", lv: "Sena liepa svētnīca" },
-      medium: { en: "natural", lt: "gamtinis", lv: "dabisks" },
-      note: { en: "Hollowed linden trees served as her dwelling; offerings left in the cavity.", lt: "Tuščiaviduriės liepos tarnavo jos buveinei; aukos paliktos ertmėje.", lv: "Dobumainas liepas kalpoja kā viņas mājoklis; upuri atstāti dobumā." },
-    }
-  ],
-  locations: [
-    {
-      id: "gauja-corridor",
-      name: "Gauja Shadow Corridor",
-      coordinates: [57.1, 25.0],
-      region: "Latvia",
-      description: "A dense river-valley forest where Meža māte's presence is felt in the tree canopy.",
-      siteType: "Sacred groves",
-      aura: "moss",
-      deity: "meza-mate",
-      significance: "Woodcutters kneel at the oldest tree to ask forgiveness before felling.",
-    }
-  ],
-  materialLegacy: [
-    "Hollow linden tree offering shrines",
-    "Copper coins hammered into stumps",
-    "Woolen thread and ribbon branch votives",
-    "Tree-felling permission rites",
-  ],
-  symbols: [
-    { label: "Element", detail: "Living old-growth forest and moss" },
-    { label: "Flora", detail: "Hollowed linden (liepa), spruce (egle), fir, moss, fern" },
-    { label: "Fauna", detail: "Wolves (Meža mātes suņi), bears, deer, owls, forest birds" },
-    { label: "Offerings", detail: "Bread, salt, butter, cheese, first mushrooms/berries, copper coins" },
-  ],
-  regionDetails: {
-    en: "Pan-Latvian",
-    lt: "Visa Latvija",
-    lv: "Visa Latvija",
-  },
-  tribe: {
-    en: "Latvians",
-    lt: "Latviai",
-    lv: "Latvieši",
-  },
-  period: {
-    en: "Pre-Christian era, documented from 17th c. (Paul Einhorn 1636, 1649) & Barons Dainas (1894–1915)",
-    lt: "Ikikrikščioniškasis laikotarpis, užrašytas nuo XVII a. (P. Einhorn 1636, 1649) ir Barono Dainose (1894–1915)",
-    lv: "Pirmskristīgā ēra, dokumentēta no 17. gs. (P. Einhorns 1636, 1649) un Barona Dainās (1894–1915)",
-  },
-  references: [
-    "Krišjānis Barons: Latvju dainas, Vol. 3 (1894–1915)",
-    "Paul Einhorn: Historia Lettica (1649) / Reformatio gentis Letticae (1636)",
-    "Pēteris Šmits: Latviešu mitoloģija (1926)",
-    "Haralds Biezais: Die Hauptgöttinnen der alten Letten (1955)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/103988-latvie%C5%A1u-mitolo%C4%A3ija)",
-    "Visuotinė lietuvių enciklopedija: Medeina (https://www.vle.lt/straipsnis/medeina/)",
-  ],
-};
-
-export const veluMateMeta: DeityMeta = {
-  slug: "velu-mate",
-  name: "Veļu māte",
-  domain: "God",
-  epithet: {
-    en: "Queen who receives the dead at the final threshold",
-    lt: "Karalienė, priimanti mirusiuosius paskutiniajame slenkstyje",
-    lv: "Karaliene, kas uzņem mirušos pie pēdējā sliekšņa",
-  },
-  summary: {
-    en: "Veļu māte is the Latvian Mother of the Dead who rules the underworld realm where ancestral shades dwell, welcoming each soul that crosses the boundary between the living and the dead.",
-    lt: "Veļu māte — latvių mirusiųjų motina, valdanti požeminę karalystę, kur gyvena protėvių vėlės, sveikinanti kiekvieną sielą, kertančią ribą tarp gyvųjų ir mirusiųjų.",
-    lv: "Veļu māte ir latviešu Mirušo māte, kas valda pazemes valstību, kur mīt senču dvēseles, sagaidot katru dvēseli, kas šķērso robežu starp dzīvajiem un mirušajiem.",
-  },
-  heroImage:
-    "https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(70, 50, 100, 0.28)",
-  accent: "#8b7ab8",
-  altNames: {
-    en: "Velu mate, Mother of Shades, Kapu mate, Smilsu mate",
-    lt: "Mirusiųjų Motina, Vėlių Motina, Kapų Motina",
-    lv: "Veļu māte, Kapu māte, Smilšu māte",
-  },
-  keywords: ["death", "underworld", "ancestors", "souls"],
-  gallery: [
-    {
-      title: { en: "Ancestral offering bowl", lt: "Protėvių aukojimo dubenėlis", lv: "Senču upura bļoda" },
-      medium: { en: "birch bark", lt: "beržo žievė", lv: "bērza miza" },
-      note: { en: "Left at gravesides during Veļu laiks with food for the returning dead.", lt: "Paliekama kapų pusėje Veļu laiks metu su maistu sugrįžtantiesiems mirusiesiems.", lv: "Atstāta kapa pusē Veļu laiku laikā ar pārtiku atgriežošajiem mirušajiem." },
-    }
-  ],
-  locations: [
-    {
-      id: "sigulda-springs",
-      name: "Sigulda Fate Springs",
-      coordinates: [57.15, 24.86],
-      region: "Latvia",
-      description: "Spring-fed pools where the boundary between living and dead is felt thin.",
-      siteType: "Sacred springs",
-      aura: "mist",
-      deity: "velu-mate",
-      significance: "During Veļu laiks (late October), food and candles float in these springs.",
-    }
-  ],
-  materialLegacy: [
-    "Bathhouse and granary ancestral feast setups",
-    "Grave coins hammered or placed in burial soil",
-    "White linen shrouds and offerings",
-    "Candles and food placed on autumn cemetery mounds",
-  ],
-  symbols: [
-    { label: "Element", detail: "Sandy hill (Smilšu kalns) and still threshold waters" },
-    { label: "Attributes", detail: "Golden underworld key (kapa atslēdziņa), white linen (balts paladziņš), light basket" },
-    { label: "Fauna", detail: "White horse (soul carrier), black rooster and hen (threshold sacrifice)" },
-    { label: "Offerings", detail: "Barley porridge, freshly baked bread, boiled pork/beef, beer, wax candles, grave coins" },
-  ],
-  regionDetails: {
-    en: "Pan-Latvian",
-    lt: "Visa Latvija",
-    lv: "Visa Latvija",
-  },
-  tribe: {
-    en: "Latvians",
-    lt: "Latviai",
-    lv: "Latvieši",
-  },
-  period: {
-    en: "Pre-Christian era, documented from 17th c. (Paul Einhorn 1636, 1649) & Barons Dainas (1894–1915)",
-    lt: "Ikikrikščioniškasis laikotarpis, užrašytas nuo XVII a. (P. Einhorn 1636, 1649) ir Barono Dainose (1894–1915)",
-    lv: "Pirmskristīgā ēra, dokumentēta no 17. gs. (P. Einhorns 1636, 1649) un Barona Dainās (1894–1915)",
-  },
-  references: [
-    "Krišjānis Barons: Latvju dainas, Vol. 3 (1894–1915)",
-    "Paul Einhorn: Historia Lettica (1649) / Reformatio gentis Letticae (1636)",
-    "Pēteris Šmits: Latviešu mitoloģija (1926)",
-    "Haralds Biezais: Die Hauptgöttinnen der alten Letten (1955)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/103988-latvie%C5%A1u-mitolo%C4%A3ija)",
-    "Nijolė Laurinkienė: Vėlių deivė Veliona (Alkas.lt / LLTI, 2013)",
-    "Visuotinė lietuvių enciklopedija: Ilgės / Vėlė (https://www.vle.lt/straipsnis/ilges-1/)",
-  ],
-};
-
 export const auschautsMeta: DeityMeta = {
   slug: "auschauts",
   name: "Auschauts",
@@ -550,8 +561,7 @@ export const auschautsMeta: DeityMeta = {
     lt: "Auschauts (Aušautas) — senprūsių sveikatos ir gydymo dievas, XVI a. šaltiniuose minimas kaip sergančiųjų ir sveikųjų globėjas, nubaidantis ligas ir sugrąžinantis kūno gajumą.",
     lv: "Auschauts ir seno prūšu veselības un dziedināšanas dievs, 16. gadsimta avotos minēts kā slimo un veselo aizgādnis, kurš aizdzen kaites un atjauno spēku.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(70, 150, 130, 0.26)",
   accent: "#5aad9e",
   altNames: {
@@ -559,13 +569,31 @@ export const auschautsMeta: DeityMeta = {
     lt: "Aušautas, Auschlavis",
     lv: "Auskauts, Aušlavis",
   },
-  keywords: ["health", "healing", "medicine", "wellness", "vitality"],
+  keywords: [
+    "health",
+    "healing",
+    "medicine",
+    "wellness",
+    "vitality",
+  ],
   gallery: [
     {
-      title: { en: "Sacred healing spring", lt: "Šventasis gydomasis šaltinis", lv: "Svētais dziedniecības avots" },
-      medium: { en: "natural", lt: "gamtinis", lv: "dabisks" },
-      note: { en: "Freshwater springs near Prussian sacred groves where the sick washed for recovery.", lt: "Gėlo vandens šaltiniai prie prūsų šventviečių, kur ligoniai prausėsi sveikatai atgauti.", lv: "Saldūdens avoti pie prūšu svētvietām, kur slimnieki mazgājās atveseļošanai." },
-    }
+      title: {
+        en: "Sacred healing spring",
+        lt: "Šventasis gydomasis šaltinis",
+        lv: "Svētais dziedniecības avots",
+      },
+      medium: {
+        en: "natural",
+        lt: "gamtinis",
+        lv: "dabisks",
+      },
+      note: {
+        en: "Freshwater springs near Prussian sacred groves where the sick washed for recovery.",
+        lt: "Gėlo vandens šaltiniai prie prūsų šventviečių, kur ligoniai prausėsi sveikatai atgauti.",
+        lv: "Saldūdens avoti pie prūšu svētvietām, kur slimnieki mazgājās atveseļošanai.",
+      },
+    },
   ],
   locations: [
     {
@@ -578,7 +606,7 @@ export const auschautsMeta: DeityMeta = {
       aura: "moss",
       deity: "auschauts",
       significance: "The sick washed in sacred waters and offered prayers for recovery.",
-    }
+    },
   ],
   materialLegacy: [
     "Sacred healing spring washing sites",
@@ -586,9 +614,18 @@ export const auschautsMeta: DeityMeta = {
     "Communal health supplication rites",
   ],
   symbols: [
-    { label: "Domain", detail: "Health, bodily vigor, and recovery from disease" },
-    { label: "Elements", detail: "Clean spring water and healing grove sanctuaries" },
-    { label: "Offerings", detail: "Clean spring water, white linen, bread, wax, honey, grain, coins" },
+    {
+      label: "Domain",
+      detail: "Health, bodily vigor, and recovery from disease",
+    },
+    {
+      label: "Elements",
+      detail: "Clean spring water and healing grove sanctuaries",
+    },
+    {
+      label: "Offerings",
+      detail: "Clean spring water, white linen, bread, wax, honey, grain, coins",
+    },
   ],
   regionDetails: {
     en: "Old Prussia / Samland (Sambia)",
@@ -629,22 +666,57 @@ export const kurkeMeta: DeityMeta = {
     lt: "Kurke (Curche) — senprūsių javų, derliaus ir augalijos vaisingumo dievas, 1249 m. Christburgo sutartyje paminėtas kaip kasmetinis derliaus stabas, nupintas iš paskutinio lauko pėdo.",
     lv: "Kurke (Curche) ir seno prūšu labības, ražas un auglības dievs, kas 1249. gada Kristburgas līgumā fiksēts kā ikgadējs ražas elks, sasiets no pēdējā lauka kūļa.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4e6?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4e6?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(200, 165, 70, 0.26)",
   accent: "#c8a044",
   altNames: {
-    en: "Kurke, Curche, Curcho, Kurko",
-    lt: "Kurke, Curche, Kurkė, Kurko",
-    lv: "Kurke, Curche, Kurkis",
+    en: "Kurke, Curche, Curcho, Kurko, Idolum Curche, Chyurchas, Kirkis",
+    lt: "Kurke, Curche, Kurko, Kurka, Curcho, Kurkas, Kiurchas, Kirkis",
+    lv: "Kurke, Curche, Kurkis, Curcho, Ķirhis, Kirkis",
   },
-  keywords: ["grain", "harvest", "food", "granary", "fertility", "crops"],
+  keywords: [
+    "grain",
+    "harvest",
+    "food",
+    "granary",
+    "fertility",
+    "crops",
+    "Curche",
+    "Kurķis",
+    "Curcho",
+    "Kirkis",
+    "Ķirhis",
+    "1249 treaty",
+    "Christburg",
+    "straw idol",
+    "Prussia",
+    "First-fruits",
+    "Treaty of Christburg",
+    "Old Prussia",
+    "Jumis parallel",
+    "Grain abundance",
+    "Agriculture",
+    "Food supply",
+    "Soil fertility",
+  ],
   gallery: [
     {
-      title: { en: "Last-sheaf idol", lt: "Paskutinio pėdo stabas", lv: "Pēdējā kūļa elks" },
-      medium: { en: "bound rye stalks", lt: "surišti rugių stiebeliai", lv: "sasieti rudzu stublāji" },
-      note: { en: "Effigy made from the last sheaf of harvest, identified with Curche.", lt: "Atvaizdas, pagamintas iš paskutinio derliaus pėdo, tapatinamas su Kurkiu.", lv: "Efigija izgatavota no pēdējā ražas kūļa, identificēta ar Curche." },
-    }
+      title: {
+        en: "Last-sheaf idol",
+        lt: "Paskutinio pėdo stabas",
+        lv: "Pēdējā kūļa elks",
+      },
+      medium: {
+        en: "bound rye stalks",
+        lt: "surišti rugių stiebeliai",
+        lv: "sasieti rudzu stublāji",
+      },
+      note: {
+        en: "Effigy made from the last sheaf of harvest, identified with Curche.",
+        lt: "Atvaizdas, pagamintas iš paskutinio derliaus pėdo, tapatinamas su Kurkiu.",
+        lv: "Efigija izgatavota no pēdējā ražas kūļa, identificēta ar Curche.",
+      },
+    },
   ],
   locations: [
     {
@@ -657,28 +729,97 @@ export const kurkeMeta: DeityMeta = {
       aura: "amber",
       deity: "kurke",
       significance: "Grain effigies brought into farmsteads and ale poured to Curche after harvest completion.",
-    }
+    },
+    {
+      id: "christburg-treaty-field",
+      name: "Christburg Harvest Ground, Pomesania",
+      coordinates: [53.92, 19.35],
+      region: "Old Prussia",
+      description: "The historic Pomesanian field where the 1249 Treaty of Christburg forced Prussian clans to renounce the straw idol of Curche.",
+      siteType: "Field altars",
+      aura: "amber",
+      deity: "kurke",
+      significance: "Site of the earliest written record of a Baltic deity idol in medieval treaties.",
+    },
+    {
+      id: "prussia-harvest-field",
+      name: "Old Prussian Harvest Field Altar (Christburg / Pomesania)",
+      coordinates: [53.9, 19.3],
+      region: "Old Prussia",
+      description: "Historic field sanctuary in Pomesania (near Christburg / Dzierzgoń) where Prussian clans gathered to fashion the annual harvest idol and dedicate first-fruits.",
+      siteType: "Field altars",
+      aura: "amber",
+      deity: "kurke",
+      significance: "Site referenced in the 1249 Treaty of Christburg where pagan Prussians celebrated the completion of the agricultural cycle with autumn feasts to Curche.",
+    },
+    {
+      id: "sambariai-harvest-field",
+      name: "Sambariai Harvest Sanctuary, Lithuania",
+      coordinates: [55.2, 24],
+      region: "Lithuania",
+      description: "An ancient arable sanctuary where the harvest sheaf idol of Kirkis was woven and celebrated during autumn thanksgiving feasts.",
+      siteType: "Sacred groves",
+      aura: "amber",
+      deity: "kurke",
+      significance: "Farmers cut and braided the final sheaf here, offering beer and fresh sourdough bread to Kirkis for sustained winter grain abundance.",
+    },
   ],
   materialLegacy: [
     "Last-sheaf harvest effigies (Curche idols)",
     "Granary winter grain protective charms",
     "Harvest feast libation and bread rites",
+    "Woven straw harvest idols",
+    "1249 Treaty of Christburg (Christburger Vertrag) recording the annual creation and worship of Idolum Curche",
+    "Sudauer Büchlein (c. 1520) and Simon Grunau's chronicle (c. 1526) describing Curcho as god of food and drink",
+    "Christoph Hartknoch's Alt- und neues Preussen (1684) analyzing Prussian harvest idols and grain ceremonies",
   ],
   symbols: [
-    { label: "Element", detail: "Ripe rye stalks, grain ears, and threshing floor" },
-    { label: "Attributes", detail: "Bound last sheaf, grain stalks, harvest wreath" },
-    { label: "Fauna", detail: "Harvest rooster (sacrificial field bird)" },
-    { label: "Offerings", detail: "Freshly baked new bread, barley ale (sambaris), grain porridge, honey" },
+    {
+      label: "Element",
+      detail: "Ripe rye stalks, grain ears, and threshing floor",
+    },
+    {
+      label: "Attributes",
+      detail: "Bound last sheaf, grain stalks, harvest wreath",
+    },
+    {
+      label: "Fauna",
+      detail: "Harvest rooster (sacrificial field bird)",
+    },
+    {
+      label: "Offerings",
+      detail: "Freshly baked new bread, barley ale (sambaris), grain porridge, honey",
+    },
+    {
+      label: "Sacred symbols",
+      detail: "Straw grain idol, First sheaf, Harvest bowl, Fire ash",
+    },
+    {
+      label: "Harvest icons",
+      detail: "Grain sheaf, woven straw idol (lėlė / nuba), sacred double-ear",
+    },
+    {
+      label: "First-fruit offerings",
+      detail: "Fresh flour, roasted grain, first-brew beer pitcher, sacrificial bread",
+    },
+    {
+      label: "Agricultural tools",
+      detail: "Harvest sickle, threshing flail, granary chest",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Plowed grain fields, threshing floor (jauja / kluonas), granary threshold",
+    },
   ],
   regionDetails: {
-    en: "Old Prussia / Pomesania, Warmia & Natangia",
-    lt: "Senoji Prūsija / Pamedė, Varmė ir Natanga",
-    lv: "Vecā Prūsija / Pamedija, Varme un Natanga",
+    en: "Old Prussia / Pomesania, Warmia & Natangia; Pogesania, Sambia), Lithuania",
+    lt: "Senoji Prūsija / Pamedė, Varmė ir Natanga; Senovės Prūsija (Pamedė, Pagudė, Natangija, Semba), Lietuva",
+    lv: "Vecā Prūsija / Pamedija, Varme un Natanga; Senprūsija (Pamedija, Pogedija, Vārmija), Senprūsija (Pamedes, Pagudes, Natangija, Sambija), Lietuva",
   },
   tribe: {
-    en: "Old Prussians (Pomesanians, Warmians, Natangians)",
-    lt: "Senprūsiai (Pamedėnai, Varmiai, Natangai)",
-    lv: "Vecie prūši (Pamedieši, Varmieši, Natangi)",
+    en: "Old Prussians (Pomesanians, Warmians, Natangians); Pogesanians, Sambians), Lithuanians, Pruthenians",
+    lt: "Senprūsiai (Pamedėnai, Varmiai, Natangai); prūsai, pagudėnai, sambiai), Lietuviai",
+    lv: "Vecie prūši (Pamedieši, Varmieši, Natangi); pagudieši, sambieši), Lietuvieši",
   },
   period: {
     en: "13th Century (Treaty of Christburg, 1249)",
@@ -693,7 +834,51 @@ export const kurkeMeta: DeityMeta = {
     "Christoph Hartknoch: Alt- und neues Preussen (1684)",
     "Latvijas Nacionālā enciklopēdija: Jumis (https://enciklopedija.lv/skirklis/114881-Jumis)",
     "Visuotinė lietuvių enciklopedija: Christburgo taika (https://www.vle.lt/straipsnis/christburgo-taika/)",
+    "Treaty of Christburg (Vertrag von Christburg, Feb 7, 1249)",
+    "Peter von Dusburg: Chronicon Terrae Prussiae (1326)",
+    "Rowell, Stephen C.: Lithuania Ascending (Cambridge, 1994)",
+    "Visuotinė lietuvių enciklopedija: Kurka (https://www.vle.lt/straipsnis/kurka/)",
+    "Preussisches Urkundenbuch, Vol. 1, Part 1 (Treaty of Christburg 1249: 'Idolum Curche')",
+    "Sudauer Büchlein / Sudovian Book (c. 1520–1530; BRMŠ II, Vilnius, 2001)",
+    "Simon Grunau: Preussische Chronik (c. 1526; ed. M. Perlbach, Leipzig 1876)",
+    "Christoph Hartknoch: Alt- und neues Preussen (Frankfurt & Leipzig, 1684)",
+    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 1 & 2 (Vilnius, 1996/2001)",
+    "Vladimir Toporov: Prusskij jazyk: Slovar' (Moskva: Nauka, 1980)",
+    "Visuotinė lietuvių enciklopedija: Curcho / Kurkė (https://www.vle.lt/straipsnis/curcho/)",
+    "Treaty of Christburg (Pactum Christburgense, 1249)",
+    "Jan Długosz: Annales seu Cronicae incliti Regni Poloniae (1455–1480)",
+    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka (1582)",
+    "Rolandas Kregždys: Baltų mitologemų etimologijos žodynas (2012)",
+    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 1–2 (1996)",
+    "Krišjānis Barons: Latvju dainas (LD 28523-0)",
   ],
+  keywordsByLang: {
+    Curche: {
+      en: "Kurke",
+      lt: "Kurka",
+      lv: "Kurķis",
+    },
+    "Kurķis": {
+      en: "Kurke",
+      lt: "Kurka",
+      lv: "Kurķis",
+    },
+    Curcho: {
+      en: "Curcho",
+      lt: "Kurkė",
+      lv: "Kurķis",
+    },
+    Kirkis: {
+      en: "Chyurchas",
+      lt: "Kiurchas",
+      lv: "Ķirhis",
+    },
+    "Ķirhis": {
+      en: "Chyurchas",
+      lt: "Kiurchas",
+      lv: "Ķirhis",
+    },
+  },
 };
 
 export const aitvarasMeta: DeityMeta = {
@@ -710,22 +895,74 @@ export const aitvarasMeta: DeityMeta = {
     lt: "Aitvaras — naminis dvasinis būtis, pasirodantis kaip skrendantis ugninis žaltys ar kometos pėdsakas naktiniame danguje, atnešantis grūdų ir turtų šeimininkui, vogiant iš kaimynų.",
     lv: "Aitvaras ir mājas gars, kas izskatās kā lidojoša ugunīga čūska vai komētas svītra nakts debesīs, nesot graudu un bagātību savam saimniekam, zagjot no kaimiņiem.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(220, 100, 40, 0.28)",
   accent: "#e06030",
   altNames: {
-    en: "Aitvaras, Aitvaros",
-    lt: "Aitvaras",
-    lv: "Aitvaras",
+    en: "Aitvaras, Aitvaros, Pūķis",
+    lt: "Aitvaras, Pūķis",
+    lv: "Aitvaras, Pūķis",
   },
-  keywords: ["fire", "serpent", "wealth", "household"],
+  keywords: [
+    "fire",
+    "serpent",
+    "wealth",
+    "household",
+    "Pūķis",
+    "dragon",
+  ],
   gallery: [
     {
-      title: { en: "Comet-streak carving", lt: "Kometos brūkšnio drožinys", lv: "Komētas svītra grebums" },
-      medium: { en: "carved wood", lt: "drožinėtas medis", lv: "griests koks" },
-      note: { en: "Rooftop carving representing the Aitvaras's nightly flight.", lt: "Stogo drožinys, vaizduojantis Aitvaro naktinius skrydžius.", lv: "Jumta grebums, kas attēlo Aitvara naktiskos lidojumus." },
-    }
+      title: {
+        en: "Comet-streak carving",
+        lt: "Kometos brūkšnio drožinys",
+        lv: "Komētas svītra grebums",
+      },
+      medium: {
+        en: "carved wood",
+        lt: "drožinėtas medis",
+        lv: "griests koks",
+      },
+      note: {
+        en: "Rooftop carving representing the Aitvaras's nightly flight.",
+        lt: "Stogo drožinys, vaizduojantis Aitvaro naktinius skrydžius.",
+        lv: "Jumta grebums, kas attēlo Aitvara naktiskos lidojumus.",
+      },
+    },
+    {
+      title: {
+        en: "Amber fire-dragon amulet",
+        lt: "Gintarinis ugniagesio drakono amuletas",
+        lv: "Dzintara uguns-pūķa amulets",
+      },
+      medium: {
+        en: "Baltic amber",
+        lt: "Baltijos gintaras",
+        lv: "Baltijas dzintars",
+      },
+      note: {
+        en: "Worn by those seeking pūķis's favour, found in Latvian folk collections.",
+        lt: "Nešiojamas tų, kurie ieško pūķio palankumo; rastas latvių tautosakos kolekcijose.",
+        lv: "Nests tiem, kas meklē pūķa labvēlību; atrasts latviešu folkloras kolekcijās.",
+      },
+    },
+    {
+      title: {
+        en: "Charred roof-beam",
+        lt: "Sudegusi stogo sija",
+        lv: "Piesvilinēta jumta sija",
+      },
+      medium: {
+        en: "oak, pine pitch",
+        lt: "ąžuolas, pušų derva",
+        lv: "ozols, priedes darva",
+      },
+      note: {
+        en: "Evidence of pūķis visits — scorched entry point in a farmstead loft.",
+        lt: "Pūķio apsilankymų įrodymas — apdegęs įėjimo taškas ūkinio pastato palėpėje.",
+        lv: "Pūķa apciemojumu liecība — apdeguša ieeja saimniecības bēniņos.",
+      },
+    },
   ],
   locations: [
     {
@@ -738,22 +975,55 @@ export const aitvarasMeta: DeityMeta = {
       aura: "amber",
       deity: "aitvaras",
       significance: "Wealthy farm households credited their fortune to an Aitvaras living in the rafters.",
-    }
+    },
+    {
+      id: "rundale-fields",
+      name: "Rundale Fields",
+      coordinates: [56.41, 24.02],
+      region: "Latvia",
+      description: "The Zemgale plain where pūķis tales concentrate, near the Rundale estate.",
+      siteType: "Sacrifice / offering sites",
+      aura: "amber",
+      deity: "aitvaras",
+      significance: "Farmers who found scorched circles in grain fields believed pūķis had visited.",
+    },
+    {
+      id: "liepaja-shore",
+      name: "Liepāja Shore",
+      coordinates: [56.51, 21.01],
+      region: "Latvia",
+      description: "Coastal dunes where the flying fire-serpent was said to enter from the sea.",
+      siteType: "Springs, rivers, lakes with cult significance",
+      aura: "amber",
+      deity: "aitvaras",
+      significance: "Fishermen left grain on the dunes to invite prosperity and ward off bad catches.",
+    },
   ],
-  materialLegacy: ["Rooftop fire-serpent carvings", "Attic grain-offerings"],
+  materialLegacy: [
+    "Rooftop fire-serpent carvings",
+    "Attic grain-offerings",
+    "Flame-scorched grain offerings",
+    "Red-thread serpent charms",
+  ],
   symbols: [
-    { label: "Element", detail: "Fire and grain" },
-    { label: "Offerings", detail: "Omelet, grain, first milk — fed regularly to keep it loyal" }
+    {
+      label: "Element",
+      detail: "Fire and grain",
+    },
+    {
+      label: "Offerings",
+      detail: "Omelet, grain, first milk — fed regularly to keep it loyal",
+    },
   ],
   regionDetails: {
-    en: "Lithuania / Samogitia",
-    lt: "Lietuva / Žemaitija",
-    lv: "Lietuva / Žemaitija",
+    en: "Lithuania / Samogitia; Kurzeme / Zemgale / Lower Lithuania",
+    lt: "Lietuva / Žemaitija; Kuršas / Žiemgala / Pajūrio Lietuva",
+    lv: "Lietuva / Žemaitija; Kurzeme / Zemgale / Piekrastes Lietuva",
   },
   tribe: {
-    en: "Lithuanians",
-    lt: "Lietuviai",
-    lv: "Lietuvieši",
+    en: "Lithuanians; Latvians / Semigallians / Curonians",
+    lt: "Lietuviai; Latviai / Žiemgaliai / Kuršiai",
+    lv: "Lietuvieši; Latvieši / Zemgaļi / Kurši",
   },
   period: {
     en: "16th Century (Łasicki 1582, Mažvydas 1547), documented in Witch Trial Records",
@@ -764,8 +1034,19 @@ export const aitvarasMeta: DeityMeta = {
     "Martynas Mažvydas: Catechismus (1547)",
     "Jan Łasicki: De Diis Samagitarum (1582)",
     "Norbertas Vėlius: Mitinės būtybės lietuvių sakmėse: Aitvaras (1977)",
-    "Visuotinė lietuvių enciklopedija: Aitvaras (https://www.vle.lt/straipsnis/aitvaras/)"
+    "Visuotinė lietuvių enciklopedija: Aitvaras (https://www.vle.lt/straipsnis/aitvaras/)",
+    "Matthäus Praetorius: Deliciae Prussicae (~1690)",
+    "Pēteris Šmits: Latviešu pasakas un teikas (1925–37)",
+    "Latvijas Nacionālā enciklopēdija",
+    "Latvijas Nacionālā enciklopēdija (https://enciklopedija.lv/skirklis/P%C5%AB%C4%B7is)",
   ],
+  keywordsByLang: {
+    "Pūķis": {
+      en: "Pūķis",
+      lt: "Pūķis",
+      lv: "Pūķis",
+    },
+  },
 };
 
 export const laumesMeta: DeityMeta = {
@@ -782,8 +1063,7 @@ export const laumesMeta: DeityMeta = {
     lt: "Laumės (latv. Laumas) — senosios baltų mitinės būtybės ir moteriškos dvasios, siejamos su atmosferos vandenimis, verpimu, audimu, gimdymu ir moraliniu teisingumu, apdovanojančios darbščiuosius ir baudžiančios tinginystę.",
     lv: "Laumes (lietuviešu: Laumės) ir senas baltu mītiskās būtnes un dabas gari, kas saistīti ar atmosfēras ūdeņiem, vērpšanu, aušanu, dzemdībām un likteņa taisnīgumu, apbalvojot čaklās vērpējas un sodot slinkumu.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(120, 80, 160, 0.26)",
   accent: "#9060c0",
   altNames: {
@@ -791,13 +1071,33 @@ export const laumesMeta: DeityMeta = {
     lt: "Laumė, Laumės",
     lv: "Lauma, Laumas",
   },
-  keywords: ["fate", "weaving", "forest", "spirits", "water", "textiles", "spinning"],
+  keywords: [
+    "fate",
+    "weaving",
+    "forest",
+    "spirits",
+    "water",
+    "textiles",
+    "spinning",
+  ],
   gallery: [
     {
-      title: { en: "Linen spindle found in forest", lt: "Miške rasta lino verpstė", lv: "Mežā atrastā linu vārpsta" },
-      medium: { en: "carved bone", lt: "drožinėtas kaulas", lv: "griezts kauls" },
-      note: { en: "Laumės were said to leave their spindles and beaters behind when surprised at their nighttime work.", lt: "Sakoma, kad laumės palieka savo verpstis ir skalbiklius, kai jas užklumpa naktį.", lv: "Tika stāstīts, ka Laumes atstāj savas vārpstas un vāles, kad tās pārsteidz nakts darbā." },
-    }
+      title: {
+        en: "Linen spindle found in forest",
+        lt: "Miške rasta lino verpstė",
+        lv: "Mežā atrastā linu vārpsta",
+      },
+      medium: {
+        en: "carved bone",
+        lt: "drožinėtas kaulas",
+        lv: "griezts kauls",
+      },
+      note: {
+        en: "Laumės were said to leave their spindles and beaters behind when surprised at their nighttime work.",
+        lt: "Sakoma, kad laumės palieka savo verpstis ir skalbiklius, kai jas užklumpa naktį.",
+        lv: "Tika stāstīts, ka Laumes atstāj savas vārpstas un vāles, kad tās pārsteidz nakts darbā.",
+      },
+    },
   ],
   locations: [
     {
@@ -810,7 +1110,7 @@ export const laumesMeta: DeityMeta = {
       aura: "mist",
       deity: "laumes",
       significance: "Women left lengths of woven linen and thread at forest springs to honour the Laumės.",
-    }
+    },
   ],
   materialLegacy: [
     "Cult stones (Laumės akmenys / Laumių pirtys)",
@@ -818,10 +1118,22 @@ export const laumesMeta: DeityMeta = {
     "Belemnite lightning fossils (Laumės papai / pirštai)",
   ],
   symbols: [
-    { label: "Element", detail: "Atmospheric waters, rain, morning dew, and moonlight" },
-    { label: "Attributes", detail: "Wooden distaff (verpstė), spindle, linen yarn, and laundry beater" },
-    { label: "Fauna", detail: "Dragonfly (laumžirgis), toad/frog, and chicken/hen" },
-    { label: "Offerings", detail: "Linen cloth and thread, raw wool, freshly baked bread, milk, and eggs" },
+    {
+      label: "Element",
+      detail: "Atmospheric waters, rain, morning dew, and moonlight",
+    },
+    {
+      label: "Attributes",
+      detail: "Wooden distaff (verpstė), spindle, linen yarn, and laundry beater",
+    },
+    {
+      label: "Fauna",
+      detail: "Dragonfly (laumžirgis), toad/frog, and chicken/hen",
+    },
+    {
+      label: "Offerings",
+      detail: "Linen cloth and thread, raw wool, freshly baked bread, milk, and eggs",
+    },
   ],
   regionDetails: {
     en: "Pan-Baltic (Lithuania, Latvia, Old Prussia)",
@@ -864,8 +1176,7 @@ export const zaltysMeta: DeityMeta = {
     lt: "Žaltys — šventoji žalčio gyvatė, laikoma baltų namuose kaip namų sargybinis, maitinama pienu ir saugoma po židiniu — jos nužudymas buvo didžiausia įsivaizduojama šventvagystė.",
     lv: "Žaltys ir svētā zālāja čūska, kas turēta baltu mājās kā mājas aizstāvis, barota ar pienu un glabāta zem pavarda; tā nogalināšana bija vislielākais iedomājamais svētniecības pārkāpums.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1516912481808-3406841bd33c?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(60, 120, 80, 0.26)",
   accent: "#4a9e65",
   altNames: {
@@ -873,13 +1184,30 @@ export const zaltysMeta: DeityMeta = {
     lt: "Žaltys",
     lv: "Zalktis",
   },
-  keywords: ["snake", "household", "sacred", "protection"],
+  keywords: [
+    "snake",
+    "household",
+    "sacred",
+    "protection",
+  ],
   gallery: [
     {
-      title: { en: "Hearth snake shelter", lt: "Židinio žalčio prieglobstis", lv: "Pavarda čūskas patversme" },
-      medium: { en: "smooth river stones", lt: "lygūs upės akmenys", lv: "gludi upes akmeņi" },
-      note: { en: "Stones arranged at the base of the hearth to provide shelter for the sacred snake.", lt: "Akmenys sudėti prie židinio pamato suteikti prieglobstį šventajai gyvatei.", lv: "Akmeņi sakārtoti pie pavarda pamata, lai nodrošinātu pajumti svētajai čūskai." },
-    }
+      title: {
+        en: "Hearth snake shelter",
+        lt: "Židinio žalčio prieglobstis",
+        lv: "Pavarda čūskas patversme",
+      },
+      medium: {
+        en: "smooth river stones",
+        lt: "lygūs upės akmenys",
+        lv: "gludi upes akmeņi",
+      },
+      note: {
+        en: "Stones arranged at the base of the hearth to provide shelter for the sacred snake.",
+        lt: "Akmenys sudėti prie židinio pamato suteikti prieglobstį šventajai gyvatei.",
+        lv: "Akmeņi sakārtoti pie pavarda pamata, lai nodrošinātu pajumti svētajai čūskai.",
+      },
+    },
   ],
   locations: [
     {
@@ -892,12 +1220,21 @@ export const zaltysMeta: DeityMeta = {
       aura: "moss",
       deity: "zaltys",
       significance: "Milk bowls placed by hearths for the household snake.",
-    }
+    },
   ],
-  materialLegacy: ["Hearth-snake milk bowls", "Snake-motif amber pendants"],
+  materialLegacy: [
+    "Hearth-snake milk bowls",
+    "Snake-motif amber pendants",
+  ],
   symbols: [
-    { label: "Element", detail: "Earth and household fire" },
-    { label: "Offerings", detail: "Fresh milk, bread, warm hearth shelter" }
+    {
+      label: "Element",
+      detail: "Earth and household fire",
+    },
+    {
+      label: "Offerings",
+      detail: "Fresh milk, bread, warm hearth shelter",
+    },
   ],
   regionDetails: {
     en: "Pan-Baltic",
@@ -918,7 +1255,7 @@ export const zaltysMeta: DeityMeta = {
     "Jan Łasicki: De Diis Samagitarum (1582)",
     "Krišjānis Barons: Latvju dainas (1894–1915)",
     "Norbertas Vėlius: Senovės baltų pasaulėžiūra (1983)",
-    "Visuotinė lietuvių enciklopedija: Žaltys (https://www.vle.lt/straipsnis/zaltys/)"
+    "Visuotinė lietuvių enciklopedija: Žaltys (https://www.vle.lt/straipsnis/zaltys/)",
   ],
 };
 
@@ -936,8 +1273,7 @@ export const neringaMeta: DeityMeta = {
     lt: "Neringa — geranoriška lietuviška milžinė, sukūrusi Kuršių neriją, apklodama prijuostę smėlio ir nunešdama jį į jūrą, suformuodama didžiulę rėvą apsaugoti žvejus nuo drakono Naglio.",
     lv: "Neringa ir labestīgā lietuviešu milzene, kas, piepildījusi priekšautu ar smiltīm un aiznesdama tās jūrā, radīja Kuršu kāpas un lielisko smilšu lēzumu zvejas aizsardzībai pret pūķi Nagli.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(60, 120, 180, 0.24)",
   accent: "#4a90d0",
   altNames: {
@@ -945,31 +1281,57 @@ export const neringaMeta: DeityMeta = {
     lt: "Neringa",
     lv: "Neringa",
   },
-  keywords: ["giant", "coast", "creation", "sea"],
+  keywords: [
+    "giant",
+    "coast",
+    "creation",
+    "sea",
+  ],
   gallery: [
     {
-      title: { en: "Amber bead from Nida dunes", lt: "Gintaro karoliukas iš Nidos kopų", lv: "Dzintara pērlīte no Nidas kāpām" },
-      medium: { en: "Baltic amber", lt: "Baltijos gintaras", lv: "Baltijas dzintars" },
-      note: { en: "Amber beads found at her feet according to legend.", lt: "Gintaro karoliai, rasti prie jos kojų pagal legendą.", lv: "Dzintara pērlītes atrasts pie viņas kājām saskaņā ar leģendu." },
-    }
+      title: {
+        en: "Amber bead from Nida dunes",
+        lt: "Gintaro karoliukas iš Nidos kopų",
+        lv: "Dzintara pērlīte no Nidas kāpām",
+      },
+      medium: {
+        en: "Baltic amber",
+        lt: "Baltijos gintaras",
+        lv: "Baltijas dzintars",
+      },
+      note: {
+        en: "Amber beads found at her feet according to legend.",
+        lt: "Gintaro karoliai, rasti prie jos kojų pagal legendą.",
+        lv: "Dzintara pērlītes atrasts pie viņas kājām saskaņā ar leģendu.",
+      },
+    },
   ],
   locations: [
     {
       id: "nida-dunes",
       name: "Nida Dunes",
-      coordinates: [55.3, 21.0],
+      coordinates: [55.3, 21],
       region: "Lithuania",
       description: "The high amber-coloured dunes of the Curonian Spit, shaped by Neringa in legend.",
       siteType: "Legendary creation sites",
       aura: "amber",
       deity: "neringa",
       significance: "Fishermen still pour drops of amber-coloured ale into the surf before long voyages.",
-    }
+    },
   ],
-  materialLegacy: ["Amber sculptures on Curonian coast", "Fishermen's votive offerings"],
+  materialLegacy: [
+    "Amber sculptures on Curonian coast",
+    "Fishermen's votive offerings",
+  ],
   symbols: [
-    { label: "Element", detail: "Sand, sea, creation" },
-    { label: "Offerings", detail: "Amber, first fish of season, amber-ale libation" }
+    {
+      label: "Element",
+      detail: "Sand, sea, creation",
+    },
+    {
+      label: "Offerings",
+      detail: "Amber, first fish of season, amber-ale libation",
+    },
   ],
   regionDetails: {
     en: "Lithuanian Coast / Curonian Spit",
@@ -991,7 +1353,7 @@ export const neringaMeta: DeityMeta = {
     "Jonas Basanavičius: Lietuviškos pasakos (1898–1902)",
     "Norbertas Vėlius: Chtoninis lietuvių tautosakos pasaulis (1987)",
     "Visuotinė lietuvių enciklopedija: Neringa (https://www.vle.lt/)",
-    "Visuotinė lietuvių enciklopedija: Neringa (https://www.vle.lt/straipsnis/neringa/)"
+    "Visuotinė lietuvių enciklopedija: Neringa (https://www.vle.lt/straipsnis/neringa/)",
   ],
 };
 
@@ -1009,8 +1371,7 @@ export const sovijusMeta: DeityMeta = {
     lt: "Sovijus — legendinis lietuvių herojus, po mirties pareikalavęs jį sudeginti, o ne palaidoti, devynis kartus nusileisdamas per požemio vartus, kol jo sūnūs pagaliau sudegino jo kūną, įkurdami baltų kremavimo papročius.",
     lv: "Sovijs bija leģendārs lietuviešu varonis, kurš pēc nāves pieprasīja, lai viņu sadedzina, nevis apraktu; viņš deviņas reizes nonāca pazemes vārtos, līdz viņa dēli beidzot sadedzināja viņa ķermeni, dibinot baltu kremācijas tradīcijas.",
   },
-  heroImage:
-    "https://images.unsplash.com/photo-1625043658498-40c22e2a4ca7?auto=format&fit=crop&w=1600&q=80",
+  heroImage: "https://images.unsplash.com/photo-1625043658498-40c22e2a4ca7?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(200, 80, 50, 0.26)",
   accent: "#d06040",
   altNames: {
@@ -1018,13 +1379,30 @@ export const sovijusMeta: DeityMeta = {
     lt: "Sovijus",
     lv: "Sovijs",
   },
-  keywords: ["cremation", "afterlife", "fire", "ancestor"],
+  keywords: [
+    "cremation",
+    "afterlife",
+    "fire",
+    "ancestor",
+  ],
   gallery: [
     {
-      title: { en: "Funerary pyre reconstruction", lt: "Laidotuvių laužo rekonstrukcija", lv: "Bēru sārta rekonstrukcija" },
-      medium: { en: "oak and pine", lt: "ąžuolas ir pušis", lv: "ozols un priede" },
-      note: { en: "The pre-Christian Lithuanian funeral rite introduced according to legend by Sovijus.", lt: "Ikrikščioniška lietuvių laidotuvių apeiga, pagal legendą pristatyta Sovijaus.", lv: "Pirms-kristīgais lietuviešu bēru rituāls, ko pēc leģendas ieviesa Sovijus." },
-    }
+      title: {
+        en: "Funerary pyre reconstruction",
+        lt: "Laidotuvių laužo rekonstrukcija",
+        lv: "Bēru sārta rekonstrukcija",
+      },
+      medium: {
+        en: "oak and pine",
+        lt: "ąžuolas ir pušis",
+        lv: "ozols un priede",
+      },
+      note: {
+        en: "The pre-Christian Lithuanian funeral rite introduced according to legend by Sovijus.",
+        lt: "Ikrikščioniška lietuvių laidotuvių apeiga, pagal legendą pristatyta Sovijaus.",
+        lv: "Pirms-kristīgais lietuviešu bēru rituāls, ko pēc leģendas ieviesa Sovijus.",
+      },
+    },
   ],
   locations: [
     {
@@ -1037,12 +1415,21 @@ export const sovijusMeta: DeityMeta = {
       aura: "amber",
       deity: "sovijus",
       significance: "Pre-Christian cremation burials performed here, with ashes placed in urns beneath mounds.",
-    }
+    },
   ],
-  materialLegacy: ["Cremation urn burials across Baltic region", "Fire-starting ritual tools"],
+  materialLegacy: [
+    "Cremation urn burials across Baltic region",
+    "Fire-starting ritual tools",
+  ],
   symbols: [
-    { label: "Element", detail: "Purifying fire" },
-    { label: "Offerings", detail: "Cremation fire, grain—placed in funerary urn" }
+    {
+      label: "Element",
+      detail: "Purifying fire",
+    },
+    {
+      label: "Offerings",
+      detail: "Cremation fire, grain—placed in funerary urn",
+    },
   ],
   regionDetails: {
     en: "Lithuania",
@@ -1064,81 +1451,7 @@ export const sovijusMeta: DeityMeta = {
     "Gintaras Beresnevičius: Dausos (1990) ir Baltų religinės reformos (1995)",
     "Algirdas Julius Greimas: Apie dievus ir žmones (1979)",
     "Visuotinė lietuvių enciklopedija: Sovijaus mitas (https://www.vle.lt/)",
-    "Visuotinė lietuvių enciklopedija: Sovijus (https://www.vle.lt/straipsnis/sovijus/)"
-  ],
-};
-
-export const praamziusMeta: DeityMeta = {
-  slug: "praamzius",
-  name: "Praamžius",
-  altNames: {
-    en: "Praamžius, Pramžius, Praamžis",
-    lt: "Praamžius, Pramžius, Prakorimas",
-    lv: "Praamžius, Debesu tēvs",
-  },
-  domain: "God",
-  epithet: {
-    en: "Primordial Lord of eternity and cosmic order",
-    lt: "Amžinybės, laiko ir visuotinės darnos kūrėjas",
-    lv: "Mūžības, laika un pirmatnējās kārtības valdnieks",
-  },
-  summary: {
-    en: "Praamžius (also Pramžius, Prakorimas) is the supreme Lithuanian theonym and epithet for the primordial celestial creator, representing beginningless time, the Great Deluge, and the establishment of cosmic moral order.",
-    lt: "Praamžius (Pramžius, Prakorimas) — aukščiausiojo dangaus dievo teonimas ir epitetas lietuvių mitologijoje, reiškiantis bepradį laiką, kosminę tvarką, Didįjį tvaną ir pasaulio atgimimą.",
-    lv: "Praamžius (Pramžius, Prakorimas) ir augstākā debesu dieva vārds un epitets lietuviešu mitoloģijā, kas iemieso mūžību, pirmatnējo laiku, Lielos plūdus un kosmiskās kārtības pamatus.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Eternity", "Time", "First Cause", "Creation", "Cosmic Order", "Deluge", "Rainbow"],
-  gallery: [],
-  locations: [
-    {
-      id: "rambynas-hill",
-      name: "Rambynas Sacred Hill",
-      coordinates: [55.086, 21.905],
-      region: "Lithuania",
-      description: "A famous sacred mountain on the Nemunas river where sacred fires and libations were offered to the supreme celestial orderer in folklore and Romantic mythology.",
-      siteType: "Sacred hilltops",
-      aura: "sky",
-      deity: "praamzius",
-      significance: "Sacred hill site documented in Romantic mythology and deluge folktales where sky offerings were dedicated to Praamžius.",
-    }
-  ],
-  materialLegacy: [
-    "Sacred hill altar sites (alkakalniai)",
-    "Oak grove libation sanctuaries",
-    "Deluge myth and rainbow folklore cycles",
-  ],
-  symbols: [
-    { label: "Element", detail: "Celestial sky vault, daylight, and rainbow (Linksminė)" },
-    { label: "Attributes", detail: "Cosmic nutshell of salvation, traveler's staff, endless circle" },
-    { label: "Flora", detail: "Sacred oak (ąžuolas) and hazelnut (riešutas)" },
-    { label: "Offerings", detail: "Mead and beer libations, spring water, first fruits of harvest" },
-  ],
-  regionDetails: {
-    en: "Lithuania, Samogitia & Pan-Baltic",
-    lt: "Lietuva, Žemaitija ir visos baltų žemės",
-    lv: "Lietuva, Žemaitija un visas baltu zemes",
-  },
-  tribe: {
-    en: "Lithuanians, Samogitians, Balts",
-    lt: "Lietuviai, žemaičiai, baltai",
-    lv: "Lietuvieši, žemaiši, balti",
-  },
-  period: {
-    en: "Archaic deluge folklore recorded 16th–19th c. (Stryjkowski 1582, Narbutt 1835)",
-    lt: "Archajiškoji tvanų tautosaka, užfiksuota XVI–XIX a. (Strijkovskis 1582, Narbutas 1835)",
-    lv: "Arhaiskā plūdu folklora, fiksēta 16.–19. gs. (Strijkovskis 1582, Narbuts 1835)",
-  },
-  references: [
-    "Teodor Narbutt: Mitologia litewska (1835)",
-    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 1 (1996)",
-    "Algirdas Julius Greimas: Apie dievus ir žmones (1979)",
-    "Gintaras Beresnevičius: Lietuvių religija ir mitologija (2004)",
-    "Maciej Stryjkowski: Kronika polska, litewska, żmódzka (1582: 'Prokorimos')",
-    "Visuotinė lietuvių enciklopedija: Praamžius (https://www.vle.lt/straipsnis/praamzius/)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/10255-latvie%C5%A1u-mitolo%C4%A3ija)",
+    "Visuotinė lietuvių enciklopedija: Sovijus (https://www.vle.lt/straipsnis/sovijus/)",
   ],
 };
 
@@ -1164,7 +1477,14 @@ export const zvorunaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(60, 80, 60, 0.28)",
   accent: "#4a7a5a",
-  keywords: ["Hunt", "Wild Animals", "Forest", "Wolves", "Game", "Medeina"],
+  keywords: [
+    "Hunt",
+    "Wild Animals",
+    "Forest",
+    "Wolves",
+    "Game",
+    "Medeina",
+  ],
   gallery: [],
   locations: [
     {
@@ -1177,7 +1497,7 @@ export const zvorunaMeta: DeityMeta = {
       aura: "moss",
       deity: "zvoruna",
       significance: "Sacred grove complex identified by archaeologists where hunters made offerings to the sovereign mistress of wolves and wild beasts.",
-    }
+    },
   ],
   materialLegacy: [
     "Sacred cult stones (Kiškių bažnyčios / Vilko pėdos)",
@@ -1185,10 +1505,22 @@ export const zvorunaMeta: DeityMeta = {
     "Wolf tooth and claw protective talismans",
   ],
   symbols: [
-    { label: "Fauna", detail: "Wolf (her holy hound), hare, bear, stag, and elk" },
-    { label: "Attributes", detail: "Zoomorphic wolf-maiden form (vilkmergė), sacred grove canopy" },
-    { label: "Element", detail: "Dense primeval forest, autumn twilight, and hunting trail" },
-    { label: "Offerings", detail: "First portion of game (meat, fat, blood), bread, salt, and honey at tree roots" },
+    {
+      label: "Fauna",
+      detail: "Wolf (her holy hound), hare, bear, stag, and elk",
+    },
+    {
+      label: "Attributes",
+      detail: "Zoomorphic wolf-maiden form (vilkmergė), sacred grove canopy",
+    },
+    {
+      label: "Element",
+      detail: "Dense primeval forest, autumn twilight, and hunting trail",
+    },
+    {
+      label: "Offerings",
+      detail: "First portion of game (meat, fat, blood), bread, salt, and honey at tree roots",
+    },
   ],
   regionDetails: {
     en: "Lithuania (Aukštaitija, Samogitia) & Pan-Baltic",
@@ -1221,9 +1553,9 @@ export const zemepatisMeta: DeityMeta = {
   slug: "zemepatis",
   name: "Žemėpatis",
   altNames: {
-    en: "Žemėpatis, Žemėpatys, Žemininkas",
+    en: "Žemėpatis, Žemėpatys, Žemininkas, Ziemiennik",
     lt: "Žemėpatis, Žemėpatys, Žemininkas",
-    lv: "Žemēpatis, Mājas kungs, Sētas tēvs",
+    lv: "Žemēpatis, Mājas kungs, Sētas tēvs, Zemes sargs, Žemininkas",
   },
   domain: "God",
   epithet: {
@@ -1239,7 +1571,21 @@ export const zemepatisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(60, 80, 60, 0.28)",
   accent: "#7a8a4a",
-  keywords: ["Farmstead", "Cultivated Land", "Boundaries", "Domestic Prosperity", "Žaltys", "Sambariai"],
+  keywords: [
+    "Farmstead",
+    "Cultivated Land",
+    "Boundaries",
+    "Domestic Prosperity",
+    "Žaltys",
+    "Sambariai",
+    "Žemininkas",
+    "Zemes sargs",
+    "Earth stewardship",
+    "Agricultural fertility",
+    "Ancestor bonds",
+    "First-harvest",
+    "Sacred snake",
+  ],
   gallery: [],
   locations: [
     {
@@ -1252,7 +1598,18 @@ export const zemepatisMeta: DeityMeta = {
       aura: "green",
       deity: "zemepatis",
       significance: "Bread, ale, and threshold libations were poured at farmstead boundary stones each spring to invoke Žemėpatis' protection over fields and livestock.",
-    }
+    },
+    {
+      id: "samogitia-field-earth-altar",
+      name: "First-Harvest Field Altar, Samogitia",
+      coordinates: [55.9, 22.3],
+      region: "Lithuania",
+      description: "A field altar at a traditional farmstead in Samogitia where the first sheaf of grain was offered to Žemininkas.",
+      siteType: "Field altars",
+      aura: "moss",
+      deity: "zemepatis",
+      significance: "Each farmer's personal bond with their soil was renewed annually at this altar; the offering of first grain acknowledged Žemininkas as mediator between the living and ancestral dead.",
+    },
   ],
   materialLegacy: [
     "Farmstead boundary stones (ežių akmenys)",
@@ -1260,15 +1617,31 @@ export const zemepatisMeta: DeityMeta = {
     "Ceremonial beer ladles (kaušai) and first-furrow offering cups",
   ],
   symbols: [
-    { label: "Fauna", detail: "Žaltys / grass snake (sacred domestic guardian), black rooster" },
-    { label: "Attributes", detail: "Ceremonial beer ladle (kaušas), sheaf of ripe rye, bread loaf, boundary furrow" },
-    { label: "Element", detail: "Cultivated soil, farmstead courtyard, hearth, granary (svirnas / klėtis)" },
-    { label: "Offerings", detail: "Freshly baked rye bread, barley beer (sambarinis alus), milk, poultry, first grain" },
+    {
+      label: "Fauna",
+      detail: "Žaltys / grass snake (sacred domestic guardian), black rooster",
+    },
+    {
+      label: "Attributes",
+      detail: "Ceremonial beer ladle (kaušas), sheaf of ripe rye, bread loaf, boundary furrow",
+    },
+    {
+      label: "Element",
+      detail: "Cultivated soil, farmstead courtyard, hearth, granary (svirnas / klėtis)",
+    },
+    {
+      label: "Offerings",
+      detail: "Freshly baked rye bread, barley beer (sambarinis alus), milk, poultry, first grain",
+    },
+    {
+      label: "Sacred symbols",
+      detail: "Grass snake (žaltys), Dark sourdough loaf, Iron plowshare, Nine-grain harvest sheaf, Threshold stone",
+    },
   ],
   regionDetails: {
-    en: "Lithuania (Aukštaitija, Samogitia, Lithuania Minor) & Baltic",
-    lt: "Lietuva (Aukštaitija, Žemaitija, Mažoji Lietuva) ir baltų kraštai",
-    lv: "Lietuva (Augštaitija, Žemaitija, Mazā Lietuva) un baltu zemes",
+    en: "Lithuania (Aukštaitija, Samogitia, Lithuania Minor) & Baltic; Lithuania (Samogitia)",
+    lt: "Lietuva (Aukštaitija, Žemaitija, Mažoji Lietuva) ir baltų kraštai; Lietuva (Žemaitija)",
+    lv: "Lietuva (Augštaitija, Žemaitija, Mazā Lietuva) un baltu zemes; Lietuva (Žemaitija)",
   },
   tribe: {
     en: "Lithuanians, Samogitians, Balts",
@@ -1289,7 +1662,25 @@ export const zemepatisMeta: DeityMeta = {
     "Visuotinė lietuvių enciklopedija: Žemėpatis (https://www.vle.lt/straipsnis/zemepatis/)",
     "Visuotinė lietuvių enciklopedija: Dimstipatis (https://www.vle.lt/straipsnis/dimstipatis/)",
     "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/153186-latvie%C5%A1u-mitolo%C4%A3ija)",
+    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka (1582)",
+    "Jan Łasicki: De diis Samagitarum caeterorumque Sarmatarum et falsorum Christianorum (1582; publ. 1615)",
+    "Martynas Mažvydas: Catechismus (1547)",
+    "Algirdas Julius Greimas: Apie dievus ir žmones (1979/1990)",
+    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai, Vol. 2 (1996)",
+    "Krišjānis Barons: Latvju dainas (LD 27519-0)",
   ],
+  keywordsByLang: {
+    "Žemininkas": {
+      en: "Ziemiennik",
+      lt: "Žemėpatis",
+      lv: "Zemes sargs",
+    },
+    "Zemes sargs": {
+      en: "Ziemiennik",
+      lt: "Žemėpatis",
+      lv: "Zemes sargs",
+    },
+  },
 };
 
 export const gabjaujaMeta: DeityMeta = {
@@ -1314,7 +1705,15 @@ export const gabjaujaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Harvest", "Grain barn", "Fire", "Agricultural safety", "Threshing", "Jauja", "Rija"],
+  keywords: [
+    "Harvest",
+    "Grain barn",
+    "Fire",
+    "Agricultural safety",
+    "Threshing",
+    "Jauja",
+    "Rija",
+  ],
   gallery: [],
   locations: [
     {
@@ -1327,7 +1726,7 @@ export const gabjaujaMeta: DeityMeta = {
       aura: "amber",
       deity: "gabjauja",
       significance: "A small fire was kept burning in the barn's drying chamber; bread loaves and the first sheaf of the harvest were offered to Gabjauja before threshing began.",
-    }
+    },
   ],
   materialLegacy: [
     "Fieldstone kiln hearths (jaujos krosnys / krāsnis)",
@@ -1335,10 +1734,22 @@ export const gabjaujaMeta: DeityMeta = {
     "Preserved timber threshing barns (jaujos / rijas)",
   ],
   symbols: [
-    { label: "Element", detail: "Kiln fire, glowing embers, grain drying racks (ardai / ārdi)" },
-    { label: "Fauna", detail: "Solid-colored rooster (black or white, solar/fire bird)" },
-    { label: "Attributes", detail: "Kiln hearth stones, sheaf of unthreshed rye, threshing flail (spragilas), bread loaf" },
-    { label: "Offerings", detail: "Boiled rooster, freshly baked bread from new grain, beer poured onto hot kiln stones" },
+    {
+      label: "Element",
+      detail: "Kiln fire, glowing embers, grain drying racks (ardai / ārdi)",
+    },
+    {
+      label: "Fauna",
+      detail: "Solid-colored rooster (black or white, solar/fire bird)",
+    },
+    {
+      label: "Attributes",
+      detail: "Kiln hearth stones, sheaf of unthreshed rye, threshing flail (spragilas), bread loaf",
+    },
+    {
+      label: "Offerings",
+      detail: "Boiled rooster, freshly baked bread from new grain, beer poured onto hot kiln stones",
+    },
   ],
   regionDetails: {
     en: "Lithuania (Samogitia, Aukštaitija, Lithuania Minor) & Baltic",
@@ -1389,7 +1800,15 @@ export const pilvytisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Wealth", "Abundance", "Granaries", "Prosperity", "Material security", "Old Prussia", "Pilnitis"],
+  keywords: [
+    "Wealth",
+    "Abundance",
+    "Granaries",
+    "Prosperity",
+    "Material security",
+    "Old Prussia",
+    "Pilnitis",
+  ],
   gallery: [],
   locations: [
     {
@@ -1402,16 +1821,25 @@ export const pilvytisMeta: DeityMeta = {
       aura: "amber",
       deity: "pilvytis",
       significance: "First portions of every harvest were set aside and ritually offered to Pilvytis (Pilwitus) to ensure the granary remained full through the winter months.",
-    }
+    },
   ],
   materialLegacy: [
     "Historic timber granaries (klėtys / svirnai) and grain bins (aruodai)",
     "Wooden grain measures (saikai / pūrai) and harvest storage vessels",
   ],
   symbols: [
-    { label: "Domain", detail: "Material wealth, harvest abundance, overflowing granaries" },
-    { label: "Attributes", detail: "Grain bins (aruodai), sheaf of heavy ears, wooden grain measure, beer scoop" },
-    { label: "Offerings", detail: "First measure of threshed grain, newly baked bread, spring beer libation" },
+    {
+      label: "Domain",
+      detail: "Material wealth, harvest abundance, overflowing granaries",
+    },
+    {
+      label: "Attributes",
+      detail: "Grain bins (aruodai), sheaf of heavy ears, wooden grain measure, beer scoop",
+    },
+    {
+      label: "Offerings",
+      detail: "First measure of threshed grain, newly baked bread, spring beer libation",
+    },
   ],
   regionDetails: {
     en: "Old Prussia (Sūduva, Sambia, Pomesania) & Baltic",
@@ -1463,29 +1891,46 @@ export const birzulisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Birch forest", "Spring sap", "Renewal", "White birch", "Spring", "Lake Biržulis", "Samogitia"],
+  keywords: [
+    "Birch forest",
+    "Spring sap",
+    "Renewal",
+    "White birch",
+    "Spring",
+    "Lake Biržulis",
+    "Samogitia",
+  ],
   gallery: [],
   locations: [
     {
       id: "samogitia-birzulis-lake",
       name: "Lake Biržulis Sacred Grove",
-      coordinates: [55.770, 22.428],
+      coordinates: [55.77, 22.428],
       region: "Lithuania",
       description: "A stand of ancient white birches near Lake Biržulis in Telšiai district (Samogitia), an ancient sacral landscape associated with spring sap-rise rites.",
       siteType: "Sacred groves",
       aura: "green",
       deity: "birzulis",
       significance: "In early spring, small clay cups of fresh birch sap were left at the grove's oldest tree as offerings to honour the spirit of forest renewal.",
-    }
+    },
   ],
   materialLegacy: [
     "Lake Biržulis archaeological complex (Donkalnis and Spiginas Mesolithic/Neolithic ritual sites)",
     "Traditional birch-bark vessels (tošinės dėžutės) and spring sap collection tools",
   ],
   symbols: [
-    { label: "Flora", detail: "White birch (Betula pendula), birch bark (tošis / tāss), green catkins" },
-    { label: "Attributes", detail: "Spring sap (beržų sula / bērzu sula), Whitsuntide green boughs (meijas), bathhouse whisk (vanta)" },
-    { label: "Domain", detail: "Vernal sap rise, birch groves, seasonal forest renewal" },
+    {
+      label: "Flora",
+      detail: "White birch (Betula pendula), birch bark (tošis / tāss), green catkins",
+    },
+    {
+      label: "Attributes",
+      detail: "Spring sap (beržų sula / bērzu sula), Whitsuntide green boughs (meijas), bathhouse whisk (vanta)",
+    },
+    {
+      label: "Domain",
+      detail: "Vernal sap rise, birch groves, seasonal forest renewal",
+    },
   ],
   regionDetails: {
     en: "Lithuania (Samogitia, Aukštaitija) & Baltic",
@@ -1535,7 +1980,15 @@ export const kirnisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Cherry trees", "Orchards", "Harvest", "Fruit", "Spring blossom", "Plateliai", "Samogitia"],
+  keywords: [
+    "Cherry trees",
+    "Orchards",
+    "Harvest",
+    "Fruit",
+    "Spring blossom",
+    "Plateliai",
+    "Samogitia",
+  ],
   gallery: [],
   locations: [
     {
@@ -1548,16 +2001,25 @@ export const kirnisMeta: DeityMeta = {
       aura: "green",
       deity: "kirnis",
       significance: "Site of the 16th-century recorded rite where wax candles were fixed in tree branches and cockerels offered to propitiate the guardian of orchard trees.",
-    }
+    },
   ],
   materialLegacy: [
     "Lake Plateliai Castle Island (Pilies sala) archaeological complex and medieval bridge site",
     "Traditional Baltic orchard candle-lighting and apiary protection traditions",
   ],
   symbols: [
-    { label: "Flora", detail: "Wild cherry (Prunus cerasus / padus), flowering brushwood, swamp copses (kirna)" },
-    { label: "Sacred offerings", detail: "Slaughtered cockerel (gallus mactatus), lit wax candles (candelas cereas) fixed in branches" },
-    { label: "Domain", detail: "Orchards, lake fortress groves, marshland brushwood" },
+    {
+      label: "Flora",
+      detail: "Wild cherry (Prunus cerasus / padus), flowering brushwood, swamp copses (kirna)",
+    },
+    {
+      label: "Sacred offerings",
+      detail: "Slaughtered cockerel (gallus mactatus), lit wax candles (candelas cereas) fixed in branches",
+    },
+    {
+      label: "Domain",
+      detail: "Orchards, lake fortress groves, marshland brushwood",
+    },
   ],
   regionDetails: {
     en: "Lithuania (Samogitia) & Baltic",
@@ -1585,81 +2047,6 @@ export const kirnisMeta: DeityMeta = {
   ],
 };
 
-export const dievaDeliMeta: DeityMeta = {
-  slug: "dieva-deli",
-  name: "Dieva dēli",
-  altNames: {
-    en: "Dieva dēli, Sons of Dievs, Baltic Divine Twins",
-    lt: "Dieva dēli, Dievo sūneliai, Ašvieniai",
-    lv: "Dieva dēli, Debesu jātnieki",
-  },
-  domain: "God",
-  epithet: {
-    en: "Divine Twins, Celestial Horse-Riders of the Sky",
-    lt: "Dieviškieji dvyniai, dangiškieji žirgininkai",
-    lv: "Dieva dēli — debesu jātnieki un zvaigžņu brāļi",
-  },
-  summary: {
-    en: "Dieva dēli are the celestial divine twins of Baltic mythology, direct cognates to the Proto-Indo-European Divine Twins (*Diwós Sūnéwes, Vedic Aśvins, Greek Dioskouroi). Riding across the Sky Mountain on golden or gray steeds, they court the Daughters of the Sun (Saules meitas), unlock the earth in spring, and serve as the supreme protectors of horses and travelers.",
-    lt: "Dieva dēli (liet. Dievo sūneliai / Ašvieniai) — baltų mitologijos dieviškieji dvyniai, tiesiogiai tęsiantys indoeuropiečių dangiškųjų dvynių tradiciją (*Diwós Sūnéwes, vedų Ašvinus, graikų Dioskūrus). Jodami per Dangaus kalną auksiniais ar širvais žirgais, jie veda Saulės dukteris, atrakina žemę pavasariui ir globoja arklius bei keliautojus.",
-    lv: "Dieva dēli ir latviešu un baltu mitoloģijas debesu dvīņi, kas tieši pārmanto protoindoeiropiešu dievišķo dvīņu tradīciju (*Diwós Sūnéwes, vēdiskos Ašvinus, sengrieķu Dioskūrus). Jājot pa Debesu kalnu uz zelta vai pelēkiem zirgiem, viņi prec Saules meitas, atslēdz zemi pavasarim un ir augstākie zirgu un ceļinieku aizbildņi.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Divine twins", "Horses", "Celestial riders", "Agriculture", "Protection", "Debesu kalns", "Saules meitas"],
-  gallery: [],
-  locations: [
-    {
-      id: "vidzeme-twin-hilltop",
-      name: "Vidzeme Twin Hilltop",
-      coordinates: [56.870, 25.960],
-      region: "Latvia",
-      description: "A pair of adjacent hilltops in the Vidzeme highlands associated with the divine twins, where Midsummer horse races were held in their honour.",
-      siteType: "Sacred hilltops",
-      aura: "sky",
-      deity: "dieva-deli",
-      significance: "At summer solstice and spring horse turnout, young men raced horses between the twin hills to re-enact the celestial ride of the Dieva dēli courting the Daughters of the Sun.",
-    }
-  ],
-  materialLegacy: [
-    "Crossed horse-head roof gable carvings (žirgeliai / lėkiai / zirgu galvas) in traditional Baltic wooden architecture",
-    "Spring horse-blessing, nocturnal pasturing, and egg-offering traditions (Ūsiņi / Jurginės) across Latvia and Lithuania",
-    "Sacred twin-hilltop landscape complexes in Vidzeme and Aukštaitija",
-  ],
-  symbols: [
-    { label: "Celestial fauna", detail: "Pair of matching steeds (pelēki, zelta, sirmi zirgi / širvi žirgeliai)" },
-    { label: "Astral regalia", detail: "Golden spurs (zelta pieši), silver riding coats, golden whips and swords, morning dew (rasa)" },
-    { label: "Architectural emblem", detail: "Crossed horse heads (žirgeliai / zirgu galvas / lėkiai) on roof gables" },
-    { label: "Sacred realm", detail: "Sky Mountain (Debesu kalns), morning horizon, celestial sea, horse stables" },
-  ],
-  regionDetails: {
-    en: "Latvia, Lithuania (Pan-Baltic)",
-    lt: "Latvija, Lietuva (visos Baltijos gentys)",
-    lv: "Latvija, Lietuva (visas Baltijas ciltis)",
-  },
-  tribe: {
-    en: "All Baltic tribes (Pan-Baltic)",
-    lt: "Visos baltų gentys",
-    lv: "Visas Baltijas ciltis",
-  },
-  period: {
-    en: "Proto-Indo-European origin; documented in 19th–20th c. dainas",
-    lt: "Protoindoeuropietiška kilmė; dokumentuota 19–20 a. dainose",
-    lv: "Protoindoeiropiešu izcelsme; dokumentēta 19.–20. gs. dainās",
-  },
-  references: [
-    "Haralds Biezais: Die himmlische Götterfamilie der alten Letten (1972)",
-    "Krišjānis Barons: Latvju dainas (Dainu skapis, LD 33731–34075: Debesu sēta)",
-    "Pēteris Šmits: Latviešu mitoloģija (1926)",
-    "Algirdas Julius Greimas: Apie dievus ir žmones (1979)",
-    "Norbertas Vėlius: Senovės baltų pasaulėžiūra (1983)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/10307-latvie%C5%A1u-mitolo%C4%A3ija)",
-    "Latvijas Nacionālā enciklopēdija: Ūsiņi (https://enciklopedija.lv/skirklis/114948-%C5%AAsi%C5%86i)",
-    "Visuotinė lietuvių enciklopedija: Dioskūrai (https://www.vle.lt/straipsnis/dioskurai/)",
-  ],
-};
-
 export const saulesMeitasMeta: DeityMeta = {
   slug: "saules-meitas",
   name: "Saules meitas",
@@ -1682,18 +2069,38 @@ export const saulesMeitasMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Sunlight", "Weaving", "Celestial maidens", "Dawn/dusk", "Dowry", "Debesu kāzas", "Dieva dēli"],
+  keywords: [
+    "Sunlight",
+    "Weaving",
+    "Celestial maidens",
+    "Dawn/dusk",
+    "Dowry",
+    "Debesu kāzas",
+    "Dieva dēli",
+  ],
   symbols: [
-    { label: "Sacred light & dew", detail: "Morning dew (rasa), dawn twilight, sunset glow, sunbeams" },
-    { label: "Celestial regalia", detail: "Golden crown (zelta vainags / kronis), golden ring (zelta gredzentiņš), silver brooches (saktas), golden shoes (zelta kurpes)" },
-    { label: "Textile & craft tools", detail: "Golden distaff (zelta ērkulis), golden loom, silver hay rake, gossamer bee-wing shawls (bites spārnu villainītes)" },
-    { label: "Sacred realm", detail: "Sky Mountain (Debesu kalns), Tree of Dawn (Austras koks), celestial Sea shore (Debesu jūra)" },
+    {
+      label: "Sacred light & dew",
+      detail: "Morning dew (rasa), dawn twilight, sunset glow, sunbeams",
+    },
+    {
+      label: "Celestial regalia",
+      detail: "Golden crown (zelta vainags / kronis), golden ring (zelta gredzentiņš), silver brooches (saktas), golden shoes (zelta kurpes)",
+    },
+    {
+      label: "Textile & craft tools",
+      detail: "Golden distaff (zelta ērkulis), golden loom, silver hay rake, gossamer bee-wing shawls (bites spārnu villainītes)",
+    },
+    {
+      label: "Sacred realm",
+      detail: "Sky Mountain (Debesu kalns), Tree of Dawn (Austras koks), celestial Sea shore (Debesu jūra)",
+    },
   ],
   locations: [
     {
       id: "latvia-amber-shore-sun",
       name: "Amber Shore of the Sun Daughters",
-      coordinates: [56.5, 21.0],
+      coordinates: [56.5, 21],
       region: "Latvia",
       description: "The amber-strewn Liepāja and Curonian coastline where Saules meitas were envisioned stepping into the dawn surf, trailing golden sunlight across the Baltic waves.",
       siteType: "Seasonal festival locations",
@@ -1758,12 +2165,33 @@ export const jurasMateMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Sea", "Waves", "Fish", "Amber", "Sailors", "Fishermen", "Mātes", "Baltic Sea"],
+  keywords: [
+    "Sea",
+    "Waves",
+    "Fish",
+    "Amber",
+    "Sailors",
+    "Fishermen",
+    "Mātes",
+    "Baltic Sea",
+  ],
   symbols: [
-    { label: "Ocean elements", detail: "White sea-foam (jūras putas), breaker waves (baltas sagšas), Baltic amber, deep sea boulder" },
-    { label: "Marine fauna", detail: "Fish herds (herring, flounder, salmon, cod), marine seals (roņi), seagulls" },
-    { label: "Ritual offerings", detail: "Draughts of beer, sweet milk, bread with salt, silver coins (dālderīši), first catch" },
-    { label: "Sacred loci", detail: "Baltic Sea seabed (jūras dibens), Cape Kolka (Kolkasrags), coastal dune bars" },
+    {
+      label: "Ocean elements",
+      detail: "White sea-foam (jūras putas), breaker waves (baltas sagšas), Baltic amber, deep sea boulder",
+    },
+    {
+      label: "Marine fauna",
+      detail: "Fish herds (herring, flounder, salmon, cod), marine seals (roņi), seagulls",
+    },
+    {
+      label: "Ritual offerings",
+      detail: "Draughts of beer, sweet milk, bread with salt, silver coins (dālderīši), first catch",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Baltic Sea seabed (jūras dibens), Cape Kolka (Kolkasrags), coastal dune bars",
+    },
   ],
   locations: [
     {
@@ -1843,12 +2271,33 @@ export const udensMateMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Fresh water", "Lakes", "Springs", "Wells", "Purity", "Life transitions", "Mātes", "Healing"],
+  keywords: [
+    "Fresh water",
+    "Lakes",
+    "Springs",
+    "Wells",
+    "Purity",
+    "Life transitions",
+    "Mātes",
+    "Healing",
+  ],
   symbols: [
-    { label: "Water elements", detail: "Freshwater spring (svētavots), clear riverbend, rising water bubbles, water reeds" },
-    { label: "Votive objects", detail: "Silver coins (sudraba nauda), woven wool ribbons (prievītes / dzīpari), bread with salt" },
-    { label: "Sacred fauna", detail: "Silver pike (līdakas), wild ducks, white swans, grass snakes (zalkši)" },
-    { label: "Sacred realm", detail: "Hillside springheads, river confluences, Gauja sandstone caves, domestic wells" },
+    {
+      label: "Water elements",
+      detail: "Freshwater spring (svētavots), clear riverbend, rising water bubbles, water reeds",
+    },
+    {
+      label: "Votive objects",
+      detail: "Silver coins (sudraba nauda), woven wool ribbons (prievītes / dzīpari), bread with salt",
+    },
+    {
+      label: "Sacred fauna",
+      detail: "Silver pike (līdakas), wild ducks, white swans, grass snakes (zalkši)",
+    },
+    {
+      label: "Sacred realm",
+      detail: "Hillside springheads, river confluences, Gauja sandstone caves, domestic wells",
+    },
   ],
   locations: [
     {
@@ -1928,12 +2377,33 @@ export const vejaMateMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Wind", "Air", "Four cardinal winds", "Sailing", "Winnowing", "Mātes", "Storms", "Kolkasrags"],
+  keywords: [
+    "Wind",
+    "Air",
+    "Four cardinal winds",
+    "Sailing",
+    "Winnowing",
+    "Mātes",
+    "Storms",
+    "Kolkasrags",
+  ],
   symbols: [
-    { label: "Atmospheric elements", detail: "Sea-foam weaving loom (putu audi), cloud shawls (miglas sagša), four wind arrows" },
-    { label: "Cardinal sons", detail: "Ziemeļvējš (North), Dienvidvējš (South), Austrumvējš (East), Rietumvējš (West)" },
-    { label: "Votive offerings", detail: "Handful of flour (sauja miltu), grain scatterings, tobacco and silver coins tossed into wind" },
-    { label: "Sacred loci", detail: "Cape Kolka (Kolkasrags), Gaiziņkalns summit, forest canopies (mežu galotnes), coastal sand dunes" },
+    {
+      label: "Atmospheric elements",
+      detail: "Sea-foam weaving loom (putu audi), cloud shawls (miglas sagša), four wind arrows",
+    },
+    {
+      label: "Cardinal sons",
+      detail: "Ziemeļvējš (North), Dienvidvējš (South), Austrumvējš (East), Rietumvējš (West)",
+    },
+    {
+      label: "Votive offerings",
+      detail: "Handful of flour (sauja miltu), grain scatterings, tobacco and silver coins tossed into wind",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Cape Kolka (Kolkasrags), Gaiziņkalns summit, forest canopies (mežu galotnes), coastal sand dunes",
+    },
   ],
   locations: [
     {
@@ -1991,82 +2461,6 @@ export const vejaMateMeta: DeityMeta = {
   ],
 };
 
-export const okopirmusMeta: DeityMeta = {
-  slug: "okopirmus",
-  name: "Okopirmus",
-  altNames: {
-    en: "Okopirmus, Occopirnys, Ockopirmus, Ukapirmas",
-    lt: "Okopirmas, Ukapirmas, Pats Pirmasis",
-    lv: "Okopirms, Ukapirms, Pats Pirmais",
-  },
-  domain: "God",
-  epithet: {
-    en: "The Absolute First — Supreme Sky God and Primordial Creator of Old Prussia",
-    lt: "Pats Pirmasis — prūsų aukščiausiasis dangaus dievas ir visatos kūrėjas",
-    lv: "Pats Pirmais — senprūšu augstākais debesu dievs un pirmatnējais radītājs",
-  },
-  summary: {
-    en: "Okopirmus ('The Absolute First') is the supreme sky deity and primordial creator in Old Prussian mythology. Positioned at the apex of 16th-century Prussian pantheon records above the active cultic triad of Perkūnas, Patrimpas, and Peckols, he embodies the transcendent celestial sovereign (deus otiosus) who established cosmic order, daylight, and the paths of the stars.",
-    lt: "Okopirmas („Pats Pirmasis“) — aukščiausiasis dangaus dievas ir pirminis kūrėjas senovės prūsų mitologijoje. Užimdamas pirmąją vietą XVI a. prūsų panteono šaltiniuose virš Perkūno, Patrimpo ir Pikolo trejybės, jis įkūnija transcendentinį dangiškąjį valdovą (deus otiosus), nustačiusį kosminę tvarką, dienos šviesą ir žvaigždžių skliautą.",
-    lv: "Okopirms („Pats Pirmais“) ir augstākais debesu dievs un pirmatnējais radītājs senprūšu mitoloģijā. Ieņemot pirmo vietu 16. gadsimta prūšu dievu sarakstos virs Pērkona, Patrimpa un Pekola triādes, viņš iemieso transcendentālo debesu valdnieku (deus otiosus), kurš iedibinājis kosmisko kārtību, dienas gaismu un zvaigžņu ceļus.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Sky", "Creation", "First cause", "Cosmic order", "Old Prussia", "Deus otiosus", "Sambia", "Sudovian Book"],
-  symbols: [
-    { label: "Cosmic realm", detail: "Celestial firmament (dangaus skliautas / coelum), daytime light, stellar constellations" },
-    { label: "Sacred fire", detail: "Undying open-air flame, primordial creative light, sanctuary hilltop fires" },
-    { label: "Ritual offerings", detail: "Premier libation (pirmasis nuliejimas), opening invocation draughts of mead and beer" },
-    { label: "Sacred loci", detail: "Sambia peninsula (Semba), Sudovia (Sūduva), high sanctuary mounds (alkai)" },
-  ],
-  locations: [
-    {
-      id: "sambia-sacred-fire-site",
-      name: "Sambian Celestial Fire Sanctuary (Semba)",
-      coordinates: [54.9, 20.5],
-      region: "Old Prussia",
-      description: "An ancient open-air sanctuary mound in the Sambia peninsula where the eternal fire of the supreme sky god was venerated under the open firmament.",
-      siteType: "Ritual fire sites",
-      aura: "amber",
-      deity: "okopirmus",
-      significance: "Historical center where Sambian priests (Wurschaiti) invoked Okopirmus at the head of the pantheon during communal assemblies and poured the premier libation.",
-    },
-  ],
-  gallery: [],
-  materialLegacy: [
-    "Opening ceremonial libations (pirmasis nuliejimas) poured to the First God before communal sacrifices in Prussian rituals",
-    "Synodal and ethnographic catalogues (Constitutiones Synodales 1530 and Sudauer Büchlein c. 1520s) recording Okopirmus at Position #1",
-    "Open-air sanctuary mounds across Sambia and Sudovia dedicated to the celestial vault and undying fire",
-  ],
-  regionDetails: {
-    en: "Old Prussia (Sambia, Sudovia, Pomesania, Nadruvia)",
-    lt: "Senoji Prūsija (Semba, Sūduva, Pamedė, Nadruvija)",
-    lv: "Senā Prūsija (Sembija, Sūduva, Pamede, Nadruvija)",
-  },
-  tribe: {
-    en: "Old Prussians (Sambians, Sudovians, Pomesanians, Nadruvians)",
-    lt: "Prūsai (sembai, sūduviai, pamedėnai, nadruviai)",
-    lv: "Prūši (sembji, sūdavi, pamedieši, nadruvieši)",
-  },
-  period: {
-    en: "16th Century (Constitutiones Synodales 1530; Sudovian Book c. 1520s–1561)",
-    lt: "XVI a. (Constitutiones Synodales 1530 m., Sūduvių knygelė c. 1520–1561 m.)",
-    lv: "16. gs. (Constitutiones Synodales 1530; Sūduvu grāmatiņa ap 1520–1561)",
-  },
-  references: [
-    "Constitutiones Synodales (1530 synod of Sambia and Pomesania: 'Occopirnys quem Saturnum nominant')",
-    "Sudauer Büchlein / Sudovian Book (c. 1520s–1530, printed 1561: 'Ockopirmus der erste Gott Himmels vnd Gestirnes')",
-    "Jan Malecki: Libellus de sacrificiis et idolatria veterum Borussorum (1551/1563)",
-    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka... (1582)",
-    "Vladimir Toporov: Prusskij Jazyk (Vol. 5: O)",
-    "Vytautas Mažiulis: Prūsų kalbos etimologijos žodynas",
-    "Gintaras Beresnevičius: Prūsų religija ir mitologija (2004)",
-    "Rolandas Kregždys: Baltų mitologemų etimologijos žodynas II (2020)",
-    "Visuotinė lietuvių enciklopedija: Okopirmas (https://www.vle.lt/straipsnis/okopirmas/)",
-  ],
-};
-
 export const swayxtixMeta: DeityMeta = {
   slug: "swayxtix",
   name: "Swayxtix",
@@ -2089,12 +2483,33 @@ export const swayxtixMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Celestial light", "Sunbeams", "Daylight", "Crop ripening", "Old Prussia", "Sambia", "Sudovian Book", "Swāigstan"],
+  keywords: [
+    "Celestial light",
+    "Sunbeams",
+    "Daylight",
+    "Crop ripening",
+    "Old Prussia",
+    "Sambia",
+    "Sudovian Book",
+    "Swāigstan",
+  ],
   symbols: [
-    { label: "Celestial light", detail: "Daylight atmosphere (swāigstan / Liecht), morning sunrise rays, solar illumination" },
-    { label: "Sacred geometry", detail: "Radial sun-disc (saulutė), rosettes, multi-pointed starburst motifs on Baltic textiles" },
-    { label: "Ritual offerings", detail: "Second ceremonial libation (Trankopfer), dawn bread and grain offerings for crop ripening" },
-    { label: "Sacred loci", detail: "Sambia peninsula (Semba), Sudovia (Sūduva), high eastern sunrise ridges (alkakalniai)" },
+    {
+      label: "Celestial light",
+      detail: "Daylight atmosphere (swāigstan / Liecht), morning sunrise rays, solar illumination",
+    },
+    {
+      label: "Sacred geometry",
+      detail: "Radial sun-disc (saulutė), rosettes, multi-pointed starburst motifs on Baltic textiles",
+    },
+    {
+      label: "Ritual offerings",
+      detail: "Second ceremonial libation (Trankopfer), dawn bread and grain offerings for crop ripening",
+    },
+    {
+      label: "Sacred loci",
+      detail: "Sambia peninsula (Semba), Sudovia (Sūduva), high eastern sunrise ridges (alkakalniai)",
+    },
   ],
   locations: [
     {
@@ -2143,144 +2558,6 @@ export const swayxtixMeta: DeityMeta = {
   ],
 };
 
-export const bardoaitsMeta: DeityMeta = {
-  slug: "bardoaits",
-  name: "Bardoaits",
-  altNames: {
-    en: "Bardoaits, Bardoayts, Bardoyts, Gardoaits",
-    lt: "Bardaitis, Gardaitis, Gardoaitis",
-    lv: "Bardoaits, Gardoaits",
-  },
-  domain: "God",
-  epithet: {
-    en: "Guardian of Ships — God of Maritime Navigation, Sailors, and Safe Harbors",
-    lt: "Laivų globėjas — prūsų laivybos, jūreivių ir saugių uostų dievas",
-    lv: "Kuģu aizstāvis — senprūšu kuģniecības, jūrnieku un drošu ostu dievs",
-  },
-  summary: {
-    en: "Bardoaits ('Guardian of Ships') is the Old Prussian deity of seafaring, watercraft, and maritime navigation. Holding Position #6 in 16th-century Prussian pantheon records as the human-maritime culmination of the water triad (following Autrimpus and Potrimpus), he protects ships, oarsmen, and coastal fishermen across the Baltic Sea and lagoons, ensuring safe harbor entry and preventing shipwrecks.",
-    lt: "Bardaitis („Laivų globėjas“) — senovės prūsų laivybos, valčių ir jūreivystės dievas. Užimdamas 6-ąją vietą XVI a. prūsų panteono šaltiniuose kaip vandenų triados žmogiškasis-jūrinis vainikavimas (po Autrimpo ir Patrimpo), jis saugo laivus, irkluotojus ir žvejus Baltijos jūroje bei mariose, užtikrindamas saugų sugrįžimą į uostą ir saugodamas nuo sudužimo.",
-    lv: "Bardoaits („Kuģu aizstāvis“) ir senprūšu kuģniecības, laivu un jūrniecības dievs. Ieņemot 6. vietu 16. gadsimta prūšu dievu sarakstos kā ūdens triādes noslēgums (sekojot Autrimpam un Patrimpam), viņš sargā kuģus, airētājus un piekrastes zvejniekus Baltijas jūrā un jomās, nodrošinot drošu atgriešanos ostā.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Ships", "Sailors", "Harbor", "Navigation", "Old Prussia", "Sambia", "Sudovian Book", "Boiled fish sacrifice"],
-  symbols: [
-    { label: "Watercraft", detail: "Ship's prow (laivo priekis), wooden boat stems, oars, rudder, intact hull" },
-    { label: "Nautical emblems", detail: "Weathercocks (vėtrungės), stone anchors, fishing nets, calm harbor waters" },
-    { label: "Ritual offerings", detail: "Boiled fish dedications (gekochte Fische), pre-launch boat-prow libations" },
-    { label: "Sacred loci", detail: "Sambia peninsula (Semba), Curonian Lagoon (Kuršių marios), Vistula Lagoon (Aistmarės), coastal harbor mouths" },
-  ],
-  locations: [
-    {
-      id: "sambia-coastal-harbor",
-      name: "Sambian Coastal Harbor Site (Semba)",
-      coordinates: [54.85, 20.1],
-      region: "Old Prussia",
-      description: "A sheltered natural cove and boat-landing beach on the Sambia peninsula coast where Prussian and Sudovian fishermen beached their watercraft.",
-      siteType: "Sacrifice / offering sites",
-      aura: "mist",
-      deity: "bardoaits",
-      significance: "Traditional staging point where coastal fishermen dedicated boiled fish and poured pre-sailing boat-prow libations to Bardoaits before navigating the Baltic surf.",
-    },
-  ],
-  gallery: [],
-  materialLegacy: [
-    "Liturgical Position #6 in 16th-century Prussian synodal registers (Constitutiones Synodales 1530) and the Sudovian Book ('Bardoayts der Schiffe / deus navium')",
-    "Traditional boiled fish dedication ritual (gekochte Fische) performed by Baltic fishermen before launching vessels or upon safe return",
-    "Carved wooden boat stems, weathercocks (vėtrungės), and miniature boat charms preserved in coastal Baltic material culture",
-  ],
-  regionDetails: {
-    en: "Old Prussian Coast (Sambia, Natangia, Curonian Lagoon, Vistula Lagoon)",
-    lt: "Prūsų pajūris (Semba, Natangija, Kuršių marios, Aistmarės)",
-    lv: "Prūšu piekraste (Sembija, Natangija, Kuršu joma, Prūšu joma)",
-  },
-  tribe: {
-    en: "Old Prussians (Sambians, Natangians, Sudovians)",
-    lt: "Prūsai (sembai, natangai, sūduviai)",
-    lv: "Prūši (sembji, natangi, sūdavi)",
-  },
-  period: {
-    en: "16th Century (Constitutiones Synodales 1530; Sudovian Book c. 1520s–1561; Malecki 1551/1563)",
-    lt: "XVI a. (Constitutiones Synodales 1530 m., Sūduvių knygelė c. 1520–1561 m., Maleckis 1551/1563 m.)",
-    lv: "16. gs. (Constitutiones Synodales 1530; Sūduvu grāmatiņa ap 1520–1561; Maleckis 1551/1563)",
-  },
-  references: [
-    "Constitutiones Synodales (1530 synod of Sambia and Pomesania: 'Bardoayts der Schiffe')",
-    "Sudauer Büchlein / Sudovian Book (c. 1520s–1530, printed 1561: '6. Bardoayts der Schiffe / Bardoayts deus navium')",
-    "Jan Malecki: Libellus de sacrificiis et idolatria veterum Borussorum (1551/1563: 'Bardoayts deus navium')",
-    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka... (1582: 'Bardoyts / Gardoaits')",
-    "Kazimieras Būga: Rinktiniai raštai (t. 1, 1958)",
-    "Vladimir Toporov: Prusskij Jazyk (Vol. 1: A–D)",
-    "Vytautas Mažiulis: Prūsų kalbos etimologijos žodynas",
-    "Rolandas Kregždys: Teonimų, minimų Sūduvių knygelėje, etimologinė analizė (Res humanitariae, 2008)",
-    "Gintaras Beresnevičius: Prūsų religija ir mitologija (2004)",
-    "Visuotinė lietuvių enciklopedija: Bardaitis (https://www.vle.lt/straipsnis/bardaitis/)",
-  ],
-};
-
-export const kaukaiMeta: DeityMeta = {
-  slug: "kaukai",
-  name: "Kaukai",
-  altNames: { en: "Kaukai", lt: "Kaukai", lv: "Kauki" },
-  domain: "Creature",
-  epithet: {
-    en: "Benevolent Wealth Dwarves of the Underground",
-    lt: "Geranoriški požemio turto nykštukai",
-    lv: "Labsirdīgie zemes rūķi",
-  },
-  summary: {
-    en: "Kaukai are small, industrious Lithuanian and Prussian underground spirits that help with farmwork and bring prosperity if offered milk and simple food. They dwell beneath elder trees and hearthstones.",
-    lt: "Kaukai yra maži, darbštūs lietuvių ir prūsų požemio dvasios, padedančios ūkio darbuose ir nešančios gerovę, jei vaišinamos pienu. Gyvena po alyvmedžiais ir krosnimis.",
-    lv: "Kaukai ir mazi, čakli lietuviešu un prūšu pazemes garās, kas palīdz lauku darbos un nes pārticību, ja tiek mieloti ar pienu.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Underground", "Farm help", "Prosperity", "Dwarves", "Elder tree"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Elder tree roots, Bowl of milk, Small beard, Stone altar" }
-  ],
-  locations: [
-    {
-      id: "lithuania-elder-threshold",
-      name: "Lithuanian Elder-Tree Threshold",
-      coordinates: [55.5, 24.0],
-      region: "Lithuania",
-      description: "The root hollow beneath the elder tree at the farmstead threshold, regarded as the underground home of the Kaukai household spirits.",
-      siteType: "Household ritual sites",
-      aura: "green",
-      deity: "kaukai",
-      significance: "Each evening, small bowls of milk and porridge were left under the elder tree; the Kaukai who received these offerings would invisibly complete farmwork during the night.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: [],
-  regionDetails: {
-    en: "Lithuania & Old Prussia (Pan-Baltic)",
-    lt: "Lietuva ir Senoji Prūsija (visos Baltijos žemės)",
-    lv: "Lietuva un Vecā Prūsija (visas Baltijas zemes)",
-  },
-  tribe: {
-    en: "Lithuanians, Old Prussians",
-    lt: "Lietuviai, prūsai",
-    lv: "Lietuvieši, prūši",
-  },
-  period: {
-    en: "16th–17th Century (Sudovian Book 1520s, Łasicki 1582, Praetorius c. 1690)",
-    lt: "XVI–XVII a. (Sūduvių knygelė ~1520 m., Łasicki 1582 m., Pretorijus ~1690 m.)",
-    lv: "16.–17. gs. (Sudāviešu grāmatiņa ~1520, Łasicki 1582, Pretorijs ~1690)",
-  },
-  references: [
-    "Sudauer Büchlein / Sudovian Book (c. 1520–1530)",
-    "Jan Łasicki: De Diis Samagitarum (1582; publ. 1615)",
-    "Matthäus Praetorius: Deliciae Prussicae (c. 1690)",
-    "Norbertas Vėlius: Mitinės lietuvių sakmių būtybės (1977)",
-    "Visuotinė lietuvių enciklopedija: Kaukai (https://www.vle.lt/straipsnis/kaukai/)"
-  ],
-};
-
 export const raganaMeta: DeityMeta = {
   slug: "ragana",
   name: "Ragana",
@@ -2303,12 +2580,34 @@ export const raganaMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Witch", "Seer", "Herbs", "Shape-shifting", "Šatrija", "Zilaiskalns", "Midsummer dew", "Fate", "Waning moon"],
+  keywords: [
+    "Witch",
+    "Seer",
+    "Herbs",
+    "Shape-shifting",
+    "Šatrija",
+    "Zilaiskalns",
+    "Midsummer dew",
+    "Fate",
+    "Waning moon",
+  ],
   symbols: [
-    { label: "Vision & presence", detail: "Piercing gaze (skvarbus žvilgsnis / svarbi rega), wild unbound hair (palaidi plaukai), peasant linen shift (drobulė)" },
-    { label: "Sacred implements", detail: "Mortar & pestle (piesta), bread oven peel (ližė), birch broom (šluota / slota), dewy linen towel (rasos rankšluostis / rasas palags), bone & iron needles" },
-    { label: "Zoomorphic avatars", detail: "Toad (rupūžė / krupis), serpent (gyvatė / čūska), magpie (šarka / žagata), sow (kiaulė), black cat, hare" },
-    { label: "Apotropaic plant wards", detail: "Rowan branches (šermukšnis / pīlādzis), nettles (dilgėlės / nātres), thistles (dadži), iron scythes at thresholds" },
+    {
+      label: "Vision & presence",
+      detail: "Piercing gaze (skvarbus žvilgsnis / svarbi rega), wild unbound hair (palaidi plaukai), peasant linen shift (drobulė)",
+    },
+    {
+      label: "Sacred implements",
+      detail: "Mortar & pestle (piesta), bread oven peel (ližė), birch broom (šluota / slota), dewy linen towel (rasos rankšluostis / rasas palags), bone & iron needles",
+    },
+    {
+      label: "Zoomorphic avatars",
+      detail: "Toad (rupūžė / krupis), serpent (gyvatė / čūska), magpie (šarka / žagata), sow (kiaulė), black cat, hare",
+    },
+    {
+      label: "Apotropaic plant wards",
+      detail: "Rowan branches (šermukšnis / pīlādzis), nettles (dilgėlės / nātres), thistles (dadži), iron scythes at thresholds",
+    },
   ],
   locations: [
     {
@@ -2384,7 +2683,11 @@ export const raganaMeta: DeityMeta = {
 export const sloguteMeta: DeityMeta = {
   slug: "slogute",
   name: "Slogutė",
-  altNames: { en: "Slogutė", lt: "Slogutė", lv: "Slogutė" },
+  altNames: {
+    en: "Slogutė, Lietuvēns",
+    lt: "Slogutė, Lietuvēns",
+    lv: "Slogutė, Lietuvēns",
+  },
   domain: "Creature",
   epithet: {
     en: "Spirit of Sleep Paralysis and Nightmares",
@@ -2399,9 +2702,20 @@ export const sloguteMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Sleep paralysis", "Nightmare", "Night", "Breath", "Fear"],
+  keywords: [
+    "Sleep paralysis",
+    "Nightmare",
+    "Night",
+    "Breath",
+    "Fear",
+    "Lietuvēns",
+    "Unnatural death",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Iron knife, Scissors, Weight on the chest" }
+    {
+      label: "Sacred symbols",
+      detail: "Iron knife, Scissors, Weight on the chest",
+    },
   ],
   locations: [
     {
@@ -2414,19 +2728,30 @@ export const sloguteMeta: DeityMeta = {
       aura: "mist",
       deity: "slogute",
       significance: "Iron objects — a knife or scissors — were placed beneath the sleeper's pillow or across the threshold to prevent Slogutė from crossing over and pressing upon the chest.",
-    }
+    },
+    {
+      id: "latvia-misty-lakeside-night",
+      name: "Latvian Misty Lakeside",
+      coordinates: [56.8, 26.1],
+      region: "Latvia",
+      description: "A low-lying misty lakeshore in the Gauja region where the spirits of those who died unnaturally were said to linger and venture out at night.",
+      siteType: "Springs, rivers, lakes with cult significance",
+      aura: "mist",
+      deity: "slogute",
+      significance: "Folk tradition held that the Lietuvēns arose from stagnant water near such lakeshores; iron was thrown into the water at dawn to drive the nightmare spirit back.",
+    },
   ],
   gallery: [],
   materialLegacy: [],
   regionDetails: {
-    en: "Lithuania (Pan-Lithuanian)",
-    lt: "Lietuva (visos Lietuvos regionai)",
-    lv: "Lietuva (visā Lietuvā)",
+    en: "Lithuania (Pan-Lithuanian); Latvia (Pan-Latvian)",
+    lt: "Lietuva (visos Lietuvos regionai); Latvija (visos Latvijos rajonuose)",
+    lv: "Lietuva (visā Lietuvā); Latvija (visā Latvijā)",
   },
   tribe: {
-    en: "Lithuanians",
-    lt: "Lietuviai",
-    lv: "Lietuvieši",
+    en: "Lithuanians; Latvians",
+    lt: "Lietuviai; Latviai",
+    lv: "Lietuvieši; Latvieši",
   },
   period: {
     en: "Archaic oral tradition, collected 19th–20th c.",
@@ -2437,14 +2762,29 @@ export const sloguteMeta: DeityMeta = {
     "Norbertas Vėlius: Mitinės lietuvių sakmių būtybės (1977)",
     "Jonas Basanavičius: Lietuviškos pasakos (1898–1902)",
     "Visuotinė lietuvių enciklopedija: Slogutė (https://www.vle.lt/)",
-    "Visuotinė lietuvių enciklopedija: Slogutė (https://www.vle.lt/straipsnis/slogute/)"
+    "Visuotinė lietuvių enciklopedija: Slogutė (https://www.vle.lt/straipsnis/slogute/)",
+    "Pēteris Šmits: Latviešu mitoloģija (1918)",
+    "Krišjānis Barons: Latvju dainas (1894–1915)",
+    "Latvijas Nacionālā enciklopēdija (https://enciklopedija.lv/)",
+    "Visuotinė lietuvių enciklopedija: Lietuvēns (https://www.vle.lt/straipsnis/lietuvens/)",
   ],
+  keywordsByLang: {
+    "Lietuvēns": {
+      en: "Lietuvēns",
+      lt: "Lietuvēns",
+      lv: "Lietuvēns",
+    },
+  },
 };
 
 export const vilkacisMeta: DeityMeta = {
   slug: "vilkacis",
   name: "Vilkacis",
-  altNames: { en: "Vilkacis", lt: "Vilkacis", lv: "Vilkatis" },
+  altNames: {
+    en: "Vilkacis",
+    lt: "Vilkacis",
+    lv: "Vilkatis",
+  },
   domain: "Creature",
   epithet: {
     en: "Lithuanian Werewolf — Human Transformed into Wolf",
@@ -2459,22 +2799,31 @@ export const vilkacisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Werewolf", "Transformation", "Wolf", "Curse", "Strength"],
+  keywords: [
+    "Werewolf",
+    "Transformation",
+    "Wolf",
+    "Curse",
+    "Strength",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Wolf pelt, Belt of transformation, Iron teeth, Forest path" }
+    {
+      label: "Sacred symbols",
+      detail: "Wolf pelt, Belt of transformation, Iron teeth, Forest path",
+    },
   ],
   locations: [
     {
       id: "latvia-wolf-forest-edge",
       name: "Latvian Wolf Forest Edge",
-      coordinates: [57.0, 25.0],
+      coordinates: [57, 25],
       region: "Latvia",
       description: "The dark fringe of old forest in central Latvia where the boundary between human settlement and wilderness dissolved — the traditional haunt of the Vilkacis.",
       siteType: "Sacred groves",
       aura: "mist",
       deity: "vilkacis",
       significance: "Accounts record that those cursed to become vilkaciai would retreat to this forest edge at the full moon; villagers left offerings of bread at the treeline to appease them.",
-    }
+    },
   ],
   gallery: [],
   materialLegacy: [],
@@ -2498,74 +2847,18 @@ export const vilkacisMeta: DeityMeta = {
     "Jonas Basanavičius: Iš gyvenimo vėlių bei velnių (1903)",
     "Witchcraft Trial Records (16th–17th c. Lithuania & Latvia)",
     "Visuotinė lietuvių enciklopedija: Vilkolakis (https://www.vle.lt/)",
-    "Visuotinė lietuvių enciklopedija: Vilkacis (https://www.vle.lt/straipsnis/vilkacis/)"
-  ],
-};
-
-export const lietuvensMeta: DeityMeta = {
-  slug: "lietuvens",
-  name: "Lietuvēns",
-  altNames: { en: "Lietuvēns", lt: "Lietuvēns", lv: "Lietuvēns" },
-  domain: "Creature",
-  epithet: {
-    en: "Latvian Nightmare Spirit",
-    lt: "Latvių košmarų dvasia",
-    lv: "Latvijas murgu gars",
-  },
-  summary: {
-    en: "Lietuvēns is the Latvian equivalent of the nightmare spirit. The soul of one who died unnaturally, he enters through keyholes to press on the chests of sleeping people and livestock.",
-    lt: "Lietuvēns yra latvių košmarų dvasios atitikmuo. Nenatūralia mirtimi mirusio siela, jis patenka per raktadėtes ir spaudžia miegančiųjų krūtines.",
-    lv: "Lietuvēns ir latviešu murgu gara ekvivalents. Pārdabiskā nāvē miruša dvēsele, viņš iekļūst caur atslēgu caurumiem un spiež guļošo krūtīs.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: ["Nightmare", "Sleep paralysis", "Unnatural death", "Night", "Fear"],
-  symbols: [
-    { label: "Sacred symbols", detail: "Keyhole, Sweating horse, Weight on the chest" }
-  ],
-  locations: [
-    {
-      id: "latvia-misty-lakeside-night",
-      name: "Latvian Misty Lakeside",
-      coordinates: [56.8, 26.1],
-      region: "Latvia",
-      description: "A low-lying misty lakeshore in the Gauja region where the spirits of those who died unnaturally were said to linger and venture out at night.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "mist",
-      deity: "lietuvens",
-      significance: "Folk tradition held that the Lietuvēns arose from stagnant water near such lakeshores; iron was thrown into the water at dawn to drive the nightmare spirit back.",
-    }
-  ],
-  gallery: [],
-  materialLegacy: [],
-  regionDetails: {
-    en: "Latvia (Pan-Latvian)",
-    lt: "Latvija (visos Latvijos rajonuose)",
-    lv: "Latvija (visā Latvijā)",
-  },
-  tribe: {
-    en: "Latvians",
-    lt: "Latviai",
-    lv: "Latvieši",
-  },
-  period: {
-    en: "Archaic oral tradition, collected 19th–20th c.",
-    lt: "Archajiška žodinė tradicija, surinkta XIX–XX a.",
-    lv: "Arhaiska mutvārdu tradīcija, vākta 19.–20. gs.",
-  },
-  references: [
-    "Pēteris Šmits: Latviešu mitoloģija (1918)",
-    "Krišjānis Barons: Latvju dainas (1894–1915)",
-    "Latvijas Nacionālā enciklopēdija (https://enciklopedija.lv/)",
-    "Visuotinė lietuvių enciklopedija: Lietuvēns (https://www.vle.lt/straipsnis/lietuvens/)"
+    "Visuotinė lietuvių enciklopedija: Vilkacis (https://www.vle.lt/straipsnis/vilkacis/)",
   ],
 };
 
 export const egleMeta: DeityMeta = {
   slug: "egle",
   name: "Eglė",
-  altNames: { en: "Eglė", lt: "Eglė", lv: "Egle" },
+  altNames: {
+    en: "Eglė",
+    lt: "Eglė",
+    lv: "Egle",
+  },
   domain: "Person",
   epithet: {
     en: "Queen of Serpents",
@@ -2580,9 +2873,18 @@ export const egleMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Transformation", "Oath", "Serpent world", "Metamorphosis", "Trees"],
+  keywords: [
+    "Transformation",
+    "Oath",
+    "Serpent world",
+    "Metamorphosis",
+    "Trees",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Spruce tree, Snake-crown, Underwater palace, Her children's names" }
+    {
+      label: "Sacred symbols",
+      detail: "Spruce tree, Snake-crown, Underwater palace, Her children's names",
+    },
   ],
   locations: [
     {
@@ -2595,7 +2897,7 @@ export const egleMeta: DeityMeta = {
       aura: "amber",
       deity: "egle",
       significance: "The lagoon shore marks the mythic threshold between the human world and the underwater serpent kingdom; offerings of flowers were cast into the water in remembrance of Eglė's oath.",
-    }
+    },
   ],
   gallery: [],
   materialLegacy: [],
@@ -2618,14 +2920,18 @@ export const egleMeta: DeityMeta = {
     "Jonas Basanavičius: Lietuviškos pasakos (1898–1902)",
     "Norbertas Vėlius: Eglė žalčių karalienė (1998)",
     "Visuotinė lietuvių enciklopedija: Eglė (https://www.vle.lt/)",
-    "Visuotinė lietuvių enciklopedija: Eglė (https://www.vle.lt/straipsnis/egle/)"
+    "Visuotinė lietuvių enciklopedija: Eglė (https://www.vle.lt/straipsnis/egle/)",
   ],
 };
 
 export const lacplesisMeta: DeityMeta = {
   slug: "lacplesis",
   name: "Lāčplēsis",
-  altNames: { en: "Lāčplēsis", lt: "Lāčplēsis", lv: "Lāčplēsis" },
+  altNames: {
+    en: "Lāčplēsis",
+    lt: "Lāčplēsis",
+    lv: "Lāčplēsis",
+  },
   domain: "Person",
   epithet: {
     en: "Bear-Slayer — Latvian National Hero",
@@ -2640,9 +2946,18 @@ export const lacplesisMeta: DeityMeta = {
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
-  keywords: ["Bear-ears", "Strength", "National hero", "Daugava", "Resistance"],
+  keywords: [
+    "Bear-ears",
+    "Strength",
+    "National hero",
+    "Daugava",
+    "Resistance",
+  ],
   symbols: [
-    { label: "Sacred symbols", detail: "Bear-ears, Giant boulder, Daugava river, Oak-staff" }
+    {
+      label: "Sacred symbols",
+      detail: "Bear-ears, Giant boulder, Daugava river, Oak-staff",
+    },
   ],
   locations: [
     {
@@ -2655,7 +2970,7 @@ export const lacplesisMeta: DeityMeta = {
       aura: "moss",
       deity: "lacplesis",
       significance: "Latvians regarded Staburags as a sacred memorial to the bear-slayer; midsummer bonfires were lit on the cliffs above, and the hero's return was awaited each Jāņi festival. The cliff was submerged in 1966 by the Pļaviņas hydroelectric dam, making it a legendary site that now exists only in memory and myth.",
-    }
+    },
   ],
   gallery: [],
   materialLegacy: [],
@@ -2678,8 +2993,6 @@ export const lacplesisMeta: DeityMeta = {
     "Andrejs Pumpurs: Lāčplēsis (1888)",
     "Janīna Kursīte: Mītiskais folklorā (1999)",
     "Latvijas Nacionālā enciklopēdija (https://enciklopedija.lv/)",
-    "Visuotinė lietuvių enciklopedija: Lāčplēsis (https://www.vle.lt/straipsnis/lacplesis/)"
+    "Visuotinė lietuvių enciklopedija: Lāčplēsis (https://www.vle.lt/straipsnis/lacplesis/)",
   ],
 };
-
-// Batch 5

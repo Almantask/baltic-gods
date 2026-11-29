@@ -372,7 +372,7 @@ export const pukisWealthMeta: StoryMeta = {
     lt: "Namų dvasia drakono pavidalu neša turtus savo šeimininkui, tačiau už dvasinę kainą.",
     lv: "Mājas gars pūķa veidolā nes bagātību savam kopējam, bet par garīgu cenu.",
   },
-  beings: ["pukis"],
+  beings: ["aitvaras"],
   locationIds: ["rundale-fields"],
   locations: [{ en: "Zemgale Plains", lt: "Žiemgalos lygumos", lv: "Zemgales līdzenums" }],
   regionDetails: {

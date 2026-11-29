@@ -153,15 +153,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/perkunas.mdx")),
     }
   },
-  "pukis": {
-    meta: meta.pukisMeta,
-    Content: dynamic(() => import("./creatures/en/pukis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./creatures/en/pukis.mdx")),
-      lt: dynamic(() => import("./creatures/lt/pukis.mdx")),
-      lv: dynamic(() => import("./creatures/lv/pukis.mdx")),
-    }
-  },
   "saule": {
     meta: meta.sauleMeta,
     Content: dynamic(() => import("./gods/en/saule.mdx")),
@@ -234,15 +225,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/auschauts.mdx")),
     }
   },
-  "bardoaits": {
-    meta: meta.bardoaitsMeta,
-    Content: dynamic(() => import("./gods/en/bardoaits.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/bardoaits.mdx")),
-      lt: dynamic(() => import("./gods/lt/bardoaits.mdx")),
-      lv: dynamic(() => import("./gods/lv/bardoaits.mdx")),
-    }
-  },
   "birzulis": {
     meta: meta.birzulisMeta,
     Content: dynamic(() => import("./gods/en/birzulis.mdx")),
@@ -250,15 +232,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/birzulis.mdx")),
       lt: dynamic(() => import("./gods/lt/birzulis.mdx")),
       lv: dynamic(() => import("./gods/lv/birzulis.mdx")),
-    }
-  },
-  "dieva-deli": {
-    meta: meta.dievaDeliMeta,
-    Content: dynamic(() => import("./gods/en/dieva-deli.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/dieva-deli.mdx")),
-      lt: dynamic(() => import("./gods/lt/dieva-deli.mdx")),
-      lv: dynamic(() => import("./gods/lv/dieva-deli.mdx")),
     }
   },
   "dimstipatis": {
@@ -306,15 +279,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/juras-mate.mdx")),
     }
   },
-  "kaukai": {
-    meta: meta.kaukaiMeta,
-    Content: dynamic(() => import("./creatures/en/kaukai.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./creatures/en/kaukai.mdx")),
-      lt: dynamic(() => import("./creatures/lt/kaukai.mdx")),
-      lv: dynamic(() => import("./creatures/lv/kaukai.mdx")),
-    }
-  },
   "kirnis": {
     meta: meta.kirnisMeta,
     Content: dynamic(() => import("./gods/en/kirnis.mdx")),
@@ -351,24 +315,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/laumes.mdx")),
     }
   },
-  "lietuvens": {
-    meta: meta.lietuvensMeta,
-    Content: dynamic(() => import("./creatures/en/lietuvens.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./creatures/en/lietuvens.mdx")),
-      lt: dynamic(() => import("./creatures/lt/lietuvens.mdx")),
-      lv: dynamic(() => import("./creatures/lv/lietuvens.mdx")),
-    }
-  },
-  "meza-mate": {
-    meta: meta.mezaMateMeta,
-    Content: dynamic(() => import("./gods/en/meza-mate.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/meza-mate.mdx")),
-      lt: dynamic(() => import("./gods/lt/meza-mate.mdx")),
-      lv: dynamic(() => import("./gods/lv/meza-mate.mdx")),
-    }
-  },
   "neringa": {
     meta: meta.neringaMeta,
     Content: dynamic(() => import("./people/en/neringa.mdx")),
@@ -378,15 +324,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./people/lv/neringa.mdx")),
     }
   },
-  "okopirmus": {
-    meta: meta.okopirmusMeta,
-    Content: dynamic(() => import("./gods/en/okopirmus.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/okopirmus.mdx")),
-      lt: dynamic(() => import("./gods/lt/okopirmus.mdx")),
-      lv: dynamic(() => import("./gods/lv/okopirmus.mdx")),
-    }
-  },
   "pilvytis": {
     meta: meta.pilvytisMeta,
     Content: dynamic(() => import("./gods/en/pilvytis.mdx")),
@@ -394,15 +331,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/pilvytis.mdx")),
       lt: dynamic(() => import("./gods/lt/pilvytis.mdx")),
       lv: dynamic(() => import("./gods/lv/pilvytis.mdx")),
-    }
-  },
-  "praamzius": {
-    meta: meta.praamziusMeta,
-    Content: dynamic(() => import("./gods/en/praamzius.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/praamzius.mdx")),
-      lt: dynamic(() => import("./gods/lt/praamzius.mdx")),
-      lv: dynamic(() => import("./gods/lv/praamzius.mdx")),
     }
   },
   "ragana": {
@@ -495,15 +423,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/vejopatis.mdx")),
     }
   },
-  "velu-mate": {
-    meta: meta.veluMateMeta,
-    Content: dynamic(() => import("./gods/en/velu-mate.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/velu-mate.mdx")),
-      lt: dynamic(() => import("./gods/lt/velu-mate.mdx")),
-      lv: dynamic(() => import("./gods/lv/velu-mate.mdx")),
-    }
-  },
   "vilkacis": {
     meta: meta.vilkacisMeta,
     Content: dynamic(() => import("./creatures/en/vilkacis.mdx")),
@@ -585,15 +504,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/cela-mate.mdx")),
     }
   },
-  "curcho": {
-    meta: meta.curchoMeta,
-    Content: dynamic(() => import("./gods/en/curcho.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/curcho.mdx")),
-      lt: dynamic(() => import("./gods/lt/curcho.mdx")),
-      lv: dynamic(() => import("./gods/lv/curcho.mdx")),
-    }
-  },
   "drebkulys": {
     meta: meta.drebkulysMeta,
     Content: dynamic(() => import("./gods/en/drebkulys.mdx")),
@@ -655,15 +565,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/giraitis.mdx")),
       lt: dynamic(() => import("./gods/lt/giraitis.mdx")),
       lv: dynamic(() => import("./gods/lv/giraitis.mdx")),
-    }
-  },
-  "girstis": {
-    meta: meta.girstisMeta,
-    Content: dynamic(() => import("./gods/en/girstis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/girstis.mdx")),
-      lt: dynamic(() => import("./gods/lt/girstis.mdx")),
-      lv: dynamic(() => import("./gods/lv/girstis.mdx")),
     }
   },
   "indraja": {
@@ -765,15 +666,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/majas-mate.mdx")),
     }
   },
-  "medziojna": {
-    meta: meta.medziojnaMeta,
-    Content: dynamic(() => import("./gods/en/medziojna.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/medziojna.mdx")),
-      lt: dynamic(() => import("./gods/lt/medziojna.mdx")),
-      lv: dynamic(() => import("./gods/lv/medziojna.mdx")),
-    }
-  },
   "milda": {
     meta: meta.mildaMeta,
     Content: dynamic(() => import("./gods/en/milda.mdx")),
@@ -810,24 +702,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/pirts-mate.mdx")),
     }
   },
-  "pliuktis": {
-    meta: meta.pliuktisMeta,
-    Content: dynamic(() => import("./gods/en/pliuktis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/pliuktis.mdx")),
-      lt: dynamic(() => import("./gods/lt/pliuktis.mdx")),
-      lv: dynamic(() => import("./gods/lv/pliuktis.mdx")),
-    }
-  },
-  "puschkaitis": {
-    meta: meta.puschkaitisMeta,
-    Content: dynamic(() => import("./gods/en/puschkaitis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/puschkaitis.mdx")),
-      lt: dynamic(() => import("./gods/lt/puschkaitis.mdx")),
-      lv: dynamic(() => import("./gods/lv/puschkaitis.mdx")),
-    }
-  },
   "rasa": {
     meta: meta.rasaMeta,
     Content: dynamic(() => import("./gods/en/rasa.mdx")),
@@ -835,15 +709,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/rasa.mdx")),
       lt: dynamic(() => import("./gods/lt/rasa.mdx")),
       lv: dynamic(() => import("./gods/lv/rasa.mdx")),
-    }
-  },
-  "ruguczys": {
-    meta: meta.rugucysMeta,
-    Content: dynamic(() => import("./gods/en/ruguczys.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/ruguczys.mdx")),
-      lt: dynamic(() => import("./gods/lt/ruguczys.mdx")),
-      lv: dynamic(() => import("./gods/lv/ruguczys.mdx")),
     }
   },
   "silinytis": {
@@ -918,15 +783,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/atlaibos.mdx")),
     }
   },
-  "ausklauts": {
-    meta: meta.ausklautsMeta,
-    Content: dynamic(() => import("./gods/en/ausklauts.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/ausklauts.mdx")),
-      lt: dynamic(() => import("./gods/lt/ausklauts.mdx")),
-      lv: dynamic(() => import("./gods/lv/ausklauts.mdx")),
-    }
-  },
   "ausra": {
     meta: meta.ausraMeta,
     Content: dynamic(() => import("./gods/en/ausra.mdx")),
@@ -934,15 +790,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/ausra.mdx")),
       lt: dynamic(() => import("./gods/lt/ausra.mdx")),
       lv: dynamic(() => import("./gods/lv/ausra.mdx")),
-    }
-  },
-  "babilos": {
-    meta: meta.babilosMeta,
-    Content: dynamic(() => import("./gods/en/babilos.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/babilos.mdx")),
-      lt: dynamic(() => import("./gods/lt/babilos.mdx")),
-      lv: dynamic(() => import("./gods/lv/babilos.mdx")),
     }
   },
   "bangu-mate": {
@@ -961,15 +808,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/bendikas.mdx")),
       lt: dynamic(() => import("./gods/lt/bendikas.mdx")),
       lv: dynamic(() => import("./gods/lv/bendikas.mdx")),
-    }
-  },
-  "bentis": {
-    meta: meta.bentisMeta,
-    Content: dynamic(() => import("./gods/en/bentis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/bentis.mdx")),
-      lt: dynamic(() => import("./gods/lt/bentis.mdx")),
-      lv: dynamic(() => import("./gods/lv/bentis.mdx")),
     }
   },
   "bird-goddess": {
@@ -1026,15 +864,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/deive.mdx")),
     }
   },
-  "deives-cult": {
-    meta: meta.deivesCultMeta,
-    Content: dynamic(() => import("./gods/en/deives-cult.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/deives-cult.mdx")),
-      lt: dynamic(() => import("./gods/lt/deives-cult.mdx")),
-      lv: dynamic(() => import("./gods/lv/deives-cult.mdx")),
-    }
-  },
   "deives-valdytojos": {
     meta: meta.deivesValdytojsMeta,
     Content: dynamic(() => import("./gods/en/deives-valdytojos.mdx")),
@@ -1062,24 +891,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: () => null,
     }
   },
-  "dievaitis": {
-    meta: meta.dievaitisMeta,
-    Content: dynamic(() => import("./gods/en/dievaitis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/dievaitis.mdx")),
-      lt: dynamic(() => import("./gods/lt/dievaitis.mdx")),
-      lv: dynamic(() => import("./gods/lv/dievaitis.mdx")),
-    }
-  },
-  "diviriks": {
-    meta: meta.diviriksMeta,
-    Content: dynamic(() => import("./gods/en/diviriks.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/diviriks.mdx")),
-      lt: dynamic(() => import("./gods/lt/diviriks.mdx")),
-      lv: dynamic(() => import("./gods/lv/diviriks.mdx")),
-    }
-  },
   "duobkasis": {
     meta: meta.duobkasisMeta,
     Content: dynamic(() => import("./gods/en/duobkasis.mdx")),
@@ -1098,24 +909,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/ezeru-seimininke.mdx")),
     }
   },
-  "gabijos-ugnis": {
-    meta: meta.gabijosUgnisMeta,
-    Content: dynamic(() => import("./gods/en/gabijos-ugnis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/gabijos-ugnis.mdx")),
-      lt: dynamic(() => import("./gods/lt/gabijos-ugnis.mdx")),
-      lv: dynamic(() => import("./gods/lv/gabijos-ugnis.mdx")),
-    }
-  },
-  "girinis": {
-    meta: meta.girinisMeta,
-    Content: dynamic(() => import("./gods/en/girinis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/girinis.mdx")),
-      lt: dynamic(() => import("./gods/lt/girinis.mdx")),
-      lv: dynamic(() => import("./gods/lv/girinis.mdx")),
-    }
-  },
   "gulbi": {
     meta: meta.gulbiMeta,
     Content: dynamic(() => import("./gods/en/gulbi.mdx")),
@@ -1125,15 +918,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/gulbi.mdx")),
     }
   },
-  "gulbis": {
-    meta: meta.gulbisMeta,
-    Content: dynamic(() => import("./gods/en/gulbis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/gulbis.mdx")),
-      lt: dynamic(() => import("./gods/lt/gulbis.mdx")),
-      lv: dynamic(() => import("./gods/lv/gulbis.mdx")),
-    }
-  },
   "jievaras": {
     meta: meta.jievarasMeta,
     Content: dynamic(() => import("./gods/en/jievaras.mdx")),
@@ -1141,33 +925,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/jievaras.mdx")),
       lt: dynamic(() => import("./gods/lt/jievaras.mdx")),
       lv: dynamic(() => import("./gods/lv/jievaras.mdx")),
-    }
-  },
-  "jods": {
-    meta: meta.jodsMeta,
-    Content: dynamic(() => import("./gods/en/jods.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/jods.mdx")),
-      lt: dynamic(() => import("./gods/lt/jods.mdx")),
-      lv: dynamic(() => import("./gods/lv/jods.mdx")),
-    }
-  },
-  "kalvelis": {
-    meta: meta.kalvelisMeta,
-    Content: dynamic(() => import("./gods/en/kalvelis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/kalvelis.mdx")),
-      lt: dynamic(() => import("./gods/lt/kalvelis.mdx")),
-      lv: dynamic(() => import("./gods/lv/kalvelis.mdx")),
-    }
-  },
-  "kauriraris": {
-    meta: meta.kaurirarisMeta,
-    Content: dynamic(() => import("./gods/en/kauriraris.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/kauriraris.mdx")),
-      lt: dynamic(() => import("./gods/lt/kauriraris.mdx")),
-      lv: dynamic(() => import("./gods/lv/kauriraris.mdx")),
     }
   },
   "kelukis": {
@@ -1186,15 +943,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/kempe.mdx")),
       lt: dynamic(() => import("./gods/lt/kempe.mdx")),
       lv: dynamic(() => import("./gods/lv/kempe.mdx")),
-    }
-  },
-  "kirkis": {
-    meta: meta.kirkisMeta,
-    Content: dynamic(() => import("./gods/en/kirkis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/kirkis.mdx")),
-      lt: dynamic(() => import("./gods/lt/kirkis.mdx")),
-      lv: dynamic(() => import("./gods/lv/kirkis.mdx")),
     }
   },
   "kizmas": {
@@ -1231,15 +979,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/ladutis.mdx")),
       lt: dynamic(() => import("./gods/lt/ladutis.mdx")),
       lv: dynamic(() => import("./gods/lv/ladutis.mdx")),
-    }
-  },
-  "laime-abstract": {
-    meta: meta.laimeAbstractMeta,
-    Content: dynamic(() => import("./gods/en/laime-abstract.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/laime-abstract.mdx")),
-      lt: dynamic(() => import("./gods/lt/laime-abstract.mdx")),
-      lv: dynamic(() => import("./gods/lv/laime-abstract.mdx")),
     }
   },
   "lazdona": {
@@ -1323,15 +1062,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/negali.mdx")),
     }
   },
-  "pagirinis": {
-    meta: meta.pagirinisMeta,
-    Content: dynamic(() => import("./gods/en/pagirinis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/pagirinis.mdx")),
-      lt: dynamic(() => import("./gods/lt/pagirinis.mdx")),
-      lv: dynamic(() => import("./gods/lv/pagirinis.mdx")),
-    }
-  },
   "pagirnis": {
     meta: meta.pagirnisMeta,
     Content: dynamic(() => import("./gods/en/pagirnis.mdx")),
@@ -1339,15 +1069,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/pagirnis.mdx")),
       lt: dynamic(() => import("./gods/lt/pagirnis.mdx")),
       lv: dynamic(() => import("./gods/lv/pagirnis.mdx")),
-    }
-  },
-  "perkunas-tikras": {
-    meta: meta.perkunasTikrasMeta,
-    Content: dynamic(() => import("./gods/en/perkunas-tikras.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/perkunas-tikras.mdx")),
-      lt: dynamic(() => import("./gods/lt/perkunas-tikras.mdx")),
-      lv: dynamic(() => import("./gods/lv/perkunas-tikras.mdx")),
     }
   },
   "perkuno-kulka": {
@@ -1375,15 +1096,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/perkuno-rykste.mdx")),
       lt: dynamic(() => import("./gods/lt/perkuno-rykste.mdx")),
       lv: dynamic(() => import("./gods/lv/perkuno-rykste.mdx")),
-    }
-  },
-  "pincukas": {
-    meta: meta.pincukasMeta,
-    Content: dynamic(() => import("./gods/en/pincukas.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/pincukas.mdx")),
-      lt: dynamic(() => import("./gods/lt/pincukas.mdx")),
-      lv: dynamic(() => import("./gods/lv/pincukas.mdx")),
     }
   },
   "pizius": {
@@ -1566,15 +1278,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/tavalas.mdx")),
     }
   },
-  "tavalis": {
-    meta: meta.tavalisMeta,
-    Content: dynamic(() => import("./gods/en/tavalis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/tavalis.mdx")),
-      lt: dynamic(() => import("./gods/lt/tavalis.mdx")),
-      lv: dynamic(() => import("./gods/lv/tavalis.mdx")),
-    }
-  },
   "tiklis": {
     meta: meta.tiklisMeta,
     Content: dynamic(() => import("./gods/en/tiklis.mdx")),
@@ -1609,15 +1312,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/upinis.mdx")),
       lt: dynamic(() => import("./gods/lt/upinis.mdx")),
       lv: dynamic(() => import("./gods/lv/upinis.mdx")),
-    }
-  },
-  "vaivora": {
-    meta: meta.vaivoraMeta,
-    Content: dynamic(() => import("./gods/en/vaivora.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/vaivora.mdx")),
-      lt: dynamic(() => import("./gods/lt/vaivora.mdx")),
-      lv: dynamic(() => import("./gods/lv/vaivora.mdx")),
     }
   },
   "vakara-mate": {
@@ -1665,15 +1359,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: dynamic(() => import("./gods/lv/zaltvyksles.mdx")),
     }
   },
-  "zemininkas": {
-    meta: meta.zemininkasMeta,
-    Content: dynamic(() => import("./gods/en/zemininkas.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/zemininkas.mdx")),
-      lt: dynamic(() => import("./gods/lt/zemininkas.mdx")),
-      lv: dynamic(() => import("./gods/lv/zemininkas.mdx")),
-    }
-  },
   "ziburinis": {
     meta: meta.ziburinisMeta,
     Content: dynamic(() => import("./gods/en/ziburinis.mdx")),
@@ -1692,24 +1377,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       lv: () => null,
     }
   },
-  "andajus": {
-    meta: meta.andajusMeta,
-    Content: dynamic(() => import("./gods/en/andajus.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/andajus.mdx")),
-      lt: dynamic(() => import("./gods/lt/andajus.mdx")),
-      lv: dynamic(() => import("./gods/lv/andajus.mdx")),
-    }
-  },
-  "barzdukai": {
-    meta: meta.barzdukaiMeta,
-    Content: dynamic(() => import("./creatures/en/barzdukai.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./creatures/en/barzdukai.mdx")),
-      lt: dynamic(() => import("./creatures/lt/barzdukai.mdx")),
-      lv: dynamic(() => import("./creatures/lv/barzdukai.mdx")),
-    }
-  },
   "cerklicing": {
     meta: meta.cerklicingMeta,
     Content: dynamic(() => import("./gods/en/cerklicing.mdx")),
@@ -1717,15 +1384,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./gods/en/cerklicing.mdx")),
       lt: dynamic(() => import("./gods/lt/cerklicing.mdx")),
       lv: dynamic(() => import("./gods/lv/cerklicing.mdx")),
-    }
-  },
-  "curche": {
-    meta: meta.curcheMeta,
-    Content: dynamic(() => import("./gods/en/curche.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/curche.mdx")),
-      lt: dynamic(() => import("./gods/lt/curche.mdx")),
-      lv: dynamic(() => import("./gods/lv/curche.mdx")),
     }
   },
   "dekla": {
@@ -1816,15 +1474,6 @@ export const deityBySlug: Record<string, DeityEntry> = {
       en: dynamic(() => import("./people/en/namejs.mdx")),
       lt: dynamic(() => import("./people/lt/namejs.mdx")),
       lv: dynamic(() => import("./people/lv/namejs.mdx")),
-    }
-  },
-  "nunasalis": {
-    meta: meta.nunasalisMeta,
-    Content: dynamic(() => import("./gods/en/nunasalis.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./gods/en/nunasalis.mdx")),
-      lt: dynamic(() => import("./gods/lt/nunasalis.mdx")),
-      lv: dynamic(() => import("./gods/lv/nunasalis.mdx")),
     }
   },
   "pajauta": {

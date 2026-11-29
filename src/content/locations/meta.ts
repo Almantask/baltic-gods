@@ -800,7 +800,7 @@ export const rundaleFieldsMeta: LocationMeta = {
   },
   siteType: "Seasonal festival locations",
   aura: "amber",
-  deity: "pukis",
+  deity: "aitvaras",
   significance: {
     en: "Rituals involving the 'feeding' of Pūķis were common here to secure household abundance.",
     lt: "Čia buvo įprastos Pūkio „maitinimo“ apeigos, siekiant užtikrinti namų gausą.",
