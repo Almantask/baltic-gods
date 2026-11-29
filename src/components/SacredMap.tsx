@@ -15,7 +15,7 @@ import {
   type MapRef,
 } from "react-map-gl/maplibre";
 import type { GeoJSONSource } from "maplibre-gl";
-import { locationCategories, auraPalette } from "@/lib/constants";
+import { ALL_CATEGORIES, locationCategories, auraPalette, toggleCategoryFocus } from "@/lib/constants";
 import {
   MAP_CENTER,
   MAP_FONT_BOLD,
@@ -26,8 +26,6 @@ import {
 } from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
 import type { LocationPoint, SiteCategory } from "@/types/content";
-
-const ALL_CATEGORIES = Object.keys(locationCategories) as SiteCategory[];
 
 const SOURCE_ID = "sacred-locations";
 const CLUSTER_LAYER_ID = "sacred-clusters";
@@ -150,15 +148,7 @@ export function SacredMap({
     if (isControlled) {
       onToggleCategory?.(category);
     } else {
-      setHiddenCategoriesInternal((prev) => {
-        const next = new Set(prev);
-        if (next.has(category)) {
-          next.delete(category);
-        } else {
-          next.add(category);
-        }
-        return next;
-      });
+      setHiddenCategoriesInternal((prev) => toggleCategoryFocus(prev, category));
     }
   }, [isControlled, onToggleCategory]);
 

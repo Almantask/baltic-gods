@@ -26,11 +26,13 @@ export const MAX_ZOOM = 12;
 /**
  * Viewport limits: generous padding around the Baltic region so that large /
  * fullscreen viewports are not forced to zoom in beyond the initial view.
- * Format: [[west, south], [east, north]].
+ * Format: [west, south, east, north].
  */
-export const MAX_BOUNDS: [[number, number], [number, number]] = [
-  [mapBounds.lonMin - 8, mapBounds.latMin - 3],
-  [mapBounds.lonMax + 8, mapBounds.latMax + 3],
+export const MAX_BOUNDS: [number, number, number, number] = [
+  mapBounds.lonMin - 8,
+  mapBounds.latMin - 3,
+  mapBounds.lonMax + 8,
+  mapBounds.latMax + 3,
 ];
 
 /* Palette mirrors the previous Google Maps dark theme. */

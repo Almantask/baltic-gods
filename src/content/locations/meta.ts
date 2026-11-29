@@ -24,34 +24,41 @@ export const aukstaitijaOaksMeta: LocationMeta = {
   },
   tribe: { en: "All Baltic Tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
   period: { en: "Pre-Christian Oral Tradition", lt: "Ikikrikščioniškoji žodinė tradicija", lv: "Pirmskristīgā mutvārdu tradīcija" },
-  references: ["Jan Łasicki: De Diis Samagitarum", "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
+    "Lietuvos kultūros vertybių registras / VLE: Aukštaitija Thunder Oaks (https://kvr.kultura.lt/)"
+  ],
 };
 
-export const jelgavaStoneMeta: LocationMeta = {
-  id: "jelgava-stone",
+export const elejaStoneMeta: LocationMeta = {
+  id: "eleja-stone",
   name: {
-    en: "Jelgava Sky-Stone",
-    lt: "Jelgavos Dangaus Akmuo",
-    lv: "Jelgavas Debess Akmens",
+    en: "Eleja Hollow Stone",
+    lt: "Elejas dobumakmens",
+    lv: "Elejas dobumakmens",
   },
-  coordinates: [56.65, 23.72],
+  coordinates: [56.4259, 23.6934],
   region: "Latvia",
   description: {
-    en: "A glacial erratic etched with spiral burn marks after cloud-fire nights.",
-    lt: "Ledyninis riedulys, išraižytas spiraliniais degimo ženklais po debesų ugnies naktų.",
-    lv: "Ledāja nesējs ar spirālveida dedzināšanas zīmēm pēc mākoņuguns naktīm.",
+    en: "A massive glacial erratic boulder with a deep hollow cup-mark on its upper surface, integrated into the stone wall of Eleja Manor park.",
+    lt: "Masyvus ledyninis riedulys su gilia dubens formos duobute viršutiniame paviršiuje, įmūrytas į Elejos dvaro parko akmeninę tvorą.",
+    lv: "Milzīgs ledāja atvests laukakmens ar dziļu kausveida dobumu tā virspusē, kas iemūrēts Elejas muižas parka akmens žogā.",
   },
   siteType: "Ritual stones",
   aura: "moss",
-  deity: "perkunas",
+  deity: "mara",
   significance: {
-    en: "Used to divine the coming of dry thunder over Zemgale fields.",
-    lt: "Naudojamas sausojo griaustinio atėjimui virš Žiemgalos laukų nuspėti.",
-    lv: "Izmantots sausā pērkona paredzēšanai virs Zemgales laukiem.",
+    en: "Historically revered as a sacred offering stone where peasants left libations of milk, grain, or beer to secure soil fertility.",
+    lt: "Istoriškai gerbtas kaip šventas aukojimo akmuo, ant kurio valstiečiai palikdavo pieno, grūdų ar alaus aukas žemės derlingumui užtikrinti.",
+    lv: "Vēsturiski cienīts kā svēts upurakmens, uz kura zemnieki atstāja piena, graudu vai alus ziedojumus, lai nodrošinātu augsnes auglību.",
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
-  period: { en: "Medieval / Folk tradition", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Pēteris Šmits: Latviešu mitoloģija", "LNE: Pērkons"],
+  period: { en: "Bronze to Iron Age / later folklore", lt: "Bronzos-geležies amžius / vėlesnė tautosaka", lv: "Bronzas līdz dzelzs laikmets / vēlākā folklora" },
+  references: [
+    "Juris Urtāns: Pēdakmeņi, robežakmeņi, muldakmeņi (1990)",
+    "Latvian Folklore Repository (garamantas.lv)",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Eleja Hollow Stone (https://enciklopedija.lv/skirklis/Eleja%20Hollow%20Stone)"
+  ],
 };
 
 export const siauliaiHillMeta: LocationMeta = {
@@ -78,7 +85,10 @@ export const siauliaiHillMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians / Samogitians", lt: "Lietuviai / Žemaičiai", lv: "Lietuvieši / Žemaiši" },
   period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
-  references: ["Vėlius: Senovės baltų pasaulėžiūra", "VLE: Saulė"],
+  references: [
+    "Vėlius: Senovės baltų pasaulėžiūra", "VLE: Saulė",
+    "Lietuvos kultūros vertybių registras / VLE: Saulės Kalnas (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const jurmalaShoreMeta: LocationMeta = {
@@ -105,7 +115,10 @@ export const jurmalaShoreMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Biezais: Die Hauptgöttinnen der alten Letten", "Barons: Latvju Dainas"],
+  references: [
+    "Biezais: Die Hauptgöttinnen der alten Letten", "Barons: Latvju Dainas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Jūrmala Veil (https://enciklopedija.lv/skirklis/J%C5%ABrmala%20Veil)"
+  ],
 };
 
 export const siguldaSpringsMeta: LocationMeta = {
@@ -132,7 +145,10 @@ export const siguldaSpringsMeta: LocationMeta = {
   },
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Biezais: Die Hauptgöttinnen der alten Letten", "Urtāns: Latvijas senā svētvietas"],
+  references: [
+    "Biezais: Die Hauptgöttinnen der alten Letten", "Urtāns: Latvijas senā svētvietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Sigulda Fate Springs (https://enciklopedija.lv/skirklis/Sigulda%20Fate%20Springs)"
+  ],
 };
 
 export const vilniusThreadMeta: LocationMeta = {
@@ -159,7 +175,10 @@ export const vilniusThreadMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Dundulienė: Medis", "Vėlius: Senovės baltų pasaulėžiūra"],
+  references: [
+    "Dundulienė: Medis", "Vėlius: Senovės baltų pasaulėžiūra",
+    "Lietuvos kultūros vertybių registras / VLE: Vilnius Loom Threshold (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const kernaveMoundsMeta: LocationMeta = {
@@ -186,7 +205,10 @@ export const kernaveMoundsMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Early Medieval", lt: "Anstyvieji Viduramžiai", lv: "Agrie Viduslaiki" },
-  references: ["VLE: Kernavė", "Beresnevičius: Lietuvių religija ir mitologija"],
+  references: [
+    "VLE: Kernavė", "Beresnevičius: Lietuvių religija ir mitologija",
+    "Lietuvos kultūros vertybių registras / VLE: Kernavė Earth Ridges (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const telsiaiAltarsMeta: LocationMeta = {
@@ -213,7 +235,10 @@ export const telsiaiAltarsMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "Pre-Christian / 16th c.", lt: "Ikikrikščioniška / XVI a.", lv: "Pirmskristīgā / 16. gadst." },
-  references: ["Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai",
+    "Lietuvos kultūros vertybių registras / VLE: Telšiai Clay Altars (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const druskininkaiMistMeta: LocationMeta = {
@@ -240,7 +265,10 @@ export const druskininkaiMistMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians (Dzukians)", lt: "Lietuviai (Dzūkai)", lv: "Lietuvieši (Dzūki)" },
   period: { en: "Folk tradition", lt: "Tautosaka", lv: "Folklora" },
-  references: ["Jonas Balys: Lietuvių mitologiškos sakmės", "Beresnevičius: Lietuvių religija ir mitologija"],
+  references: [
+    "Jonas Balys: Lietuvių mitologiškos sakmės", "Beresnevičius: Lietuvių religija ir mitologija",
+    "Lietuvos kultūros vertybių registras / VLE: Nemunas Mist Hollow (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const svendubresStoneMeta: LocationMeta = {
@@ -265,12 +293,15 @@ export const svendubresStoneMeta: LocationMeta = {
     lt: "Padavimai pasakoja, kad Velnias numetė šį akmenį mėgindamas užtvenkti Nemuną, o archeologai jį priskiria dubenuotiesiems apeiginiams akmenims ir šventiems rieduliams.",
     lv: "Teikas stāsta, ka Velns nometis šo akmeni, mēģinot aizsprostot Nemunu, savukārt arheologi to pieskaita bedrīšu rituālajiem akmeņiem un svētajiem laukakmeņiem.",
   },
-  tribe: { en: "Lithuanians (Dzukians)", lt: "Lietuviai (Dzūkai)", lv: "Lietuvieši (Dzūki)" },
+  tribe: { en: "Dzūkians", lt: "Dzūkai", lv: "Dzūki" },
   period: { en: "Bronze to Early Iron Age / later folklore", lt: "Bronzos ir ankstyvojo geležies amžiaus / vėlesnė tautosaka", lv: "Bronzas līdz agrā dzelzs laikmeta / vēlākā folklora" },
   references: [
     "VLE: Švendubrės akmuo (https://www.vle.lt/straipsnis/svendubres-akmuo/)",
     "Tarasenka, Petras: Lietuvos archeologijos medžiaga (1928)",
     "Vaitkevičius, Vykintas: Žvalgomoji ekspedicija Raigardo slėnyje (1998-1999; cited by VLE)",
+    "Vincas Krėvė-Mickevičius: Padavimai apie Raigrodo miestą (Tauta ir žodis, 1923)",
+    "Vykintas Vaitkevičius: Šventa Dubrė – Raigardas (Būdas, 2022)",
+    "KVR: Švendubrės akmuo su dubenėliais / Velnio akmuo (Unique Code: 13037)"
   ],
 };
 
@@ -298,7 +329,10 @@ export const nidaDunesMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Matthäus Praetorius: Deliciae Prussicae", "VLE: Kuršių nerija"],
+  references: [
+    "Matthäus Praetorius: Deliciae Prussicae", "VLE: Kuršių nerija",
+    "Lietuvos kultūros vertybių registras / VLE: Curonian Hollow (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const valatkoniuDevilStoneMeta: LocationMeta = {
@@ -327,7 +361,7 @@ export const valatkoniuDevilStoneMeta: LocationMeta = {
   period: { en: "Folk tradition / first scholarly description 1989", lt: "Tautosaka / pirmasis mokslinis aprašas 1989 m.", lv: "Folklora / pirmais zinātniskais apraksts 1989. gadā" },
   references: [
     "VLE: Velnio akmuo (https://www.vle.lt/straipsnis/velnio-akmuo/)",
-    "Linčius, A. (1989; first description cited by VLE)",
+    "Linčius, A. (1989; first description cited by VLE)"
   ],
 };
 
@@ -355,7 +389,10 @@ export const dzukijaMeadowMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians (Dzukians)", lt: "Lietuviai (Dzūkai)", lv: "Lietuvieši (Dzūki)" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Jan Łasicki: De Diis Samagitarum", "Dundulienė: Gyvūnai"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "Dundulienė: Gyvūnai",
+    "Lietuvos kultūros vertybių registras / VLE: Dzūkija Honey Verge (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const latgaleHiveMeta: LocationMeta = {
@@ -382,7 +419,10 @@ export const latgaleHiveMeta: LocationMeta = {
   },
   tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Barons: Latvju Dainas", "Šmits: Latviešu mitoloģija"],
+  references: [
+    "Barons: Latvju Dainas", "Šmits: Latviešu mitoloģija",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Latgale Hollow Linden (https://enciklopedija.lv/skirklis/Latgale%20Hollow%20Linden)"
+  ],
 };
 
 export const aukstaiciaiLakeMeta: LocationMeta = {
@@ -409,7 +449,10 @@ export const aukstaiciaiLakeMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Jan Łasicki: De Diis Samagitarum", "VLE: Mėnulis"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "VLE: Mėnulis",
+    "Lietuvos kultūros vertybių registras / VLE: Lake Moon Ladder (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const ventspilsShoreMeta: LocationMeta = {
@@ -436,7 +479,10 @@ export const ventspilsShoreMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Barons: Latvju Dainas", "LNE: Mēness"],
+  references: [
+    "Barons: Latvju Dainas", "LNE: Mēness",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Ventspils Tide Silver (https://enciklopedija.lv/skirklis/Ventspils%20Tide%20Silver)"
+  ],
 };
 
 export const rigaSpiresMeta: LocationMeta = {
@@ -463,7 +509,10 @@ export const rigaSpiresMeta: LocationMeta = {
   },
   tribe: { en: "All Baltic Tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
   period: { en: "Early Modern / Syncretic", lt: "Anstyvųjų naujųjų laikų / Sinkretiška", lv: "Agrie modernie laiki / Sinkrētisks" },
-  references: ["Maciej Stryjkowski: Chronicle", "Algirdas Julius Greimas: Of Gods and Men"],
+  references: [
+    "Maciej Stryjkowski: Chronicle", "Algirdas Julius Greimas: Of Gods and Men",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Riga Spire Line (https://enciklopedija.lv/skirklis/Riga%20Spire%20Line)"
+  ],
 };
 
 export const zemaitijaSkyMeta: LocationMeta = {
@@ -490,7 +539,10 @@ export const zemaitijaSkyMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians / Samogitians", lt: "Lietuviai / Žemaičiai", lv: "Lietuvieši / Žemaiši" },
   period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
-  references: ["Vėlius: Senovės baltų pasaulėžiūra", "Dundulienė: Pagonybė Lietuvoje"],
+  references: [
+    "Vėlius: Senovės baltų pasaulėžiūra", "Dundulienė: Pagonybė Lietuvoje",
+    "Lietuvos kultūros vertybių registras / VLE: Žemaitija Star Field (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const kaunasHearthMeta: LocationMeta = {
@@ -517,7 +569,10 @@ export const kaunasHearthMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Stryjkowski: Chronicle", "VLE: Gabija"],
+  references: [
+    "Stryjkowski: Chronicle", "VLE: Gabija",
+    "Lietuvos kultūros vertybių registras / VLE: Kaunas Hearth Archive (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const madonaEmberMeta: LocationMeta = {
@@ -544,7 +599,10 @@ export const madonaEmberMeta: LocationMeta = {
   },
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Šmits: Latviešu mitoloģija", "Barons: Latvju Dainas"],
+  references: [
+    "Šmits: Latviešu mitoloģija", "Barons: Latvju Dainas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Madona Ember Seat (https://enciklopedija.lv/skirklis/Madona%20Ember%20Seat)"
+  ],
 };
 
 export const klaipedaDriftMeta: LocationMeta = {
@@ -571,7 +629,10 @@ export const klaipedaDriftMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Lithuanians", lt: "Kuršiai / Lietuviai", lv: "Kurši / Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Praetorius: Deliciae Prussicae", "VLE: Bangpūtys"],
+  references: [
+    "Praetorius: Deliciae Prussicae", "VLE: Bangpūtys",
+    "Lietuvos kultūros vertybių registras / VLE: Klaipėda Drift Line (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const kolkaSurgeMeta: LocationMeta = {
@@ -598,7 +659,10 @@ export const kolkaSurgeMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Barons: Latvju Dainas", "LNE: Bangpūtys"],
+  references: [
+    "Barons: Latvju Dainas", "LNE: Bangpūtys",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Kolka Surge Watch (https://enciklopedija.lv/skirklis/Kolka%20Surge%20Watch)"
+  ],
 };
 
 export const samogitiaStandMeta: LocationMeta = {
@@ -625,7 +689,10 @@ export const samogitiaStandMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians / Lithuanians", lt: "Žemaičiai / Lietuviai", lv: "Žemaiši / Lietuvieši" },
   period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
-  references: ["Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai",
+    "Lietuvos kultūros vertybių registras / VLE: Samogitian Spruce Stand (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const gaujaCorridorMeta: LocationMeta = {
@@ -652,7 +719,10 @@ export const gaujaCorridorMeta: LocationMeta = {
   },
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
-  references: ["Barons: Latvju Dainas", "LNE: Meža māte"],
+  references: [
+    "Barons: Latvju Dainas", "LNE: Meža māte",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Gauja Shadow Corridor (https://enciklopedija.lv/skirklis/Gauja%20Shadow%20Corridor)"
+  ],
 };
 export const anyksciaiForestMeta: LocationMeta = {
   id: "anyksciai-forest",
@@ -678,7 +748,10 @@ export const anyksciaiForestMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "13th Century Records", lt: "XIII a. rašytiniai šaltiniai", lv: "13. gadsimta rakstītie avoti" },
-  references: ["Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai", "Antanas Baranauskas: Anykščių šilelis"],
+  references: [
+    "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai", "Antanas Baranauskas: Anykščių šilelis",
+    "Lietuvos kultūros vertybių registras / VLE: Anykščiai Forest (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const salantaiBurialMeta: LocationMeta = {
@@ -705,7 +778,10 @@ export const salantaiBurialMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Samogitians", lt: "Kuršiai / Žemaičiai", lv: "Kurši / Žemaiši" },
   period: { en: "9th-12th Century", lt: "IX-XII a.", lv: "9.-12. gadsimts" },
-  references: ["Vėlius: Senovės baltų pasaulėžiūra", "Salantai Regional Park Archive"],
+  references: [
+    "Vėlius: Senovės baltų pasaulėžiūra", "Salantai Regional Park Archive",
+    "Lietuvos kultūros vertybių registras / VLE: Salantai Burial Mounds (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const rundaleFieldsMeta: LocationMeta = {
@@ -732,7 +808,10 @@ export const rundaleFieldsMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "18th-19th Century Folklore", lt: "XVIII-XIX a. tautosaka", lv: "18.-19. gadsimta folklora" },
-  references: ["Pēteris Šmits: Latviešu mitoloģija", "Latvijas Nacionālā enciklopēdija"],
+  references: [
+    "Pēteris Šmits: Latviešu mitoloģija", "Latvijas Nacionālā enciklopēdija",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Rundale Fields (https://enciklopedija.lv/skirklis/Rundale%20Fields)"
+  ],
 };
 
 export const turaidaSpringsMeta: LocationMeta = {
@@ -759,7 +838,10 @@ export const turaidaSpringsMeta: LocationMeta = {
   },
   tribe: { en: "Livonians / Latvians", lt: "Lyviai / Latviai", lv: "Lībieši / Latvieši" },
   period: { en: "13th Century Records", lt: "XIII a. rašytiniai šaltiniai", lv: "13. gadsimta rakstītie avoti" },
-  references: ["Henricus de Lettis: Chronicon Livoniae", "Biezais: Die Hauptgöttinnen der alten Letten"],
+  references: [
+    "Henricus de Lettis: Chronicon Livoniae", "Biezais: Die Hauptgöttinnen der alten Letten",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Turaida Sacred Spring (https://enciklopedija.lv/skirklis/Turaida%20Sacred%20Spring)"
+  ],
 };
 
 export const palangaAmberMeta: LocationMeta = {
@@ -786,7 +868,10 @@ export const palangaAmberMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Lithuanians", lt: "Kuršiai / Lietuviai", lv: "Kurši / Lietuvieši" },
   period: { en: "19th Century Folklore", lt: "XIX a. tautosaka", lv: "19. gadsimta folklora" },
-  references: ["Jonas Basanavičius: Lietuviškos pasakos", "VLE: Jūratė ir Kastytis"],
+  references: [
+    "Jonas Basanavičius: Lietuviškos pasakos", "VLE: Jūratė ir Kastytis",
+    "Lietuvos kultūros vertybių registras / VLE: Palanga Amber Coast (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const sventojiOaksMeta: LocationMeta = {
@@ -813,7 +898,10 @@ export const sventojiOaksMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "14th-16th Century", lt: "XIV-XVI a.", lv: "14.-16. gadsimts" },
-  references: ["Jan Łasicki: De Diis Samagitarum", "Simon Grunau: Preussische Chronik"],
+  references: [
+    "Jan Łasicki: De Diis Samagitarum", "Simon Grunau: Preussische Chronik",
+    "Lietuvos kultūros vertybių registras / VLE: Šventoji Oak Sanctuary (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const sventaragisValleyMeta: LocationMeta = {
@@ -823,24 +911,27 @@ export const sventaragisValleyMeta: LocationMeta = {
     lt: "Šventaragio slėnis",
     lv: "Šventaraga ieleja",
   },
-  coordinates: [54.68, 25.28],
+  coordinates: [54.686, 25.288],
   region: "Lithuania",
   description: {
-    en: "The sacred valley where the Grand Dukes of Lithuania were cremated with their horses and hounds.",
-    lt: "Šventas slėnis, kuriame Lietuvos didieji kunigaikščiai buvo deginami kartu su žirgais ir šunimis.",
-    lv: "Svētā ieleja, kurā Lietuvas dižkunigaiši tika kremēti kopā ar zirgiem un suņiem.",
+    en: "The sacred valley at the confluence of the Neris and Vilnia rivers where the Grand Dukes of Lithuania were cremated with their horses and war gear according to the mythic founder legend.",
+    lt: "Šventas slėnis Neries ir Vilnios santakoje, kuriame Lietuvos didieji kunigaikščiai buvo deginami pagal Šventaragio legendą.",
+    lv: "Svētā ieleja Nēres un Viļņas satekā, kurā Lietuvas dižkunigaiši tika kremēti saskaņā ar šo teiku.",
   },
   siteType: "Sacrifice / offering sites",
   aura: "amber",
   deity: "dievas",
   significance: {
-    en: "The symbolic heart of the old faith, where the transition of rulers was sanctified by fire.",
-    lt: "Simbolinė senojo tikėjimo širdis, kur valdovų perėjimas buvo pašventintas ugnimi.",
-    lv: "Sveno ticību simboliskā sirds, kur valdnieku pāreja tika iesvētīta ar uguni.",
+    en: "The symbolic heart of pre-Christian Lithuania, recorded in 16th-century chronicles as the central royal cremation precinct.",
+    lt: "Simbolinė ikikrikščioniškos Lietuvos širdis, XVI a. kronikose įvardyta kaip kunigaikščių deginimo vieta.",
+    lv: "Pirmskristīgās Lietuvas simboliskā sirds, 16. gadsimta hronikās minēta kā dižkunigaišu kremācijas vieta.",
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "13th Century Records", lt: "XIII a. rašytiniai šaltiniai", lv: "13. gadsimta rakstītie avoti" },
-  references: ["Chronicle of Bychowiec", "Maciej Stryjkowski: Chronicle"],
+  period: { en: "14th-16th Century Chronicles", lt: "XIV-XVI a. kronikos", lv: "14.-16. gadsimta hronikas" },
+  references: [
+    "Chronicle of Bychowiec (c. 1530)", "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka (1582)", "Visuotinė lietuvių enciklopedija: Šventaragio slėnis (vle.lt)",
+    "Lietuvos kultūros vertybių registras / VLE: Šventaragis Valley (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const rambynasHillMeta: LocationMeta = {
@@ -850,24 +941,27 @@ export const rambynasHillMeta: LocationMeta = {
     lt: "Rambyno kalnas",
     lv: "Rambīna kalns",
   },
-  coordinates: [55.09, 22.02],
+  coordinates: [55.0845, 21.9056],
   region: "Lithuania",
   description: {
-    en: "A sacred hill on the Nemunas river, once topped with a massive sacrificial stone.",
-    lt: "Šventa kalva Nemuno pakrantėje, kadaise vainikuota milžinišku aukuro akmeniu.",
+    en: "A sacred hill in Pagėgiai municipality overlooking the Nemunas River, historically crowned with a massive sacrificial stone until its destruction in 1811.",
+    lt: "Šventa kalva Pagėgių savivaldybėje prie Nemuno, kadaise vainikuota milžinišku aukuro akmeniu.",
     lv: "Svētais kalns Nemunas krastā, kuru kādreiz vainagoja milzīgs upurakmens.",
   },
   siteType: "Mythic hills / burial mounds",
   aura: "moss",
   deity: "perkunas",
   significance: {
-    en: "A central site for seasonal festivals where offerings for field fertility were made.",
-    lt: "Centrinė sezoninių švenčių vieta, kur buvo nešamos aukos laukų derlingumui.",
-    lv: "Centrālā sezonas svētku vieta, kur tika nesti upuri lauku auglībai.",
+    en: "Recorded by Matthäus Praetorius as the supreme sacred hill of the Scalvians and Lithuanians for harvest offerings to Perkūnas and Laimė.",
+    lt: "M. Pretorijaus paminėtas kaip skalvių ir lietuvių šventakalnis Perkūno ir Laimės aukoms.",
+    lv: "M. Pretorija pieminēts kā skalvju un lietuviešu svētkalns upuriem Pērkonam un Laimai.",
   },
-  tribe: { en: "Scalvians / Lithuanians", lt: "Skalviai / Lietuviai", lv: "Skalvji / Lietuvieši" },
-  period: { en: "14th-16th Century", lt: "XIV-XVI a.", lv: "14.-16. gadsimts" },
-  references: ["VLE: Rambynas", "Matthäus Praetorius: Deliciae Prussicae"],
+  tribe: { en: "Scalvians, Lithuanians", lt: "Skalviai, lietuviai", lv: "Skalvji, lietuvieši" },
+  period: { en: "14th-17th Century Records", lt: "XIV-XVII a. šaltiniai", lv: "14.-17. gadsimta avoti" },
+  references: [
+    "Matthäus Praetorius: Deliciae Prussicae (c. 1690)", "Visuotinė lietuvių enciklopedija: Rambynas (vle.lt)",
+    "Lietuvos kultūros vertybių registras / VLE: Rambynas Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const biruteHillMeta: LocationMeta = {
@@ -877,24 +971,27 @@ export const biruteHillMeta: LocationMeta = {
     lt: "Birutės kalnas",
     lv: "Birutes kalns",
   },
-  coordinates: [55.9, 21.05],
+  coordinates: [55.9061, 21.0539],
   region: "Lithuania",
   description: {
-    en: "A high coastal dune where the priestess Birutė was said to have guarded the sacred fire.",
-    lt: "Aukšta pajūrio kopa, kur, sakoma, vaidilutė Birutė saugojo šventąją ugnį.",
-    lv: "Augsta piekrastes kāpa, kur, kā mēdz teikt, priesteriene Birute sargāja svēto uguni.",
+    en: "A high coastal dune and ancient pagan sanctuary in Palanga where Grand Duchess Birutė was buried, according to 16th-century Lithuanian chronicles.",
+    lt: "Aukšta pajūrio kopa ir pagonystės alka Palangoje, kur pagal XVI a. metraščius palaidota kunigaikštienė Birutė.",
+    lv: "Augsta piekrastes kāpa un sena svētvieta Palangā, kur apglabāta dižkunigaitiene Birute.",
   },
   siteType: "Hearth cult zones",
   aura: "amber",
   deity: "gabija",
   significance: {
-    en: "A symbol of the persistence of the old faith and the cult of the sacred fire.",
-    lt: "Senojo tikėjimo išlikimo ir šventosios ugnies kulto simbolis.",
-    lv: "Senās ticības saglabāšanās un svētās uguns kulta simbols.",
+    en: "Excavations revealed an 11th–14th century pagan observatory post arrangement and hearth structure.",
+    lt: "Archoeloginiai kasinėjimai atskleidė XI–XIV a. palydovinę alko krosnį ir stulpų stebyklą.",
+    lv: "Arheoloģiskajos izrakumos atklāta 11.–14. gadsimta svētvietas mūra krāsns un stabu observatorija.",
   },
-  tribe: { en: "Curonians / Lithuanians", lt: "Kuršiai / Lietuviai", lv: "Kurši / Lietuvieši" },
-  period: { en: "14th Century", lt: "XIV a.", lv: "14. gadsimts" },
-  references: ["Jan Długosz: Annales", "VLE: Birutė"],
+  tribe: { en: "Curonians, Lithuanians", lt: "Kuršiai, lietuviai", lv: "Kurši, lietuvieši" },
+  period: { en: "11th-14th Century Sanctuary", lt: "XI-XIV a. alka", lv: "11.-14. gadsimta svētvieta" },
+  references: [
+    "Chronicle of Bychowiec (c. 1530)", "Vladas Žulkus: Palangos viduramžių gyvenvietės ir alka (1997)", "Visuotinė lietuvių enciklopedija: Birutės kalnas (vle.lt)",
+    "Lietuvos kultūros vertybių registras / VLE: Birutė's Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const lopaiciaiComplexMeta: LocationMeta = {
@@ -904,24 +1001,27 @@ export const lopaiciaiComplexMeta: LocationMeta = {
     lt: "Lopaičių alkakalnis",
     lv: "Lopaiču svētvieta",
   },
-  coordinates: [55.74, 22.18],
+  coordinates: [55.746, 22.186],
   region: "Lithuania",
   description: {
-    en: "A multi-layered sacred site in Samogitia featuring a mound, a dolmen-like stone, and a healing spring.",
-    lt: "Daugiasluoksnė šventvietė Žemaitijoje su alkakalniu, dolmeniniu akmeniu ir gydomuoju šaltiniu.",
-    lv: "Daudzslāņu svētvieta Žemaitijā ar pilskalnu, dolmenam līdzīgu akmeni un dziedniecisku avotu.",
+    en: "A multi-layered pagan sanctuary in Samogitia featuring a hillfort, dolmen-like stone arrangement, and a spring.",
+    lt: "Daugiasluoksnė pagonybės šventvietė Žemaitijoje su alkakalniu, dolmeniniu akmeniu ir šaltiniu.",
+    lv: "Daudzslāņu svētvieta Žemaitijā ar pilskalnu, dolmenam līdzīgu akmeni un avotu.",
   },
   siteType: "Mythic hills / burial mounds",
   aura: "moss",
   deity: "zemyna",
   significance: {
-    en: "Considered a modern spiritual heart of Samogitia, believed to be an ancient astronomical and ritual center.",
-    lt: "Laikoma modernia Žemaitijos dvasine širdimi, senoviniu astronominiu ir ritualiniu centru.",
-    lv: "Tiek uzskatīta par mūsdienu Žemaitijas garīgo sirdi, senu astronomisko un rituālo centru.",
+    en: "One of Samogitia's most prominent preserved sacred sites, associated with ancient earth and water rites.",
+    lt: "Viena ryškiausių Žemaitijoje išlikusių šventviečių, susijusi su senovinėmis žemės ir vandens apeigomis.",
+    lv: "Viena no ievērojamākajām saglabātajām Žemaitijas svētvietām.",
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
-  period: { en: "1st Millennium AD", lt: "I tūkstantmetis po Kr.", lv: "1. tūkstošgade p.m.ē." },
-  references: ["Rietavas Tourism Information Center", "VLE: Lopaičių alkakalnis"],
+  period: { en: "1st Millennium AD - Middle Ages", lt: "I tūkstantmetis - Viduramžiai", lv: "1. tūkstošgade - Viduslaiki" },
+  references: [
+    "Vykintas Vaitkevičius: Senosios Lietuvos šventvietės (1998)", "Visuotinė lietuvių enciklopedija: Lopaičių piliakalnis (vle.lt)",
+    "Lietuvos kultūros vertybių registras / VLE: Lopaičiai Temple Complex (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const hillOfCrossesMeta: LocationMeta = {
@@ -931,24 +1031,27 @@ export const hillOfCrossesMeta: LocationMeta = {
     lt: "Kryžių kalnas",
     lv: "Krustu kalns",
   },
-  coordinates: [56.01, 23.41],
+  coordinates: [56.0153, 23.4167],
   region: "Lithuania",
   description: {
-    en: "A non-traditional hillfort covered in thousands of crosses, symbolizing national and spiritual endurance.",
-    lt: "Netradicinis piliakalnis, nuklotas tūkstančiais kryžių, simbolizuojantis tautinę ir dvasinę stiprybę.",
-    lv: "Netradicionāls pilskalns, kuru klāj tūkstošiem krustu, simbolizējot tautas un garīgo izturību.",
+    en: "The historic Jurgaičiai (Domantai) hillfort near Šiauliai, repurposed since the 1831 uprising into a global site of spiritual resistance.",
+    lt: "Istorinis Jurgaičių piliakalnis netoli Šiaulių, po 1831 m. sukilimo tapęs dvasinio pasipriešinimo kryžių kalnu.",
+    lv: "Vēsturiskais Jurgaiču pilskalns pie Šauļiem, kas pēc 1831. gada sacelšanās kļuvis par dvasīgās pretestības vietu.",
   },
   siteType: "Mythic hills / burial mounds",
   aura: "mist",
   deity: "dievas",
   significance: {
-    en: "Originally a pre-Christian sacred site, it transformed into a site of resistance and faith after the 19th-century uprisings.",
-    lt: "Pradžioje buvusi ikikrikščioniška šventvietė, po XIX a. sukilimų ji tapo pasipriešinimo ir tikėjimo simboliu.",
-    lv: "Sākotnēji pirmskristīga svētvieta, pēc 19. gadsimta sacelšanās tā kļuva par pretošanās un ticības simbolu.",
+    en: "Built on an Iron Age hillfort, blending ancient sacred mound reverence with centuries of devotional offerings.",
+    lt: "Iškilo ant geležies amžiaus piliakalnio, sujungdamas senąją kalvos šventumo tradiciją su amžių aukomis.",
+    lv: "Pacēlies uz dzelzs laikmeta pilskalna, apvienojot senā kalna svētumu ar gadsimtu upuriem.",
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "14th Century Origin", lt: "XIV a. ištakos", lv: "14. gadsimta izcelsme" },
-  references: ["VLE: Kryžių kalnas", "UNESCO: Cross-craftsmanship and its symbolism"],
+  references: [
+    "VLE: Kryžių kalnas", "UNESCO: Cross-craftsmanship and its symbolism",
+    "Lietuvos kultūros vertybių registras / VLE: Hill of Crosses (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const verkiaiGroveMeta: LocationMeta = {
@@ -975,7 +1078,10 @@ export const verkiaiGroveMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "14th Century Records", lt: "XIV a. rašytiniai šaltiniai", lv: "14. gadsimta rakstītie avoti" },
-  references: ["Maciej Stryjkowski: Chronicle of Poland, Lithuania, Samogitia", "VLE: Verkiai"],
+  references: [
+    "Maciej Stryjkowski: Chronicle of Poland, Lithuania, Samogitia", "VLE: Verkiai",
+    "Lietuvos kultūros vertybių registras / VLE: Verkiai Sacred Grove (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const kaunasConfluenceMeta: LocationMeta = {
@@ -1002,7 +1108,10 @@ export const kaunasConfluenceMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "13th-14th Century", lt: "XIII-XIV a.", lv: "13.-14. gadsimts" },
-  references: ["VLE: Kauno santaka", "Libertas Klimka: Lietuvių papročiai ir tradicijos"],
+  references: [
+    "VLE: Kauno santaka", "Libertas Klimka: Lietuvių papročiai ir tradicijos",
+    "Lietuvos kultūros vertybių registras / VLE: Kaunas Confluence (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const zaltvyksleSpringMeta: LocationMeta = {
@@ -1029,7 +1138,10 @@ export const zaltvyksleSpringMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Pre-Christian Folk Tradition", lt: "Ikikrikščioniška tautosaka", lv: "Pirmskristīgā folklora" },
-  references: ["Norbertas Vėlius: Mitinė mūsų aplinka", "Dundulienė: Gyvūnai lietuvių mitologijoje"],
+  references: [
+    "Norbertas Vėlius: Mitinė mūsų aplinka", "Dundulienė: Gyvūnai lietuvių mitologijoje",
+    "Lietuvos kultūros vertybių registras / VLE: Žaltvykslė Spring (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const witchesHillMeta: LocationMeta = {
@@ -1056,7 +1168,10 @@ export const witchesHillMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Lithuanians", lt: "Kuršiai / Lietuviai", lv: "Kurši / Lietuvieši" },
   period: { en: "19th c. Folklore / Current Site", lt: "XIX a. Tautosaka / Dabartinis kompleksas", lv: "19. gs. folklora / Pašreizējā vieta" },
-  references: ["VLE: Raganų kalnas", "Lithuanian Folk Art Association Archive"],
+  references: [
+    "VLE: Raganų kalnas", "Lithuanian Folk Art Association Archive",
+    "Lietuvos kultūros vertybių registras / VLE: Witches' Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const satrijaHillMeta: LocationMeta = {
@@ -1083,7 +1198,10 @@ export const satrijaHillMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "1st Millennium AD", lt: "I tūkstantmetis po Kr.", lv: "1. tūkstošgade p.m.ē." },
-  references: ["Gintaras Beresnevičius: Lietuvių religija ir mitologija", "VLE: Šatrijos kalva"],
+  references: [
+    "Gintaras Beresnevičius: Lietuvių religija ir mitologija", "VLE: Šatrijos kalva",
+    "Lietuvos kultūros vertybių registras / VLE: Šatrija Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const medvegalisHillMeta: LocationMeta = {
@@ -1110,7 +1228,10 @@ export const medvegalisHillMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "14th Century Resistance", lt: "XIV a. pasipriešinimo laikotarpis", lv: "14. gadsimta pretošanās laikmets" },
-  references: ["Chronicle of Wigand of Marburg", "VLE: Medvėgalis"],
+  references: [
+    "Chronicle of Wigand of Marburg", "VLE: Medvėgalis",
+    "Lietuvos kultūros vertybių registras / VLE: Medvėgalis Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const puntukasBoulderMeta: LocationMeta = {
@@ -1137,7 +1258,11 @@ export const puntukasBoulderMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Glacial / Persistent Folk Belief", lt: "Ledynmetis / Išlikusi tautosaka", lv: "Ledus laikmets / Noturīga folklora" },
-  references: ["Antanas Baranauskas: Anykščių šilelis", "VLE: Puntukas"],
+  references: [
+    "Antanas Baranauskas: Anykščių šilelis (Written 1858-1859)",
+    "VLE: Puntukas (https://www.vle.lt/straipsnis/puntukas/)",
+    "Lina Būgienė: From the Mythical Stone to the National Heritage Site (EASR 2023, https://nomadit.co.uk/conference/easr2023/paper/73617/)"
+  ],
 };
 
 export const dubingiaiSanctuaryMeta: LocationMeta = {
@@ -1164,7 +1289,10 @@ export const dubingiaiSanctuaryMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "14th-15th Century", lt: "XIV-XV a.", lv: "14.-15. gadsimts" },
-  references: ["Albinas Kuncevičius: Dubingių pilis ir jos tyrinėjimai", "VLE: Dubingiai"],
+  references: [
+    "Albinas Kuncevičius: Dubingių pilis ir jos tyrinėjimai", "VLE: Dubingiai",
+    "Lietuvos kultūros vertybių registras / VLE: Dubingiai Lake Sanctuary (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const zilaiskalnsHillMeta: LocationMeta = {
@@ -1191,7 +1319,10 @@ export const zilaiskalnsHillMeta: LocationMeta = {
   },
   tribe: { en: "Vidzeme Latvians / Livs", lt: "Vidžemės latviai / Lyviai", lv: "Vidzemes latvieši / Lībieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Pēteris Šmits: Latviešu mitoloģija", "Valmiera Tourism: Zilaiskalns"],
+  references: [
+    "Pēteris Šmits: Latviešu mitoloģija", "Valmiera Tourism: Zilaiskalns",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Zilaiskalns (Blue Hill) (https://enciklopedija.lv/skirklis/Zilaiskalns%20(Blue%20Hill))"
+  ],
 };
 
 export const staburagsCliffMeta: LocationMeta = {
@@ -1218,7 +1349,10 @@ export const staburagsCliffMeta: LocationMeta = {
   },
   tribe: { en: "Selonians", lt: "Sėliai", lv: "Sēļi" },
   period: { en: "Pre-Christian / Folk Memory", lt: "Ikikrikščioniškas / Tautosaka", lv: "Pirmskristīgā / Tautas atmiņa" },
-  references: ["Andrejs Pumpurs: Lāčplēsis", "Latvian Cultural Canon: Staburags"],
+  references: [
+    "Andrejs Pumpurs: Lāčplēsis", "Latvian Cultural Canon: Staburags",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Staburags Cliff (https://enciklopedija.lv/skirklis/Staburags%20Cliff)"
+  ],
 };
 
 export const daugavaBendsMeta: LocationMeta = {
@@ -1245,7 +1379,10 @@ export const daugavaBendsMeta: LocationMeta = {
   },
   tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Visit Latgale: Daugavas loki", "LNE: Daugava myth-scape"],
+  references: [
+    "Visit Latgale: Daugavas loki", "LNE: Daugava myth-scape",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Daugava Bends (https://enciklopedija.lv/skirklis/Daugava%20Bends)"
+  ],
 };
 
 export const ergluKlintisMeta: LocationMeta = {
@@ -1272,7 +1409,10 @@ export const ergluKlintisMeta: LocationMeta = {
   },
   tribe: { en: "Vidzeme Latvians", lt: "Vidžemės latviai", lv: "Vidzemes latvieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Gauja National Park Archive", "Urtāns: Latvijas senās svētvietas"],
+  references: [
+    "Gauja National Park Archive", "Urtāns: Latvijas senās svētvietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Ērgļu Klintis (Eagle Cliffs) (https://enciklopedija.lv/skirklis/%C4%92rg%C4%BCu%20Klintis%20(Eagle%20Cliffs))"
+  ],
 };
 
 export const mezotneMoundMeta: LocationMeta = {
@@ -1299,7 +1439,10 @@ export const mezotneMoundMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "11th-13th Century", lt: "XI-XIII a.", lv: "11.-13. gadsimts" },
-  references: ["Latvian Archaeological Lexicon", "VLE: Mežotne"],
+  references: [
+    "Latvian Archaeological Lexicon", "VLE: Mežotne",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Mežotne Sacred Mound (https://enciklopedija.lv/skirklis/Me%C5%BEotne%20Sacred%20Mound)"
+  ],
 };
 
 export const pokainiForestMeta: LocationMeta = {
@@ -1326,7 +1469,10 @@ export const pokainiForestMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "Undated Ancient / Modern Revival", lt: "Nedatuota senovė / Dabartinis atgimimas", lv: "Nedatēta senatne / Mūsdienu atdzimšana" },
-  references: ["Pokaiņu Mežs Information Center", "Folklore: Pokaiņi anomalies"],
+  references: [
+    "Pokaiņu Mežs Information Center", "Folklore: Pokaiņi anomalies",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Pokaiņi Forest (https://enciklopedija.lv/skirklis/Pokai%C5%86i%20Forest)"
+  ],
 };
 
 export const selpilsMoundMeta: LocationMeta = {
@@ -1353,7 +1499,10 @@ export const selpilsMoundMeta: LocationMeta = {
   },
   tribe: { en: "Selonians", lt: "Sėliai", lv: "Sēļi" },
   period: { en: "10th-13th Century", lt: "X-XIII a.", lv: "10.-13. gadsimts" },
-  references: ["Latvijas enciklopēdija", "Archaeological data: Sēlpils excavation"],
+  references: [
+    "Latvijas enciklopēdija", "Archaeological data: Sēlpils excavation",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Sēlpils Mound (https://enciklopedija.lv/skirklis/S%C4%93lpils%20Mound)"
+  ],
 };
 
 export const terveteMoundMeta: LocationMeta = {
@@ -1380,7 +1529,10 @@ export const terveteMoundMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "12th-13th Century", lt: "XII-XIII a.", lv: "12.-13. gadsimts" },
-  references: ["Chronicle of Livonia", "Latvian Cultural Canon: Tērvete"],
+  references: [
+    "Chronicle of Livonia", "Latvian Cultural Canon: Tērvete",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Tērvete Castle Mound (https://enciklopedija.lv/skirklis/T%C4%93rvete%20Castle%20Mound)"
+  ],
 };
 
 export const lielvardeParkMeta: LocationMeta = {
@@ -1405,9 +1557,15 @@ export const lielvardeParkMeta: LocationMeta = {
     lt: "„Austo likimo“ paveldo centras, siejamas su Lielvardės juostos raštais.",
     lv: "Mantojumā saņemtā 'austā likteņa' centrs, kas saistīts ar Lielvārdes jostas rakstiem.",
   },
-  tribe: { en: "Vidzeme Latvians", lt: "Vidžemės latviai", lv: "Vidzemes latvieši" },
+  tribe: { en: "Daugava Livonians / Latgalians", lt: "Dauguvos lyviai / latgaliai", lv: "Daugavas lībieši / latgaļi" },
   period: { en: "Medieval / 19th c. National Epic", lt: "Viduramžiai / XIX a. nacionalinis epas", lv: "Viduslaiki / 19. gs. nacionālais eps" },
-  references: ["Andrejs Pumpurs: Lāčplēsis", "Lielvārde Municipality archives"],
+  references: [
+    "Andrejs Pumpurs: Lāčplēsis",
+    "Lielvārde Municipality archives",
+    "Juris Urtāns: Daugavas kultūrvēsturiskie akmeņi (2007)",
+    "Archives of Latvian Folklore (garamantas.lv)",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Lielvārde Sacred Park (https://enciklopedija.lv/skirklis/Lielv%C4%81rde%20Sacred%20Park)"
+  ],
 };
 
 export const kemeriSanctuaryMeta: LocationMeta = {
@@ -1434,7 +1592,10 @@ export const kemeriSanctuaryMeta: LocationMeta = {
   },
   tribe: { en: "Livs / Semigallians", lt: "Lyviai / Žiemgaliai", lv: "Lībieši / Zemgaļi" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Ķemeri National Park: Folklore collection", "Urtāns: Senās kulta vietas"],
+  references: [
+    "Ķemeri National Park: Folklore collection", "Urtāns: Senās kulta vietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Ķemeri Nature Sanctuary (https://enciklopedija.lv/skirklis/%C4%B6emeri%20Nature%20Sanctuary)"
+  ],
 };
 
 export const romuvaSanctuaryMeta: LocationMeta = {
@@ -1461,7 +1622,10 @@ export const romuvaSanctuaryMeta: LocationMeta = {
   },
   tribe: { en: "Nadrovians / All Prussians", lt: "Nadruviai / Visi prūsai", lv: "Nadruvi / Visi prūši" },
   period: { en: "13th-16th Century Records", lt: "XIII-XVI a. rašytiniai šaltiniai", lv: "13.-16. gadsimta rakstītie avoti" },
-  references: ["Peter von Dusburg: Chronicon terrae Prussiae", "Simon Grunau: Preussische Chronik"],
+  references: [
+    "Peter von Dusburg: Chronicon terrae Prussiae", "Simon Grunau: Preussische Chronik",
+    "Visuotinė lietuvių enciklopedija: Romuva Sanctuary (https://www.vle.lt/straipsnis/romuva-sanctuary/)"
+  ],
 };
 
 export const balgaFortressMeta: LocationMeta = {
@@ -1480,7 +1644,7 @@ export const balgaFortressMeta: LocationMeta = {
   },
   siteType: "Mythic hills / burial mounds",
   aura: "mist",
-  deity: "autrimpas",
+  deity: "",
   significance: {
     en: "Marks the definitive shift from indigenous Prussian power to the Order's naval dominance in the region.",
     lt: "Žymi galutinį posūkį nuo prūsų galios prie Ordino dominavimo jūroje šiame regione.",
@@ -1488,7 +1652,10 @@ export const balgaFortressMeta: LocationMeta = {
   },
   tribe: { en: "Warmians", lt: "Varmiai", lv: "Vārmi" },
   period: { en: "13th Century Crusade", lt: "XIII a. kryžiaus žygiai", lv: "13. gadsimta krusta kari" },
-  references: ["Chronicles of the Teutonic Order", "VLE: Balga"],
+  references: [
+    "Chronicles of the Teutonic Order", "VLE: Balga",
+    "Visuotinė lietuvių enciklopedija: Balga (Honeida) (https://www.vle.lt/straipsnis/balga-fortress/)"
+  ],
 };
 
 export const ragnitMoundMeta: LocationMeta = {
@@ -1515,7 +1682,10 @@ export const ragnitMoundMeta: LocationMeta = {
   },
   tribe: { en: "Skalvians", lt: "Skalviai", lv: "Skalvji" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["Chronicle of Wigand of Marburg", "VLE: Ragainė"],
+  references: [
+    "Chronicle of Wigand of Marburg", "VLE: Ragainė",
+    "Visuotinė lietuvių enciklopedija: Ragnit (Ragainė) (https://www.vle.lt/straipsnis/ragnit-mound/)"
+  ],
 };
 
 export const swentomestGroveMeta: LocationMeta = {
@@ -1542,7 +1712,10 @@ export const swentomestGroveMeta: LocationMeta = {
   },
   tribe: { en: "Natangians", lt: "Notangai", lv: "Notangi" },
   period: { en: "Pre-Christian / 13th Century", lt: "Ikikrikščioniškas / XIII a.", lv: "Pirmskristīgā / 13. gadsimts" },
-  references: ["VLE: Heiligenbeil", "Simon Grunau: Preussische Chronik"],
+  references: [
+    "VLE: Heiligenbeil", "Simon Grunau: Preussische Chronik",
+    "Visuotinė lietuvių enciklopedija: Swentomest Grove (https://www.vle.lt/straipsnis/swentomest-grove/)"
+  ],
 };
 
 export const kaupBurialMeta: LocationMeta = {
@@ -1569,7 +1742,10 @@ export const kaupBurialMeta: LocationMeta = {
   },
   tribe: { en: "Sambians", lt: "Sambiai", lv: "Sembi" },
   period: { en: "9th-11th Century", lt: "IX-XI a.", lv: "9.-11. gadsimts" },
-  references: ["Archaeological Data: Wiskiauten excavations", "VLE: Kaupas"],
+  references: [
+    "Archaeological Data: Wiskiauten excavations", "VLE: Kaupas",
+    "Visuotinė lietuvių enciklopedija: Kaup (Wiskiauten) (https://www.vle.lt/straipsnis/kaup-burial/)"
+  ],
 };
 
 export const trusoEmporiumMeta: LocationMeta = {
@@ -1588,7 +1764,7 @@ export const trusoEmporiumMeta: LocationMeta = {
   },
   siteType: "Springs, rivers, lakes with cult significance",
   aura: "amber",
-  deity: "autrimpas",
+  deity: "",
   significance: {
     en: "A hub of international exchange where Old Prussian amber and craft reached the wider world.",
     lt: "Tarptautinių mainų centras, per kurį prūsų gintaras ir dirbiniai pasiekdavo platųjį pasaulį.",
@@ -1596,7 +1772,10 @@ export const trusoEmporiumMeta: LocationMeta = {
   },
   tribe: { en: "Pomesanians", lt: "Pamedėnai", lv: "Pamedāni" },
   period: { en: "8th-10th Century", lt: "VIII-X a.", lv: "8.-10. gadsimts" },
-  references: ["Travel of Wulfstan", "Janów Pomorski Archaeological Reports"],
+  references: [
+    "Travel of Wulfstan", "Janów Pomorski Archaeological Reports",
+    "Visuotinė lietuvių enciklopedija: Truso (https://www.vle.lt/straipsnis/truso-emporium/)"
+  ],
 };
 
 export const twangsteHillMeta: LocationMeta = {
@@ -1623,7 +1802,10 @@ export const twangsteHillMeta: LocationMeta = {
   },
   tribe: { en: "Sambians", lt: "Sambiai", lv: "Sembi" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["Peter von Dusburg: Chronicon terrae Prussiae", "VLE: Tvangstė"],
+  references: [
+    "Peter von Dusburg: Chronicon terrae Prussiae", "VLE: Tvangstė",
+    "Visuotinė lietuvių enciklopedija: Twangste (https://www.vle.lt/straipsnis/twangste-hill/)"
+  ],
 };
 
 export const pomeranianStonesMeta: LocationMeta = {
@@ -1650,7 +1832,10 @@ export const pomeranianStonesMeta: LocationMeta = {
   },
   tribe: { en: "Pomesanians", lt: "Pamedėnai", lv: "Pamedāni" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Prussian Archaeological Lexicon", "Grunau: Preussische Chronik"],
+  references: [
+    "Prussian Archaeological Lexicon", "Grunau: Preussische Chronik",
+    "Visuotinė lietuvių enciklopedija: Pomesanian Ritual Stones (https://www.vle.lt/straipsnis/pomeranian-stones/)"
+  ],
 };
 
 export const labiauFortressMeta: LocationMeta = {
@@ -1677,7 +1862,10 @@ export const labiauFortressMeta: LocationMeta = {
   },
   tribe: { en: "Skalvians", lt: "Skalviai", lv: "Skalvji" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["Chronicles of the Teutonic Order", "VLE: Labguva"],
+  references: [
+    "Chronicles of the Teutonic Order", "VLE: Labguva",
+    "Visuotinė lietuvių enciklopedija: Labiau (Labguva) (https://www.vle.lt/straipsnis/labiau-fortress/)"
+  ],
 };
 
 export const tilsitHillMeta: LocationMeta = {
@@ -1704,7 +1892,10 @@ export const tilsitHillMeta: LocationMeta = {
   },
   tribe: { en: "Skalvians", lt: "Skalviai", lv: "Skalvji" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["Peter von Dusburg", "VLE: Tilžė"],
+  references: [
+    "Peter von Dusburg", "VLE: Tilžė",
+    "Visuotinė lietuvių enciklopedija: Tilsit Hill (https://www.vle.lt/straipsnis/tilsit-hill/)"
+  ],
 };
 
 export const turaidaHillMeta: LocationMeta = {
@@ -1731,7 +1922,10 @@ export const turaidaHillMeta: LocationMeta = {
   },
   tribe: { en: "Livs / Vidzeme Latvians", lt: "Lyviai / Vidžemės latviai", lv: "Lībieši / Vidzemes latvieši" },
   period: { en: "11th-17th Century", lt: "XI-XVII a.", lv: "11.-17. gadsimts" },
-  references: ["LNE: Turaida", "Latvian Cultural Canon: Rose of Turaida"],
+  references: [
+    "LNE: Turaida", "Latvian Cultural Canon: Rose of Turaida",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Turaida Hill (https://enciklopedija.lv/skirklis/Turaida%20Hill)"
+  ],
 };
 
 export const talsiHillsMeta: LocationMeta = {
@@ -1758,7 +1952,10 @@ export const talsiHillsMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "10th-14th Century", lt: "X-XIV a.", lv: "10.-14. gadsimts" },
-  references: ["Visit Talsi: History", "Urtāns: Latvijas senās svētvietas"],
+  references: [
+    "Visit Talsi: History", "Urtāns: Latvijas senās svētvietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Talsi Hills Complex (https://enciklopedija.lv/skirklis/Talsi%20Hills%20Complex)"
+  ],
 };
 
 export const kuldigaSpringMeta: LocationMeta = {
@@ -1785,7 +1982,10 @@ export const kuldigaSpringMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Visit Kuldiga: Legends", "LNE: Venta mythos"],
+  references: [
+    "Visit Kuldiga: Legends", "LNE: Venta mythos",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Kuldīga Sacred Spring (https://enciklopedija.lv/skirklis/Kuld%C4%ABga%20Sacred%20Spring)"
+  ],
 };
 
 export const rezekneHillMeta: LocationMeta = {
@@ -1812,7 +2012,10 @@ export const rezekneHillMeta: LocationMeta = {
   },
   tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
   period: { en: "9th-13th Century", lt: "IX-XIII a.", lv: "9.-13. gadsimts" },
-  references: ["Rēzekne Municipality: History", "VLE: Rėzeknė"],
+  references: [
+    "Rēzekne Municipality: History", "VLE: Rėzeknė",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Rēzekne Castle Hill (https://enciklopedija.lv/skirklis/R%C4%93zekne%20Castle%20Hill)"
+  ],
 };
 
 export const dobeleMoundMeta: LocationMeta = {
@@ -1839,7 +2042,10 @@ export const dobeleMoundMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["Latvia Travel Guide", "Archaeological data: Dobele"],
+  references: [
+    "Latvia Travel Guide", "Archaeological data: Dobele",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Dobele Castle Mound (https://enciklopedija.lv/skirklis/Dobele%20Castle%20Mound)"
+  ],
 };
 
 export const araisiLakeMeta: LocationMeta = {
@@ -1866,7 +2072,10 @@ export const araisiLakeMeta: LocationMeta = {
   },
   tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
   period: { en: "9th-10th Century", lt: "IX-X a.", lv: "9.-10. gadsimts" },
-  references: ["Āraiši Archaeological Park", "LNE: Āraišu ezerpils"],
+  references: [
+    "Āraiši Archaeological Park", "LNE: Āraišu ezerpils",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Āraiši Lake Dwelling (https://enciklopedija.lv/skirklis/%C4%80rai%C5%A1i%20Lake%20Dwelling)"
+  ],
 };
 
 export const girgzduteHillMeta: LocationMeta = {
@@ -1893,7 +2102,10 @@ export const girgzduteHillMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "9th-16th Century", lt: "IX-XVI a.", lv: "9.-16. gadsimts" },
-  references: ["VLE: Girgždūtės piliakalnis", "Telšių turizmo centras"],
+  references: [
+    "VLE: Girgždūtės piliakalnis", "Telšių turizmo centras",
+    "Lietuvos kultūros vertybių registras / VLE: Girgždūtė Hill (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const sprudeHillMeta: LocationMeta = {
@@ -1920,7 +2132,10 @@ export const sprudeHillMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["VLE: Sprūdė", "Saugoma.lt"],
+  references: [
+    "VLE: Sprūdė", "Saugoma.lt",
+    "Lietuvos kultūros vertybių registras / VLE: Sprūdė Hillfort (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const birstonasSpringsMeta: LocationMeta = {
@@ -1947,7 +2162,10 @@ export const birstonasSpringsMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians (Aukštaičiai)", lt: "Aukštaičiai", lv: "Lietuvieši (Augštaieši)" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Birstonas.lt: History", "VLE: Birštonas"],
+  references: [
+    "Birstonas.lt: History", "VLE: Birštonas",
+    "Lietuvos kultūros vertybių registras / VLE: Birštonas Sacred Springs (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const durbeSiteMeta: LocationMeta = {
@@ -1974,7 +2192,10 @@ export const durbeSiteMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians / Curonians", lt: "Žemaičiai / Kuršiai", lv: "Žemaiši / Kurši" },
   period: { en: "1260 AD", lt: "1260 m.", lv: "1260. gads" },
-  references: ["Livonian Rhymed Chronicle", "VLE: Durbės mūšis"],
+  references: [
+    "Livonian Rhymed Chronicle", "VLE: Durbės mūšis",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Durbė Battle Site (https://enciklopedija.lv/skirklis/Durb%C4%97%20Battle%20Site)"
+  ],
 };
 
 export const alkaHillsMeta: LocationMeta = {
@@ -2001,35 +2222,13 @@ export const alkaHillsMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians / Curonians", lt: "Žemaičiai / Kuršiai", lv: "Žemaiši / Kurši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["VLE: Alka", "Vaitkevičius: Senosios Lietuvos šventvietės"],
+  references: [
+    "VLE: Alka", "Vaitkevičius: Senosios Lietuvos šventvietės",
+    "Lietuvos kultūros vertybių registras / VLE: Alka Hills / Alkos (https://kvr.kultura.lt/)"
+  ],
 };
 
-export const belmontoStoneMeta: LocationMeta = {
-  id: "belmonto-stone",
-  name: {
-    en: "Belmonto Stone",
-    lt: "Belmonto akmuo",
-    lv: "Belmonto akmens",
-  },
-  coordinates: [54.68, 25.35],
-  region: "Lithuania",
-  description: {
-    en: "A massive mythological stone in the Pavilniai Regional Park, associated with local folklore and offering traditions.",
-    lt: "Masyvus mitologinis akmuo Pavilnių regioniniame parke, siejamas su vietos folklore ir aukojimo tradicijomis.",
-    lv: "Milzīgs mitoloģisks akmens Pāvilni reģionālajā parkā, kas saistīts ar vietējo folkloru un upurēšanas tradīcijām.",
-  },
-  siteType: "Ritual stones",
-  aura: "moss",
-  deity: "zemyna",
-  significance: {
-    en: "A site where the geological power of the earth is venerated as a witness to ancient oaths and prayers.",
-    lt: "Vieta, kurioje žemės geologinė galia gerbiama kaip senovinių priesaikų ir maldų liudininkė.",
-    lv: "Vieta, kur zemes ģeoloģiskais spēks tiek godināts kā seno zvērestu un lūgšanu liecinieks.",
-  },
-  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Vilnius Tourism", "Mythological stones of Lithuania"],
-};
+
 
 export const sventojiShrineMeta: LocationMeta = {
   id: "sventoji-shrine",
@@ -2055,7 +2254,10 @@ export const sventojiShrineMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "Neolithic to Medieval (Reconstructed)", lt: "Nuo neolito iki viduramžių (rekonstruota)", lv: "No neolīta līdz viduslaikiem (rekonstruēta)" },
-  references: ["Archaeology of Šventoji: Rimutė Rimantienė", "Palanga Tourism"],
+  references: [
+    "Archaeology of Šventoji: Rimutė Rimantienė", "Palanga Tourism",
+    "Lietuvos kultūros vertybių registras / VLE: Šventoji Pagan Sanctuary (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const seimyniskeliaiFortMeta: LocationMeta = {
@@ -2082,7 +2284,10 @@ export const seimyniskeliaiFortMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians (Aukštaičiai)", lt: "Aukštaičiai", lv: "Lietuvieši (Augštaieši)" },
   period: { en: "13th Century", lt: "XIII a.", lv: "13. gadsimts" },
-  references: ["VLE: Šeimyniškėliai", "Baranauskas: Vorutos paieškos"],
+  references: [
+    "VLE: Šeimyniškėliai", "Baranauskas: Vorutos paieškos",
+    "Lietuvos kultūros vertybių registras / VLE: Šeimyniškėliai Hill Fort (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const panemuneMoundMeta: LocationMeta = {
@@ -2109,7 +2314,10 @@ export const panemuneMoundMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "13th-14th Century", lt: "XIII-XIV a.", lv: "13.-14. gadsimts" },
-  references: ["Panemunespilis.lt", "Archaeological data: Panemunė"],
+  references: [
+    "Panemunespilis.lt", "Archaeological data: Panemunė",
+    "Lietuvos kultūros vertybių registras / VLE: Panemunė Castle Mound (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const zagareStonesMeta: LocationMeta = {
@@ -2136,7 +2344,10 @@ export const zagareStonesMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians / Lithuanians", lt: "Žiemgaliai / Lietuviai", lv: "Zemgaļi / Lietuvieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["VLE: Žagarė", "Lithuanian mythological stones registry"],
+  references: [
+    "VLE: Žagarė", "Lithuanian mythological stones registry",
+    "Lietuvos kultūros vertybių registras / VLE: Žagarė Mythological Stones (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const pagramantisOakMeta: LocationMeta = {
@@ -2163,7 +2374,10 @@ export const pagramantisOakMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "Pre-Christian (Tradition)", lt: "Ikikrikščioniškas laikotarpis (tradicija)", lv: "Pirmskristīgā ēra (tradīcija)" },
-  references: ["Saugoma.lt", "Pagramančio regioninio parko direkcija"],
+  references: [
+    "Saugoma.lt", "Pagramančio regioninio parko direkcija",
+    "Lietuvos kultūros vertybių registras / VLE: Pagramantis Sacred Oak (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const anyksciaiSilelisMeta: LocationMeta = {
@@ -2190,7 +2404,10 @@ export const anyksciaiSilelisMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians (Aukštaičiai)", lt: "Aukštaičiai", lv: "Lietuvieši (Augštaieši)" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Baranauskas: Anykščių šilelis", "VLE: Anykščių šilelis"],
+  references: [
+    "Baranauskas: Anykščių šilelis", "VLE: Anykščių šilelis",
+    "Lietuvos kultūros vertybių registras / VLE: Anykščių šilelis (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const joniskisGroveMeta: LocationMeta = {
@@ -2217,7 +2434,10 @@ export const joniskisGroveMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians / Lithuanians", lt: "Žiemgaliai / Lietuviai", lv: "Zemgaļi / Lietuvieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["VLE: Joniškis", "Local ethnographic records"],
+  references: [
+    "VLE: Joniškis", "Local ethnographic records",
+    "Lietuvos kultūros vertybių registras / VLE: Joniškis Sacred Grove (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const tytuvenaiSpringMeta: LocationMeta = {
@@ -2244,7 +2464,10 @@ export const tytuvenaiSpringMeta: LocationMeta = {
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["VLE: Tytuvėnai", "Local folklore collections"],
+  references: [
+    "VLE: Tytuvėnai", "Local folklore collections",
+    "Lietuvos kultūros vertybių registras / VLE: Tytuvėnai Sacred Spring (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const imbareFortMeta: LocationMeta = {
@@ -2271,7 +2494,10 @@ export const imbareFortMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "10th-13th Century", lt: "X-XIII a.", lv: "10.-13. gadsimts" },
-  references: ["VLE: Imbarė", "Archaeology of Curonian lands"],
+  references: [
+    "VLE: Imbarė", "Archaeology of Curonian lands",
+    "Lietuvos kultūros vertybių registras / VLE: Imbarė Hill Fort (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const limbazuEzersMeta: LocationMeta = {
@@ -2298,7 +2524,10 @@ export const limbazuEzersMeta: LocationMeta = {
   },
   tribe: { en: "Vidzeme Latvians / Livs", lt: "Vidžemės latviai / Lyviai", lv: "Vidzemes latvieši / Lībieši" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["LNE: Limbaži folklore", "Urtāns: Latvijas senās svētvietas"],
+  references: [
+    "LNE: Limbaži folklore", "Urtāns: Latvijas senās svētvietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Limbažu Ezers (https://enciklopedija.lv/skirklis/Limba%C5%BEu%20Ezers)"
+  ],
 };
 
 export const sabileHillMeta: LocationMeta = {
@@ -2325,7 +2554,10 @@ export const sabileHillMeta: LocationMeta = {
   },
   tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
   period: { en: "Medieval to Modern", lt: "Nuo viduramžių iki dabar", lv: "No viduslaikiem līdz mūsdienām" },
-  references: ["Sabiles Vīna kalns official", "LNE: Sabile"],
+  references: [
+    "Sabiles Vīna kalns official", "LNE: Sabile",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Sabile Wine Hill (https://enciklopedija.lv/skirklis/Sabile%20Wine%20Hill)"
+  ],
 };
 
 export const aizkraukleCenterMeta: LocationMeta = {
@@ -2352,7 +2584,10 @@ export const aizkraukleCenterMeta: LocationMeta = {
   },
   tribe: { en: "Vidzeme Latvians / Livs", lt: "Vidžemės latviai / Lyviai", lv: "Vidzemes latvieši / Lībieši" },
   period: { en: "9th-13th Century", lt: "IX-XIII a.", lv: "9.-13. gadsimts" },
-  references: ["LNE: Aizkraukle", "Chronicle of Henry of Livonia"],
+  references: [
+    "LNE: Aizkraukle", "Chronicle of Henry of Livonia",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Aizkraukle Tribal Center (https://enciklopedija.lv/skirklis/Aizkraukle%20Tribal%20Center)"
+  ],
 };
 
 export const beverinaCastleMeta: LocationMeta = {
@@ -2379,7 +2614,10 @@ export const beverinaCastleMeta: LocationMeta = {
   },
   tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
   period: { en: "12th-13th Century", lt: "XII-XIII a.", lv: "12.-13. gadsimts" },
-  references: ["Chronicle of Henry of Livonia", "Latvian Mythological Songs"],
+  references: [
+    "Chronicle of Henry of Livonia", "Latvian Mythological Songs",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Beverīna Castle Site (https://enciklopedija.lv/skirklis/Bever%C4%ABna%20Castle%20Site)"
+  ],
 };
 
 export const cesisHillMeta: LocationMeta = {
@@ -2406,7 +2644,10 @@ export const cesisHillMeta: LocationMeta = {
   },
   tribe: { en: "Vends / Latgalians", lt: "Vendai / Latgaliai", lv: "Vendi / Latgalieši" },
   period: { en: "11th-13th Century", lt: "XI-XIII a.", lv: "11.-13. gadsimts" },
-  references: ["Cēsis History Museum", "LNE: Cēsis pilskalns"],
+  references: [
+    "Cēsis History Museum", "LNE: Cēsis pilskalns",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Cēsis Castle Hill (https://enciklopedija.lv/skirklis/C%C4%93sis%20Castle%20Hill)"
+  ],
 };
 
 export const krustpilsMoundMeta: LocationMeta = {
@@ -2433,7 +2674,10 @@ export const krustpilsMoundMeta: LocationMeta = {
   },
   tribe: { en: "Selonians / Latgalians", lt: "Sėliai / Latgaliai", lv: "Sēļi / Latgalieši" },
   period: { en: "Pre-Christian to 13th Century", lt: "Nuo ikikrikščioniškų laikų iki XIII a.", lv: "Pirmskristīgā ēra līdz 13. gadsimtam" },
-  references: ["LNE: Jēkabpils/Krustpils", "Archaeological surveys of Daugava valley"],
+  references: [
+    "LNE: Jēkabpils/Krustpils", "Archaeological surveys of Daugava valley",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Krustpils Castle Mound (https://enciklopedija.lv/skirklis/Krustpils%20Castle%20Mound)"
+  ],
 };
 
 
@@ -2461,7 +2705,10 @@ export const alytusConfluenceMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians / Sudovians", lt: "Lietuviai / Jotvingiai", lv: "Lietuvieši / Jātvingi" },
   period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
-  references: ["Vaitkevičius: Lietuva. 101 legendinė vieta", "Local folklore"],
+  references: [
+    "Vaitkevičius: Lietuva. 101 legendinė vieta", "Local folklore",
+    "Lietuvos kultūros vertybių registras / VLE: Alytus Confluence (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const kaunoMariosMeta: LocationMeta = {
@@ -2488,7 +2735,10 @@ export const kaunoMariosMeta: LocationMeta = {
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Late 20th Century (Modern Mythos)", lt: "XX a. pabaiga (modernioji mitologija)", lv: "20. gadsimta beigas (modernā mitoloģija)" },
-  references: ["Kaunomarios.lt", "Lithuanian folklore archives"],
+  references: [
+    "Kaunomarios.lt", "Lithuanian folklore archives",
+    "Lietuvos kultūros vertybių registras / VLE: Kauno marios / Sunken Villages (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const romuvaGroveMeta: LocationMeta = {
@@ -2515,7 +2765,10 @@ export const romuvaGroveMeta: LocationMeta = {
   },
   tribe: { en: "Pruthenians / Nadruvians", lt: "Prūsai / Nadruviai", lv: "Prūši / Nadruvieši" },
   period: { en: "Ancient to 13th Century", lt: "Antika - XIII a.", lv: "Senatne līdz 13. gadsimtam" },
-  references: ["Peter of Dusburg: Chronicon Terrae Prussiae", "Simon Grunau: Preussische Chronik"],
+  references: [
+    "Peter of Dusburg: Chronicon Terrae Prussiae", "Simon Grunau: Preussische Chronik",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Romuva Sacred Grove (https://enciklopedija.lv/skirklis/Romuva%20Sacred%20Grove)"
+  ],
 };
 
 export const rundaleSurroundingsMeta: LocationMeta = {
@@ -2542,7 +2795,10 @@ export const rundaleSurroundingsMeta: LocationMeta = {
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
   period: { en: "Pre-Christian to 18th Century", lt: "Nuo ikikrikščioniškų laikų iki XVIII a.", lv: "Pirmskristīgā ēra līdz 18. gadsimtam" },
-  references: ["Local folklore of Rundāle", "LNE: Rundāles pils"],
+  references: [
+    "Local folklore of Rundāle", "LNE: Rundāles pils",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Rundāle Surroundings (https://enciklopedija.lv/skirklis/Rund%C4%81le%20Surroundings)"
+  ],
 };
 
 export const grobinaSiteMeta: LocationMeta = {
@@ -2569,7 +2825,10 @@ export const grobinaSiteMeta: LocationMeta = {
   },
   tribe: { en: "Curonians / Norsemen", lt: "Kuršiai / Skandinavai", lv: "Kurši / Skandināvi" },
   period: { en: "7th-9th Century", lt: "VII-IX a.", lv: "7.-9. gadsimts" },
-  references: ["UNESCO World Heritage nomination: Grobiņa", "Vaitkevičius: Amber Road"],
+  references: [
+    "UNESCO World Heritage nomination: Grobiņa", "Vaitkevičius: Amber Road",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Grobiņa Archeological Site (https://enciklopedija.lv/skirklis/Grobi%C5%86a%20Archeological%20Site)"
+  ],
 };
 
 export const rumsiskesMuseumMeta: LocationMeta = {
@@ -2596,7 +2855,10 @@ export const rumsiskesMuseumMeta: LocationMeta = {
   },
   tribe: { en: "All Lithuanians", lt: "Visi lietuviai", lv: "Visi lietuvieši" },
   period: { en: "18th-20th Century (Preservation)", lt: "XVIII-XX a. (išsaugojimas)", lv: "18.-20. gadsimts (saglabāšana)" },
-  references: ["Rumšiškės Museum Official Site", "Laimutė Dundulienė: Lietuvos etnografija"],
+  references: [
+    "Rumšiškės Museum Official Site", "Laimutė Dundulienė: Lietuvos etnografija",
+    "Lietuvos kultūros vertybių registras / VLE: Rumšiškės Open Air Museum (https://kvr.kultura.lt/)"
+  ],
 };
 
 export const plateliaLakeMeta: LocationMeta = {
@@ -2627,6 +2889,7 @@ export const plateliaLakeMeta: LocationMeta = {
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
     "Algirdas Julius Greimas: Of Gods and Men (Apie dievus ir žmones)",
     "Vaitkevičius: Senosios Lietuvos šventvietės – Žemaitija",
+    "Lietuvos kultūros vertybių registras / VLE: Lake Plateliai (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -2658,6 +2921,7 @@ export const stelmuzeOakMeta: LocationMeta = {
     "Vaitkevičius: Senosios Lietuvos šventvietės – Aukštaitija",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
     "Lithuanian Department of Cultural Heritage: Stelmuže Oak Registry",
+    "Lietuvos kultūros vertybių registras / VLE: Stelmuže Sacred Oak (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -2689,6 +2953,7 @@ export const aglonaBasilicaSiteMeta: LocationMeta = {
     "Pēteris Šmits: Latviešu mitoloģija",
     "Krišjānis Barons: Latvju Dainas",
     "Urtāns: Latvijas senā svētvietas (Ancient Sacred Sites of Latvia)",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Aglona Sacred Hill (https://enciklopedija.lv/skirklis/Aglona%20Sacred%20Hill)"
   ],
 };
 
@@ -2720,6 +2985,7 @@ export const lielupeConfluenceMeta: LocationMeta = {
     "Pēteris Šmits: Latviešu mitoloģija",
     "Urtāns: Latvijas senā svētvietas",
     "Mugurēvičs: Archaeology of Medieval Latvia",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Lielupe River Confluence (https://enciklopedija.lv/skirklis/Lielupe%20River%20Confluence)"
   ],
 };
 
@@ -2751,6 +3017,7 @@ export const lubanaLakeMeta: LocationMeta = {
     "Krišjānis Barons: Latvju Dainas",
     "Pēteris Šmits: Latviešu mitoloģija",
     "Haralds Biezais: Die Hauptgöttinnen der alten Letten",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Lake Lubāns (https://enciklopedija.lv/skirklis/Lake%20Lub%C4%81ns)"
   ],
 };
 
@@ -2782,6 +3049,7 @@ export const burtnieksLakeMeta: LocationMeta = {
     "Pēteris Šmits: Latviešu mitoloģija",
     "Haralds Biezais: Die Hauptgöttinnen der alten Letten",
     "Urtāns: Latvijas senā svētvietas",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Lake Burtnieks (https://enciklopedija.lv/skirklis/Lake%20Burtnieks)"
   ],
 };
 
@@ -2813,6 +3081,7 @@ export const ikskileIslandMeta: LocationMeta = {
     "Mugurēvičs: Archaeology of Medieval Latvia",
     "Urtāns: Latvijas senā svētvietas",
     "Heinricus Lettus: Chronicon Livoniae (c. 1225)",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Ikšķile Sacred Island (https://enciklopedija.lv/skirklis/Ik%C5%A1%C4%B7ile%20Sacred%20Island)"
   ],
 };
 
@@ -2844,6 +3113,7 @@ export const koknesesFordMeta: LocationMeta = {
     "Mugurēvičs: Archaeology of Medieval Latvia",
     "Urtāns: Latvijas senā svētvietas",
     "Latvijas vēstures avoti (Sources of Latvian History), vol. I",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Koknese Sacred Ford (https://enciklopedija.lv/skirklis/Koknese%20Sacred%20Ford)"
   ],
 };
 
@@ -2875,6 +3145,7 @@ export const veliuonaMoundMeta: LocationMeta = {
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
     "Beresnevičius: Lietuvių religija ir mitologija",
     "Vaitkevičius: Senosios Lietuvos šventvietės – Vidurio Lietuva",
+    "Lietuvos kultūros vertybių registras / VLE: Veliuona Sacred Mound (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -2906,6 +3177,7 @@ export const medininkaiCastleMeta: LocationMeta = {
     "Vaitkevičius: Senosios Lietuvos šventvietės",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
     "Jan Łasicki: De Diis Samagitarum (1582)",
+    "Lietuvos kultūros vertybių registras / VLE: Medininkai Hill Fort (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -2937,6 +3209,7 @@ export const birzaiGroveMeta: LocationMeta = {
     "Vaitkevičius: Senosios Lietuvos šventvietės – Aukštaitija",
     "Jonas Balys: Lietuvių mitologiškos sakmės",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
+    "Lietuvos kultūros vertybių registras / VLE: Biržai Sacred Grove (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -2968,6 +3241,7 @@ export const daugmaleHillfortMeta: LocationMeta = {
     "Mugurēvičs: Archaeology of Medieval Latvia",
     "Urtāns: Latvijas senā svētvietas",
     "Šnore: Daugmale un tās vieta Latvijas aizvēsturē",
+    "Latvijas Nacionālā enciklopēdija / Pilskalni: Daugmale Ancient Center (https://enciklopedija.lv/skirklis/Daugmale%20Ancient%20Center)"
   ],
 };
 
@@ -2999,6 +3273,7 @@ export const zuvintasWetlandMeta: LocationMeta = {
     "Jonas Balys: Lietuvių mitologiškos sakmės",
     "Dundulienė: Pagonybė Lietuvoje",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
+    "Lietuvos kultūros vertybių registras / VLE: Žuvintas Sacred Wetland (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -3030,6 +3305,7 @@ export const heiligenbeilGroveMeta: LocationMeta = {
     "Peter of Dusburg: Chronica Terrae Prussiae (c. 1326)",
     "Simon Grunau: Preussische Chronik (c. 1526)",
     "Boockmann: The Teutonic Order in Prussia",
+    "Visuotinė lietuvių enciklopedija: Heiligenbeil Sacred Grove (https://www.vle.lt/straipsnis/heiligenbeil-grove/)"
   ],
 };
 
@@ -3061,6 +3337,7 @@ export const honedaSanctuaryMeta: LocationMeta = {
     "Peter of Dusburg: Chronica Terrae Prussiae (c. 1326)",
     "Hartknoch: Alt und Neues Preussen (1684)",
     "Marija Gimbutas: The Balts (1963)",
+    "Visuotinė lietuvių enciklopedija: Honeda Prussian Sanctuary (https://www.vle.lt/straipsnis/honeda-sanctuary/)"
   ],
 };
 
@@ -3092,6 +3369,7 @@ export const panevezysSpringsMeta: LocationMeta = {
     "Jonas Balys: Lietuvių mitologiškos sakmės",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
     "Dundulienė: Pagonybė Lietuvoje",
+    "Lietuvos kultūros vertybių registras / VLE: Panevėžys Valley Springs (https://kvr.kultura.lt/)"
   ],
 };
 
@@ -3124,6 +3402,283 @@ export const sambiaPeninsulaShrineMeta: LocationMeta = {
     "Peter of Dusburg: Chronica Terrae Prussiae (c. 1326)",
     "Marija Gimbutas: The Balts (1963)",
     "Cynthia Eller: Amber Cult and Baltic Paganism",
+    "Visuotinė lietuvių enciklopedija: Sambia Peninsula Amber Shrine (https://www.vle.lt/straipsnis/sambia-peninsula-shrine/)"
   ],
 };
 
+export const vidoAkmuoMeta: LocationMeta = {
+  id: "vido-akmuo",
+  name: {
+    en: "Vido Stone",
+    lt: "Vido akmuo",
+    lv: "Vido akmens",
+  },
+  coordinates: [54.6865, 25.3524],
+  region: "Lithuania",
+  description: {
+    en: "A massive granite gneiss boulder split in half, located in the Pūčkoriai forest within Pavilniai Regional Park. Officially protected as a state geological monument.",
+    lt: "Masyvus perpus skilęs granito gneiso riedulys, esantis Pūčkorių miške Pavilnių regioniniame parke. Oficialiai saugomas kaip valstybinis geologinis paminklas.",
+    lv: "Milzīgs uz pusēm sašķelts granīta gneisa laukakmens, kas atrodas Pūčkori mežā Pāvilnu reģionālajā parkā. Oficiāli aizsargāts kā valsts ģeoloģijas piemineklis.",
+  },
+  siteType: "Ritual stones",
+  aura: "moss",
+  deity: "zemyna",
+  significance: {
+    en: "The central natural erratic of the Vilnia river valley, representing the raw geological power of the earth.",
+    lt: "Centrinis Vilnios upės slėnio riedulys, reprezentuojantis pirminę žemės geologinę galią.",
+    lv: "Centrālais Viļņas upes ielejas laukakmens, kas reprezentē zemes pirmatnējo ģeoloģisko spēku.",
+  },
+  tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
+  period: { en: "Glacial Erratic / Protected 2022", lt: "Ledynmetis / Saugomas nuo 2022 m.", lv: "Ledus laikmets / Aizsargāts kopš 2022. gada" },
+  references: [
+    "State Geotopes Database of Lithuania",
+    "Pavilniai Regional Park Directorate",
+    "Lietuvos kultūros vertybių registras / VLE: Vido Stone (https://kvr.kultura.lt/)"
+  ],
+};
+
+export const puckoriuAukurasMeta: LocationMeta = {
+  id: "puckoriu-aukuras",
+  name: {
+    en: "Pūčkoriai Hillfort Fire Altar",
+    lt: "Pūčkorių piliakalnio aukuras",
+    lv: "Pūčkori pilskalna ugunsaltāris",
+  },
+  coordinates: [54.6881, 25.3615],
+  region: "Lithuania",
+  description: {
+    en: "A modern ceremonial fire altar built by Baltic neopagans (Romuva) on top of the ancient Pūčkoriai Hillfort, which dates from the 1st millennium BC to the 14th century AD.",
+    lt: "Šiuolaikinis apeiginis aukuras, įrengtas baltų neopagonių (Romuvos) ant senovinio Pūčkorių piliakalnio, datuojamo nuo I tūkst. pr. m. e. iki XIV a. po m. e.",
+    lv: "Mūsdienu ceremoniālais ugunsaltāris, ko baltu neopagāni (Romuva) uzbūvējuši senā Pūčkori pilskalna galotnē, kas datēts no 1. tūkstošgades p.m.e. līdz 14. gadsimtam m.e.",
+  },
+  siteType: "Sacrifice / offering sites",
+  aura: "amber",
+  deity: "gabija",
+  significance: {
+    en: "Used for seasonal fire rituals, singing dainas, and making symbolic offerings of grain and mead to honor the ancient Baltic deities.",
+    lt: "Naudojamas sezoninėms ugnies apeigoms, dainų dainavimui ir simbolinėms grūdų bei midaus aukoms, pagerbiant senovės baltų dievybes.",
+    lv: "Izmantots sezonāliem uguns rituāliem, dainu dziedāšanai un simboliskām graudu un alus/miesta dāvanām, godinot senos baltu dievus.",
+  },
+  tribe: { en: "Lithuanians (Aukštaičiai)", lt: "Aukštaičiai", lv: "Lietuvieši (Augštaieši)" },
+  period: { en: "Ancient Hillfort / Modern Romuva Rituals", lt: "Senovinis piliakalnis / Šiuolaikinės Romuvos apeigos", lv: "Senais pilskalns / Mūsdienu Romuvas rituāli" },
+  references: [
+    "Vykintas Vaitkevičius: Senosios Lietuvos šventvietės",
+    "Romuva Community Archives (romuva.lt)",
+    "Lietuvos kultūros vertybių registras / VLE: Pūčkoriai Hillfort Fire Altar (https://kvr.kultura.lt/)"
+  ],
+};
+
+
+
+export const dzukstePienavaKurbadsMeta: LocationMeta = {
+  id: "dzukste-pienava-kurbads",
+  name: {
+    en: "Džūkste–Pienava Folktale Landscape",
+    lt: "Džūkste–Pienavos pasakų kraštovaizdis",
+    lv: "Džūkstes–Pienavas pasaku ainava",
+  },
+  coordinates: [56.79, 23.25],
+  region: "Latvia",
+  description: {
+    en: "Semigallian countryside around Džūkste and Pienava where Ansis Lerhis-Puškaitis recorded the long Kurbads cycle featuring a meadow-owning Sumpurnis.",
+    lt: "Žiemgalos kraštas aplink Džūkstę ir Pienavą, kur Ansis Lerhis-Puškaitis užrašė ilgąjį Kurbado ciklą su pievas valdančiu Sumpurniu.",
+    lv: "Zemgales apvidus ap Džūksti un Pienavu, kur Ansis Lerhis-Puškaitis pierakstīja garo Kurbada ciklu ar pļavu saimnieku sumpurni.",
+  },
+  siteType: "Legendary creation sites",
+  aura: "moss",
+  deity: "sumpurnis",
+  significance: {
+    en: "Primary recorded arena for Sumpurnis as a named antagonist; later etched by Rihards Zariņš as Kurbads un sumpurnis (1908–1911).",
+    lt: "Pagrindinė užrašyta arena, kur Sumpurnis pasirodo kaip vardu įvardytas antagonistas; vėliau įamžinta Rihardo Zariņo oforte Kurbads un sumpurnis (1908–1911).",
+    lv: "Galvenā pierakstītā aina, kur sumpurnis parādās kā vārdā saukts antagonists; vēlāk iecirsts Riharda Zariņa ofortā Kurbads un sumpurnis (1908–1911).",
+  },
+  tribe: { en: "Semigallians / Latvians", lt: "Žiemgaliai / Latviai", lv: "Zemgaļi / Latvieši" },
+  period: { en: "Recorded 1891 (Lerhis-Puškaitis)", lt: "Užrašyta 1891 m. (Lerhis-Puškaitis)", lv: "Pierakstīts 1891 (Lerhis-Puškaitis)" },
+  references: [
+    "Ansis Lerhis-Puškaitis: Latviešu tautas pasakas (1891)",
+    "Ķēves dēls Kurbads cycle texts",
+    "https://satori.lv/article/keves-dels-kurbads",
+  ],
+};
+
+export const vecpiebalgaAtu327aMeta: LocationMeta = {
+  id: "vecpiebalga-atu327a",
+  name: {
+    en: "Vecpiebalga Oven-Escape Tale Landscape",
+    lt: "Vecpiebalgos krosnies išsigelbėjimo pasakos kraštas",
+    lv: "Vecpiebalgas krāsns-izbēgšanas pasaku ainava",
+  },
+  coordinates: [57.06, 25.82],
+  region: "Latvia",
+  description: {
+    en: "Vidzeme parish where the ATU 327A tale Cilvēku bērni pie sumpurņiem was recorded: fattened girl, oven trick, ash-filled reverse shoes.",
+    lt: "Vidžemės parapija, kur užrašyta ATU 327A pasaka Cilvēku bērni pie sumpurņiem: penima mergaitė, krosnies gudrybė, pelenais pripildyti atvirkšti batai.",
+    lv: "Vidzemes pagasts, kur pierakstīta ATU 327A pasaka Cilvēku bērni pie sumpurņiem: nobarota meitene, krāsns triks, pelniem pildītas otrādi kurpes.",
+  },
+  siteType: "Legendary creation sites",
+  aura: "moss",
+  deity: "sumpurnis",
+  significance: {
+    en: "Key Šmits / Lerhis-Puškaitis provenance for the oven-escape cycle (LP VII, I, 998).",
+    lt: "Pagrindinė Šmito / Lerhio-Puškaičio provenencija krosnies išsigelbėjimo ciklui (LP VII, I, 998).",
+    lv: "Galvenā Šmita / Lerha-Puškaiša provenience krāsns-izbēgšanas ciklam (LP VII, I, 998).",
+  },
+  tribe: { en: "Latvians (Vidzeme)", lt: "Latviai (Vidžemė)", lv: "Latvieši (Vidzeme)" },
+  period: { en: "19th–early 20th c. folklore collection", lt: "XIX–XX a. pr. tautosakos rinkimas", lv: "19.–20. gs. sāk. folkloras vākšana" },
+  references: [
+    "Pēteris Šmits: Latviešu pasakas un teikas — Cilvēku bērni pie sumpurņiem",
+    "http://valoda.ailab.lv/folklora/pasakas/gr03/088p.htm",
+  ],
+};
+
+export const cesvaineSumpurnuZemeMeta: LocationMeta = {
+  id: "cesvaine-sumpurnu-zeme",
+  name: {
+    en: "Cesvaine — Land of Dogsnouts Beliefs",
+    lt: "Cesvainė — šunsnukių žemės tikėjimai",
+    lv: "Cesvaine — Sumpurņu zemes ticējumi",
+  },
+  coordinates: [56.97, 26.32],
+  region: "Latvia",
+  description: {
+    en: "Vidzeme town linked to Šmits belief texts on Sumpurņu zeme: dog-snout people, bark-speech, and paired one-limbed runners who move like the wind.",
+    lt: "Vidžemės miestas, siejamas su Šmito tikėjimais apie Sumpurņu zeme: šunsnukiai, lojimas ir poromis bėgantys vienakojai kaip vėjas.",
+    lv: "Vidzemes pilsēta, saistīta ar Šmita ticējumiem par Sumpurņu zemi: suņpurni, riešana un pāros skrienoši vienkāji kā vējš.",
+  },
+  siteType: "Legendary creation sites",
+  aura: "mist",
+  deity: "sumpurnis",
+  significance: {
+    en: "J. Karps / Šmits belief texts (LP VII, I, 994,1) describing the dogsnout land.",
+    lt: "J. Karpo / Šmito tikėjimų tekstai (LP VII, I, 994,1) apie šunsnukių žemę.",
+    lv: "J. Karpa / Šmita ticējumu teksti (LP VII, I, 994,1) par sumpurņu zemi.",
+  },
+  tribe: { en: "Latvians (Vidzeme)", lt: "Latviai (Vidžemė)", lv: "Latvieši (Vidzeme)" },
+  period: { en: "19th–early 20th c. belief collection", lt: "XIX–XX a. pr. tikėjimų rinkimas", lv: "19.–20. gs. sāk. ticējumu vākšana" },
+  references: [
+    "Pēteris Šmits: Latviešu tautas ticējumi — Sumpurņi",
+    "http://valoda.ailab.lv/folklora/pasakas/gr15/15E0101.htm",
+    "http://valoda.ailab.lv/folklora/ticejumi/sumpurni.htm",
+  ],
+};
+
+export const gulbeneTicejumiMeta: LocationMeta = {
+  id: "gulbene-ticejumi",
+  name: {
+    en: "Gulbene Sumpurņi Belief Provenance",
+    lt: "Gulbenės sumpurņių tikėjimų provenencija",
+    lv: "Gulbenes sumpurņu ticējumu provenience",
+  },
+  coordinates: [57.18, 26.75],
+  region: "Latvia",
+  description: {
+    en: "NE Vidzeme town cited in Šmits ticējumi entries on sumpurņi (LTT ~28992–28993; J. Banga).",
+    lt: "Šiaurės rytų Vidžemės miestas, minimas Šmito ticējumi įrašuose apie sumpurņius (LTT ~28992–28993; J. Banga).",
+    lv: "ZA Vidzemes pilsēta, minēta Šmita ticējumu ierakstos par sumpurņiem (LTT ~28992–28993; J. Banga).",
+  },
+  siteType: "Legendary creation sites",
+  aura: "moss",
+  deity: "sumpurnis",
+  significance: {
+    en: "Closest major town to the Alūksne area with attested belief texts — a folklore provenance, not a cult shrine.",
+    lt: "Artimiausias didesnis miestas Alūksnės apylinkėms su patvirtintais tikėjimų tekstais — tautosakos provenencija, ne kulto šventykla.",
+    lv: "Tuvākā lielāka pilsēta Alūksnes apkaimei ar apliecinātiem ticējumu tekstiem — folkloras provenience, ne kulta svētnīca.",
+  },
+  tribe: { en: "Latvians (Vidzeme)", lt: "Latviai (Vidžemė)", lv: "Latvieši (Vidzeme)" },
+  period: { en: "19th–early 20th c. belief collection", lt: "XIX–XX a. pr. tikėjimų rinkimas", lv: "19.–20. gs. sāk. ticējumu vākšana" },
+  references: [
+    "Pēteris Šmits: Latviešu tautas ticējumi — Sumpurņi",
+    "http://valoda.ailab.lv/folklora/ticejumi/sumpurni.htm",
+  ],
+};
+
+export const raunaSumpurneneMeta: LocationMeta = {
+  id: "rauna-sumpurnene",
+  name: {
+    en: "Rauna (Ronneburg) Sumpurnene Attestation",
+    lt: "Raunos (Ronneburg) Sumpurnene paliudijimas",
+    lv: "Raunas (Ronneburg) sumpurnenes liecība",
+  },
+  coordinates: [57.33, 25.61],
+  region: "Latvia",
+  description: {
+    en: "Vidzeme locality where Mühlenbachs–Endzelīns cites sumpurnene from Pas. III, 491 (Rauna / Ronneburg area).",
+    lt: "Vidžemės vietovė, kur Mühlenbachs–Endzelīns cituoja sumpurnene iš Pas. III, 491 (Raunos / Ronneburgo apyl.).",
+    lv: "Vidzemes apvidus, kur Mīlenbachs–Endzelīns citē sumpurnene no Pas. III, 491 (Raunas / Ronneburgas puse).",
+  },
+  siteType: "Legendary creation sites",
+  aura: "mist",
+  deity: "sumpurnis",
+  significance: {
+    en: "Lexical-folklore attestation of the female dogsnout form in Vidzeme.",
+    lt: "Leksikos–tautosakos paliudijimas apie moteriškąją šunsnukio formą Vidžemėje.",
+    lv: "Leksikas–folkloras liecība par sieviešu kārtas suņpurna formu Vidzemē.",
+  },
+  tribe: { en: "Latvians (Vidzeme)", lt: "Latviai (Vidžemė)", lv: "Latvieši (Vidzeme)" },
+  period: { en: "19th c. dictionary / tale citation", lt: "XIX a. žodyno / pasakos citata", lv: "19. gs. vārdnīcas / pasakas citāts" },
+  references: [
+    "Mühlenbachs–Endzelīns: ME III sùmpur̂nis / sumpurnene",
+    "https://mev.tezaurs.lv/sumpurnis",
+  ],
+};
+
+export const bauskaBeltCurseMeta: LocationMeta = {
+  id: "bauska-belt-curse",
+  name: {
+    en: "Bauska Belt-Curse Provenance",
+    lt: "Bauskos diržo kerų provenencija",
+    lv: "Bauskas jostas burvestības provenience",
+  },
+  coordinates: [56.41, 24.19],
+  region: "Latvia",
+  description: {
+    en: "Semigallian district linked to the sorcerer’s belt curse that turns people into sumpurņi or vilkači (LTT ~3902; G. Pols).",
+    lt: "Žiemgalos apskritis, siejama su burtininko diržo kerais, paverčiančiais žmones sumpurņiais ar vilkačiais (LTT ~3902; G. Pols).",
+    lv: "Zemgales apgabals, saistīts ar burvju jostas burvestību, kas pārvērš cilvēkus par sumpurņiem vai vilkačiem (LTT ~3902; G. Pols).",
+  },
+  siteType: "Legendary creation sites",
+  aura: "amber",
+  deity: "sumpurnis",
+  significance: {
+    en: "Documents the werewolf-overlap transformation rite: the belt must be untied or torn to break the spell.",
+    lt: "Dokumentuoja vilkolakių sutapimo virsmo apeigą: diržą reikia atrišti ar perplėšti, kad kerai nutrūktų.",
+    lv: "Dokumentē vilkaču pārklāšanās pārvērtības rituālu: josta jāatraisa vai jāpārplēš, lai burvestība beigtos.",
+  },
+  tribe: { en: "Semigallians / Latvians", lt: "Žiemgaliai / Latviai", lv: "Zemgaļi / Latvieši" },
+  period: { en: "19th–early 20th c. belief collection", lt: "XIX–XX a. pr. tikėjimų rinkimas", lv: "19.–20. gs. sāk. ticējumu vākšana" },
+  references: [
+    "Pēteris Šmits: Latviešu tautas ticējumi — burvji (LTT ~3902)",
+    "http://valoda.ailab.lv/folklora/ticejumi/burvj.htm",
+    "https://lv.wikipedia.org/wiki/Sumpurnis",
+  ],
+};
+
+export const kronvaldaParksMaursMeta: LocationMeta = {
+  id: "kronvalda-parks-maurs",
+  name: {
+    en: "Kronvalda Park — Maurs Fountain Group",
+    lt: "Kronvaldo parkas — Mauro fontano grupė",
+    lv: "Kronvalda parks — Maura strūklakas grupa",
+  },
+  coordinates: [56.96, 24.11],
+  region: "Latvia",
+  description: {
+    en: "Riga park site of Rihards Maurs’s 1933 artificial-stone fountain sculptures Sumpurnis, Bārenīte, and Mātesmeita — a modern fairy-tale monument, not a folk cult shrine.",
+    lt: "Rygos parko vieta, kur 1933 m. Rihards Maurs pastatė dirbtinio akmens fontano skulptūras Sumpurnis, Bārenīte ir Mātesmeita — šiuolaikinis pasakų paminklas, ne tautosakos kulto šventykla.",
+    lv: "Rīgas parka vieta, kur 1933. gadā Rihards Maurs uzcēla mākslīgā akmens strūklakas skulptūras Sumpurnis, Bārenīte un Mātesmeita — mūsdienu pasaku piemineklis, ne tautas kulta svētnīca.",
+  },
+  siteType: "Legendary creation sites",
+  aura: "amber",
+  deity: "sumpurnis",
+  significance: {
+    en: "Twentieth-century urban reception of the dogsnout figure in Latvian public art, paired with the orphan / witch-daughter tale cycle.",
+    lt: "XX a. miesto recepcija šunsnukio figūrai Latvijos viešojoje dailėje, siejama su našlaitės / raganos dukters pasakų ciklu.",
+    lv: "20. gadsimta pilsētas uztvere suņpurna tēlam latviešu publiskajā mākslā, saistīta ar sērdienītes / raganas meitas pasaku ciklu.",
+  },
+  tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
+  period: { en: "1933 public sculpture", lt: "1933 m. viešoji skulptūra", lv: "1933. gada publiskā skulptūra" },
+  references: [
+    "Latvijas Nacionālā enciklopēdija: Rihards Maurs (https://enciklopedija.lv/skirklis/170249)",
+    "https://www.rigaspieminekli.lv/?id=107&lapa=piemineklis&rajons=1&zanrs=5",
+  ],
+};

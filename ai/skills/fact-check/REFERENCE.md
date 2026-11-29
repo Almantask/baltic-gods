@@ -4,27 +4,52 @@ Detailed extraction rules, researcher prompt templates, comparison table schemas
 
 ---
 
-## Claim Extraction
+## Claim Extraction & Pre-Verification Ledger (Deity Details Focus)
 
-### Deity targets
+Search for every file where the target entity is mentioned and extract all distinct claims categorized strictly by the 6 sections of the [deity-details skill](../deity-details/SKILL.md):
 
-| Source file | Fields to extract |
-|---|---|
-| `src/content/deities/meta/part-*.ts` | `name`, `domain`, `epithet`, `summary`, `altNames`, `keywords`, `gallery[].title/medium/note`, `locations[].name/coordinates/region/description/siteType/significance`, `materialLegacy`, `symbols`, `regionDetails`, `tribe`, `period`, `references` |
-| `src/content/locations/meta.ts` | Every `LocationMeta` whose `deity` matches the target slug — all fields |
-| `src/content/stories/meta.ts` | Every `StoryMeta` whose `beings[]` includes the target slug — `title`, `summary`, `regionDetails`, `tribe`, `period`, `references` |
-| `src/content/stories/en/[slug].mdx` | Narrative prose — extract verifiable historical claims (dates, named figures, place names, ritual descriptions, cause-and-effect mythological events) |
+1. **Etymology and Historical Chronicles**: PIE word roots, name variants, epithets, chronicler accounts (Malalas, Dusburg, Długosz, Łasicki, Stryjkowski).
+2. **Cosmology, Functions, and Sacred Domain**: Tripartite position (Sky, Earth, Underworld), meteorological role, divine duties, **relations to other deities and creatures** (kin, spouses, lovers, parents/children, allies, rivals/enemies, servants; mounts, companion animals, hostile beasts — one claim per relation).
+3. **Character and Visuals** (extract **atomically** — never one bundled “looks like X” row):
+   - **Detailed looks**: age, physique, face; **hair color & style**; **eye color**; **facial hair** (beard/moustache color & form); skin/complexion if attested.
+   - **Wearables**: clothing layers; **armour** (material); cloaks, belts, footwear; headgear/crowns.
+   - **Accessories**: jewelry, amulets, chains, belts; held weapons/tools; vehicles and what draws them.
+   - Iconographic flora/fauna/metals/colors/pose/background when distinct from §2 relation claims.
+4. **Natural Habitat, Related Locations**: Sacred geography, specific historical sites.
+5. **Sacred Rites, Offerings, and Cult Rites**: Seasonal feasts, sacrificial offerings.
+6. **Academic Fact-Check & Navigation Brief**: Academic citations, references, and exact `Ctrl+F` evidentiary phrases.
 
-### Location targets
+### Appearance & relations extraction checklist
 
-| Source file | Fields to extract |
-|---|---|
-| `src/content/locations/meta.ts` | The matching `LocationMeta` entry — all fields |
-| `src/content/deities/meta/part-*.ts` | The parent deity's meta that references this location |
+Before closing the ledger, check each item. If a trait is missing locally, mark the ledger row **gap (chat only)** — do **not** write “not attested” (or any absence sentence) onto the deity page:
 
-Compile results into a **Claim Ledger** — a flat list of (`claim_id`, `source_file`, `field`, `local_value`, `language`) tuples.
+- [ ] Hair color / style
+- [ ] Eye color
+- [ ] Facial hair
+- [ ] Clothing
+- [ ] Armour
+- [ ] Accessories / jewelry / amulets
+- [ ] Weapons / held items
+- [ ] Vehicle / mount
+- [ ] Each named deity relation (type + counterpart)
+- [ ] Each named creature relation (companion, mount, adversary, offering-animal-as-avatar)
 
----
+### No-negative page rule
+
+Page Sections 1–5 state only what sources affirm. Forbidden on-page phrasing includes: “not attested”, “unattested”, “no evidence of…”, “armour is not recorded”, “metaliniai šarvai neužfiksuoti”, “hair/eye color unknown”. Report absences in the chat / ledger only; omit the trait from the page and from Section 6.
+
+### Sources only in Section 6
+
+Sections 1–5 are claim narrative only. Put **all** provenance in Section 6:
+
+- Forbidden in §§1–5: URLs, `Ctrl+F` briefs, encyclopedia/site names as citations (VLE, MLE, Alkas, enciklopedija.lv, …), modern author name-drops used as “according to…”, parentheticals like `(VLE)`, bibliographic years as evidence tags.
+- Allowed in §1 as **chronicle content** (not as citation tags): naming primary historical texts that are themselves the subject of the section (e.g. Hypatian Codex, Dusburg, Malalas) when narrating what those chronicles record.
+- Secondary scholarship (Laurinkienė, Biezais, Gimbutas, Vėlius, …) and verification links belong **only** in Section 6.
+
+Before spawning researchers, format and output these claims in the **Pre-Verification Claim Ledger**:
+
+| # | Deity Details Section | Extracted Claim Statement | Source File / Metadata Field | Status |
+|---|---|---|---|---|
 
 ## Researcher Prompts
 
@@ -36,21 +61,23 @@ Compile results into a **Claim Ledger** — a flat list of (`claim_id`, `source_
 > You are fact-checking the Baltic deity **[Deity Name]** against online Lithuanian academic sources.
 >
 > **Claims to verify** (from our local data):
-> [paste claim ledger subset — period, tribe, region, references, key narrative claims]
+> [paste claim ledger — include every atomic look/wearable/relation row]
+>
+> Pay special attention to **visual traits** (hair, eyes, facial hair, clothing, armour, accessories) and **relations** (other deities, creatures). Confirm or refute each trait separately; do not accept bundled descriptions.
 >
 > Search VLE (vle.lt), Alkas.lt, llti.lt, LKMA, and university papers.
 > For each claim, report:
 > 1. Whether the claim is CONFIRMED, DISPUTED, UNVERIFIED, or WRONG
 > 2. The exact URL where the evidence was found
 > 3. A **Navigation Brief** — a Ctrl+F term that proves the finding on the target page (NOT the deity name — the *evidentiary phrase*)
-> 4. If the source provides additional details not in our data, note them as ADDITIONS
+> 4. If the source provides additional details not in our data, note them as ADDITIONS (especially extra looks, wearables, or pantheon/creature links)
 
 ### Deity mode — LV researcher
 
 - **TypeName**: `browser-researcher`
 - **Role**: LV Fact-Checker (`[Deity Name]`)
 
-> Same structure as LT, targeting Latvian National Encyclopedia (enciklopedija.lv), LFK archives (lfk.lv), dainuskapis.lv.
+> Same structure as LT, targeting Latvian National Encyclopedia (enciklopedija.lv), LFK archives (lfk.lv), dainuskapis.lv. Verify atomic visual traits and deity/creature relations the same way.
 
 ### Statement mode — LT researcher
 
@@ -82,109 +109,40 @@ Compile results into a **Claim Ledger** — a flat list of (`claim_id`, `source_
 
 ## Comparison Tables
 
-### A. Deity Meta
+After researchers return, build a comparison table (one row per claim):
 
-| Field | Local Value | Discovered Value | Status | Reference/URL | Navigation Brief |
-|---|---|---|---|---|---|
-| `name` | ... | ... | ✅/⚠️/❌/❓ | ... | ... |
-| `domain` | ... | ... | | | |
-| `altNames.lt` / `.lv` | ... | ... | | | |
-| `regionDetails.en` | ... | ... | | | |
-| `tribe.en` | ... | ... | | | |
-| `period.en` | ... | ... | | | |
-| `references[*]` | ... | ... | | | |
-| `summary.en` | ... | ... | | | |
-| `keywords` | ... | ... | | | |
-| `materialLegacy[*]` | ... | ... | | | |
-| `symbols[*].detail` | ... | ... | | | |
-| `gallery[*].title/note` | ... | ... | | | |
-
-**Verification priority** (most → least critical): `period` → `tribe` → `references` → `regionDetails` → `domain` → `altNames` → `summary` → `keywords` → `materialLegacy` → `symbols` → `gallery`
-
-### B. Location Meta
-
-| Field | Local Value | Discovered Value | Status | Reference/URL | Navigation Brief |
-|---|---|---|---|---|---|
-| `name.en/.lt/.lv` | ... | ... | ✅/⚠️/❌/❓ | ... | ... |
-| `coordinates` | [lat, lon] | [lat, lon] | | | |
-| `region` | ... | ... | | | |
-| `description.en` | ... | ... | | | |
-| `siteType` | ... | ... | | | |
-| `significance.en` | ... | ... | | | |
-| `tribe.en` | ... | ... | | | |
-| `period.en` | ... | ... | | | |
-| `references[*]` | ... | ... | | | |
-
-**Location rules**: coordinates tolerance ±0.1° for folklore sites, ±0.01° for archaeological. Region must be `"Lithuania"`, `"Latvia"`, or `"Old Prussia"`.
-
-### C. Story Meta
-
-| Field | Local Value | Discovered Value | Status | Reference/URL | Navigation Brief |
-|---|---|---|---|---|---|
-| `title.en` | ... | ... | ✅/⚠️/❌/❓ | ... | ... |
-| `summary.en` | ... | ... | | | |
-| `beings[]` | [...] | [...] | | | |
-| `regionDetails.en` | ... | ... | | | |
-| `tribe.en` | ... | ... | | | |
-| `period.en` | ... | ... | | | |
-| `references[*]` | ... | ... | | | |
-
-### D. Narrative Content (MDX)
-
-Extract discrete verifiable claims from prose:
-
-| Claim | Source Line | Local Text | Discovered Value | Status | Reference/URL | Navigation Brief |
-|---|---|---|---|---|---|---|
-| Earliest mention date | L6 | "13th century" | ... | | | |
-| Named figure | L8 | "priestess named Eglė" | ... | | | |
-
-**Verifiable**: Named figures/beings, dates/periods, real place names, described rituals, attributed sources, historical events.
-**Not verifiable**: Poetic descriptions, invented dialogue, generic statements.
-
-### E. Statement Verdict
-
-| # | Claim | LT Verdict | LV Verdict | Final Status | Reference/URL | Navigation Brief | Notes |
+| # | Claim | LT Verdict | LV Verdict | Final | Page? | Source URL | Navigation Brief |
 |---|---|---|---|---|---|---|---|
-| 1 | [atomic claim] | ✅/⚠️/❌/❓ | ✅/⚠️/❌/❓ | ... | ... | ... | ... |
 
-**Resolution**: Both agree → use that verdict. One confirms, other silent → ✅ single-source. Disagree → ⚠️ present both.
+**Final status → destination:**
 
----
+| Status | Destination |
+|---|---|
+| ✅ Confirmed | Keep/write **positive** claim in Sections 1–5; add Section 6 row + references. Do **not** write “X is unattested” even when confirmation is of an absence. |
+| ⚠️ Disputed | **Chat summary only** — remove from page if present; no Section 6 row |
+| ❌ Wrong | **Chat summary only** — remove from page if present; no Section 6 row |
+| ❓ Unverified / gap | Omit from page (no absence sentence); no Section 6 row unless user explicitly keeps a positive claim |
 
-## Status Definitions
+### Page write-back rules
 
-| Status | Meaning | Action |
-|---|---|---|
-| ✅ Confirmed | Matches ≥1 academic source with URL | No action |
-| ⚠️ Disputed | Sources disagree or explicitly question the claim | Flag for user review |
-| ❌ Wrong | Contradicts reliable academic source | Draft correction |
-| ❓ Unverified | No source found | Flag; suggest further research |
+1. Section 6 may only cite claims that **exist** in Sections 1–5 after cleanup.
+2. Do not leave orphan references (sources that only refute or discuss removed claims).
+3. Chat summary must include every ⚠️ / ❌ claim with verdict, URL, and navigation brief so the user can audit removals.
 
----
+### Chat summary template (rejects)
 
-## Proposed Modification Format
-
-```typescript
-// BEFORE (line XX of src/content/deities/meta/part-a.ts)
-period: { en: "13th-16th Century Records", ... },
-
-// AFTER — corrected per VLE (https://...)
-period: { en: "13th Century (First mention by Peter of Dusburg, 1326)", ... },
 ```
-
-Include navigation briefs in reference strings for non-obvious sources:
-
-```typescript
-references: [
-  "Peter of Dusburg: Chronicon terrae Prussiae (1326) (Ctrl+F: 'Percunis')",
-],
+## Fact-check removals (not on page)
+| Claim | Status | Why | Source | Nav brief |
+|---|---|---|---|---|
+| … | ⚠️ Disputed / ❌ Wrong | … | … | Ctrl+F: '…' |
 ```
 
 ---
 
 ## Edge Cases
 
-- **No online presence**: Flag entire entry as ❓. Check for 19th-century fabrication (Narbutt pantheon).
-- **Conflicting sources**: Report both. Prefer more recent peer-reviewed source. If equal, present both to user.
+- **No online presence**: Flag entire entry as ❓. Check for 19th-century fabrication (Narbutt pantheon). Report in chat; do not assert on the page.
+- **Conflicting sources**: Report both in chat. Prefer more recent peer-reviewed source. If equal, present both to user — do not keep a disputed claim on the page pending decision.
 - **Coordinates**: Verify via OpenStreetMap (OSM). Folklore ±0.1°; archaeological ±0.01°.
 - **Multilingual consistency**: Verify `lt`/`lv` translations convey the same meaning as `en`. Flag divergences.

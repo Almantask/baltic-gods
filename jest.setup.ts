@@ -53,32 +53,31 @@ jest.mock("react-map-gl/maplibre", () => {
   const MapEventsContext = React.createContext<MapProps>({});
 
   const Map = React.forwardRef<unknown, MapProps>(function MockMap(props, ref) {
+    const [divEl, setDivEl] = React.useState<HTMLDivElement | null>(null);
     const divRef = React.useRef<HTMLDivElement | null>(null);
-    const mapInstance = React.useRef<Record<string, unknown> | null>(null);
-    if (!mapInstance.current) {
-      mapInstance.current = {
-        easeTo: jest.fn(),
-        flyTo: jest.fn(),
-        getZoom: jest.fn(() => 7),
-        setZoom: jest.fn(),
-        getSource: jest.fn(() => ({ getClusterExpansionZoom: jest.fn(() => Promise.resolve(9)) })),
-        getCanvas: () => divRef.current,
-        getContainer: () => divRef.current,
-      };
-    }
+    const [mapInstance] = React.useState<Record<string, unknown>>(() => ({
+      easeTo: jest.fn(),
+      flyTo: jest.fn(),
+      getZoom: jest.fn(() => 7),
+      setZoom: jest.fn(),
+      getSource: jest.fn(() => ({ getClusterExpansionZoom: jest.fn(() => Promise.resolve(9)) })),
+      getCanvas: () => divRef.current,
+      getContainer: () => divRef.current,
+    }));
 
-    React.useImperativeHandle(ref, () => mapInstance.current, []);
+    React.useImperativeHandle(ref, () => mapInstance, [mapInstance]);
 
     const { onLoad } = props;
     React.useEffect(() => {
-      onLoad?.({ target: mapInstance.current });
-    }, [onLoad]);
+      onLoad?.({ target: mapInstance });
+    }, [onLoad, mapInstance]);
 
     /* Expose the map instance and handlers on the DOM node so tests can drive events. */
     React.useLayoutEffect(() => {
-      if (!divRef.current) return;
-      Object.assign(divRef.current, {
-        __map: mapInstance.current,
+      divRef.current = divEl;
+      if (!divEl) return;
+      Object.assign(divEl, {
+        __map: mapInstance,
         __onClick: props.onClick,
         __onMouseMove: props.onMouseMove,
         __onMouseLeave: props.onMouseLeave,
@@ -95,7 +94,7 @@ jest.mock("react-map-gl/maplibre", () => {
     return React.createElement(
       MapEventsContext.Provider,
       { value: props },
-      React.createElement("div", { "data-testid": "map-canvas", ref: divRef }, props.children),
+      React.createElement("div", { "data-testid": "map-canvas", ref: setDivEl }, props.children),
     );
   });
 
