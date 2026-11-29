@@ -34,7 +34,7 @@ describe("SacredMap navigation", () => {
       <SacredMap locations={[location]} allowNavigate />,
     );
 
-    const marker = getAllByTestId("map-marker")[0];
+    const marker = getAllByTestId("map-feature")[0];
     await user.click(marker);
 
     expect(pushMock).toHaveBeenCalledWith(`/locations/${location.id}`);

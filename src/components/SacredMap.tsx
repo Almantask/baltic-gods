@@ -1,76 +1,83 @@
 'use client';
 
-import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import clsx from "clsx";
-import { GoogleMap, useJsApiLoader, MarkerF, InfoWindowF, MarkerClustererF } from "@react-google-maps/api";
-import type { Clusterer } from "@react-google-maps/marker-clusterer";
-import type { MarkerClusterer } from "@googlemaps/markerclusterer";
-import { locationCategories, auraPalette, mapBounds } from "@/lib/constants";
+import {
+  Map as MapGL,
+  Layer,
+  Marker,
+  NavigationControl,
+  Popup,
+  Source,
+  type LayerProps,
+  type MapLayerMouseEvent,
+  type MapRef,
+} from "react-map-gl/maplibre";
+import type { GeoJSONSource } from "maplibre-gl";
+import { locationCategories, auraPalette } from "@/lib/constants";
+import {
+  MAP_CENTER,
+  MAP_FONT_BOLD,
+  MAX_BOUNDS,
+  MAX_ZOOM,
+  MIN_ZOOM,
+  SACRED_DARK_STYLE,
+} from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
 import type { LocationPoint, SiteCategory } from "@/types/content";
 
 const ALL_CATEGORIES = Object.keys(locationCategories) as SiteCategory[];
 
-const MAP_CENTER = {
-  lat: (mapBounds.latMin + mapBounds.latMax) / 2,
-  lng: (mapBounds.lonMin + mapBounds.lonMax) / 2,
+const SOURCE_ID = "sacred-locations";
+const CLUSTER_LAYER_ID = "sacred-clusters";
+const CLUSTER_COUNT_LAYER_ID = "sacred-cluster-count";
+const POINT_LAYER_ID = "sacred-points";
+const SELECTED_LAYER_ID = "sacred-point-selected";
+const INTERACTIVE_LAYER_IDS = [CLUSTER_LAYER_ID, POINT_LAYER_ID, SELECTED_LAYER_ID];
+
+const clusterLayer: LayerProps = {
+  id: CLUSTER_LAYER_ID,
+  type: "circle",
+  filter: ["has", "point_count"],
+  paint: {
+    "circle-color": "#1b231f",
+    "circle-opacity": 0.92,
+    "circle-stroke-color": auraPalette.amber,
+    "circle-stroke-width": 1.5,
+    "circle-radius": ["step", ["get", "point_count"], 14, 10, 18, 50, 22],
+  },
 };
 
-const DARK_MAP_STYLES = [
-  { elementType: "geometry", stylers: [{ color: "#0c110f" }] },
-  { elementType: "labels.text.stroke", stylers: [{ color: "#0c110f" }] },
-  { elementType: "labels.text.fill", stylers: [{ color: "#6b8d70" }] },
-  { featureType: "administrative.country", elementType: "geometry.stroke", stylers: [{ color: "#2f3f36" }] },
-  { featureType: "water", elementType: "geometry", stylers: [{ color: "#050708" }] },
-  { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#7aa0a9" }] },
-  { featureType: "road", stylers: [{ visibility: "off" }] },
-  { featureType: "transit", stylers: [{ visibility: "off" }] },
-  { featureType: "poi", stylers: [{ visibility: "off" }] },
-  { featureType: "landscape.natural", elementType: "geometry", stylers: [{ color: "#0c110f" }] },
-];
+const clusterCountLayer: LayerProps = {
+  id: CLUSTER_COUNT_LAYER_ID,
+  type: "symbol",
+  filter: ["has", "point_count"],
+  layout: {
+    "text-field": ["get", "point_count_abbreviated"],
+    "text-font": MAP_FONT_BOLD,
+    "text-size": 12,
+    "text-allow-overlap": true,
+  },
+  paint: { "text-color": "#f3dfb1" },
+};
 
-function buildMarkerIcon(aura: LocationPoint["aura"], isActive: boolean) {
-  const color = auraPalette[aura];
-  return {
-    path: google.maps.SymbolPath.CIRCLE,
-    fillColor: color,
-    fillOpacity: 1,
-    strokeColor: "#ffffff",
-    strokeWeight: isActive ? 2 : 1,
-    scale: isActive ? 10 : 7,
-  };
+const pointLayer: LayerProps = {
+  id: POINT_LAYER_ID,
+  type: "circle",
+  filter: ["!", ["has", "point_count"]],
+  paint: {
+    "circle-color": ["get", "color"],
+    "circle-radius": 7,
+    "circle-stroke-color": "#ffffff",
+    "circle-stroke-width": 1,
+  },
+};
+
+interface LocationFeatureProperties {
+  id: string;
+  color: string;
 }
-
-interface SacredMarkerProps {
-  loc: LocationPoint;
-  isActive: boolean;
-  handleClick: (loc: LocationPoint) => void;
-  setHoveredId: (id: string | null) => void;
-  clusterer: Clusterer | MarkerClusterer;
-}
-
-const SacredMarker = memo(function SacredMarker({
-  loc,
-  isActive,
-  handleClick,
-  setHoveredId,
-  clusterer,
-}: SacredMarkerProps) {
-  // Use useMemo for icon to avoid recreating it on every single render
-  const markerIcon = useMemo(() => buildMarkerIcon(loc.aura, isActive), [loc.aura, isActive]);
-
-  return (
-    <MarkerF
-      position={{ lat: loc.coordinates[0], lng: loc.coordinates[1] }}
-      icon={markerIcon}
-      onClick={() => handleClick(loc)}
-      onMouseOver={() => setHoveredId(loc.id)}
-      onMouseOut={() => setHoveredId(null)}
-      clusterer={clusterer}
-    />
-  );
-});
 
 interface SacredMapProps {
   locations: LocationPoint[];
@@ -103,11 +110,12 @@ export function SacredMap({
 }: SacredMapProps) {
   const { strings } = useTranslation();
   const [hoveredId, setHoveredId] = useState<string | null>(null);
-  const [currentBounds, setCurrentBounds] = useState<google.maps.LatLngBounds | null>(null);
   const [hiddenCategoriesInternal, setHiddenCategoriesInternal] = useState<Set<SiteCategory>>(new Set());
   const [legendCollapsed, setLegendCollapsed] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const mapRef = useRef<google.maps.Map | null>(null);
+  const [mapLoaded, setMapLoaded] = useState(false);
+  const [cursor, setCursor] = useState<string>("");
+  const mapRef = useRef<MapRef | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
 
@@ -154,51 +162,83 @@ export function SacredMap({
     }
   }, [isControlled, onToggleCategory]);
 
-  const viewportLocations = useMemo(() => {
-    if (!currentBounds) return visibleLocations;
-    return visibleLocations.filter((loc) => {
-      if (typeof google === "undefined" || !google?.maps?.LatLng) return true;
-      const point = new google.maps.LatLng(loc.coordinates[0], loc.coordinates[1]);
-      return currentBounds.contains(point);
-    });
-  }, [visibleLocations, currentBounds]);
+  const locationsById = useMemo(
+    () => new Map(locations.map((loc) => [loc.id, loc])),
+    [locations],
+  );
 
-  const { isLoaded } = useJsApiLoader({
-    googleMapsApiKey: process.env.GOOGLE_API_KEY || process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || "",
-  });
+  /* GeoJSON uses [lng, lat] order; LocationPoint.coordinates is [lat, lng]. */
+  const locationsGeoJson = useMemo(
+    () => ({
+      type: "FeatureCollection" as const,
+      features: visibleLocations.map((loc) => ({
+        type: "Feature" as const,
+        geometry: {
+          type: "Point" as const,
+          coordinates: [loc.coordinates[1], loc.coordinates[0]],
+        },
+        properties: { id: loc.id, color: auraPalette[loc.aura] } satisfies LocationFeatureProperties,
+      })),
+    }),
+    [visibleLocations],
+  );
 
   const selectedLocation = useMemo(
-    () => locations.find((loc) => loc.id === selectedLocationId),
-    [locations, selectedLocationId],
+    () => (selectedLocationId ? locationsById.get(selectedLocationId) : undefined),
+    [locationsById, selectedLocationId],
   );
 
   const hoveredLocation = useMemo(
-    () => locations.find((loc) => loc.id === hoveredId),
-    [locations, hoveredId],
+    () => (hoveredId ? locationsById.get(hoveredId) : undefined),
+    [locationsById, hoveredId],
   );
 
   const hoveredLocationCategory = hoveredLocation
     ? (strings.map.categories[hoveredLocation.siteType] ?? hoveredLocation.siteType)
     : undefined;
 
+  const selectedLayer = useMemo<LayerProps>(
+    () => ({
+      id: SELECTED_LAYER_ID,
+      type: "circle",
+      filter: [
+        "all",
+        ["!", ["has", "point_count"]],
+        ["==", ["get", "id"], selectedLocationId ?? ""],
+      ],
+      paint: {
+        "circle-color": ["get", "color"],
+        "circle-radius": 10,
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 2,
+      },
+    }),
+    [selectedLocationId],
+  );
+
+  /* Initial camera: centre on the selected location when one is given. */
+  const [initialViewState] = useState(() => ({
+    latitude: selectedLocation?.coordinates[0] ?? MAP_CENTER.latitude,
+    longitude: selectedLocation?.coordinates[1] ?? MAP_CENTER.longitude,
+    zoom: compact ? 6 : 7,
+  }));
+
   useEffect(() => {
-    if (!selectedLocation || !mapRef.current) return;
-    mapRef.current.panTo({
-      lat: selectedLocation.coordinates[0],
-      lng: selectedLocation.coordinates[1],
+    if (!mapLoaded || !selectedLocation || !mapRef.current) return;
+    mapRef.current.easeTo({
+      center: [selectedLocation.coordinates[1], selectedLocation.coordinates[0]],
     });
-  }, [selectedLocation]);
+  }, [mapLoaded, selectedLocation]);
 
   useEffect(() => {
-    if (!mapRef.current || !nearMeActive || !userLocation) return;
+    if (!mapLoaded || !mapRef.current || !nearMeActive || !userLocation) return;
 
-    mapRef.current.panTo({ lat: userLocation[0], lng: userLocation[1] });
-
-    const currentZoom = mapRef.current.getZoom?.();
-    if (currentZoom !== undefined && currentZoom < 9) {
-      mapRef.current.setZoom?.(9);
-    }
-  }, [nearMeActive, userLocation]);
+    const currentZoom = mapRef.current.getZoom();
+    mapRef.current.easeTo({
+      center: [userLocation[1], userLocation[0]],
+      ...(currentZoom < 9 ? { zoom: 9 } : {}),
+    });
+  }, [mapLoaded, nearMeActive, userLocation]);
 
   const handleClick = useCallback(
     (loc: LocationPoint) => {
@@ -210,44 +250,38 @@ export function SacredMap({
     [onSelect, allowNavigate, router],
   );
 
-  const mapOptions = useMemo(
-    () => {
-      if (typeof google === "undefined") return {};
-      return {
-        styles: DARK_MAP_STYLES,
-        disableDefaultUI: true,
-        zoomControl: true,
-        zoomControlOptions: { position: google.maps.ControlPosition.RIGHT_TOP },
-        minZoom: 6,
-        maxZoom: 12,
-        restriction: {
-          latLngBounds: {
-            north: mapBounds.latMax + 1,
-            south: mapBounds.latMin - 1,
-            east: mapBounds.lonMax + 2,
-            west: mapBounds.lonMin - 2,
-          },
-          strictBounds: false,
-        },
-      };
+  const handleMapClick = useCallback(
+    async (e: MapLayerMouseEvent) => {
+      const feature = e.features?.[0];
+      if (!feature) return;
+
+      if (feature.layer.id === CLUSTER_LAYER_ID) {
+        const map = mapRef.current;
+        const source = map?.getSource(SOURCE_ID) as GeoJSONSource | undefined;
+        if (!map || !source || feature.geometry.type !== "Point") return;
+        const zoom = await source.getClusterExpansionZoom(feature.properties.cluster_id as number);
+        const [lng, lat] = feature.geometry.coordinates;
+        map.easeTo({ center: [lng, lat], zoom });
+        return;
+      }
+
+      const loc = locationsById.get(feature.properties.id as string);
+      if (loc) handleClick(loc);
     },
-    // isLoaded triggers recomputation once the Google Maps script is ready
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [isLoaded],
+    [locationsById, handleClick],
   );
 
-  if (!isLoaded) {
-    return (
-      <div
-        className={clsx(
-          "flex items-center justify-center rounded-3xl border border-white/10 bg-gradient-to-b from-zinc-900/70 to-black/80 shadow-2xl",
-          compact ? "h-80" : "h-[520px]",
-        )}
-      >
-        <span className="text-sm text-zinc-400">Loading map…</span>
-      </div>
-    );
-  }
+  const handleMouseMove = useCallback((e: MapLayerMouseEvent) => {
+    const feature = e.features?.[0];
+    setCursor(feature ? "pointer" : "");
+    const isPoint = feature && feature.layer.id !== CLUSTER_LAYER_ID;
+    setHoveredId(isPoint ? (feature.properties.id as string) : null);
+  }, []);
+
+  const handleMouseLeave = useCallback(() => {
+    setCursor("");
+    setHoveredId(null);
+  }, []);
 
   return (
     <div
@@ -257,61 +291,77 @@ export function SacredMap({
         isFullscreen ? "h-full w-full" : compact ? "h-80 rounded-3xl" : "h-[520px] rounded-3xl",
       )}
     >
-      <GoogleMap
-        mapContainerClassName="h-full w-full"
-        center={MAP_CENTER}
-        zoom={compact ? 6 : 7}
-        options={mapOptions}
-        onLoad={(map) => {
-          mapRef.current = map;
-        }}
-        onIdle={() => {
-          if (mapRef.current?.getBounds) {
-            setCurrentBounds(mapRef.current.getBounds() || null);
-          }
-        }}
+      <MapGL
+        ref={mapRef}
+        mapStyle={SACRED_DARK_STYLE}
+        initialViewState={initialViewState}
+        minZoom={MIN_ZOOM}
+        maxZoom={MAX_ZOOM}
+        maxBounds={MAX_BOUNDS}
+        dragRotate={false}
+        touchPitch={false}
+        pitchWithRotate={false}
+        attributionControl={{ compact: true }}
+        style={{ width: "100%", height: "100%" }}
+        cursor={cursor}
+        interactiveLayerIds={INTERACTIVE_LAYER_IDS}
+        onLoad={() => setMapLoaded(true)}
+        onClick={handleMapClick}
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
       >
-        <MarkerClustererF>
-          {(clusterer) => (
-            <>
-              {viewportLocations.map((loc) => {
-                const isActive = loc.id === selectedLocationId;
-                return (
-                  <SacredMarker
-                    key={loc.id}
-                    loc={loc}
-                    isActive={isActive}
-                    handleClick={handleClick}
-                    setHoveredId={setHoveredId}
-                    clusterer={clusterer}
-                  />
-                );
-              })}
-            </>
-          )}
-        </MarkerClustererF>
+        <NavigationControl position="bottom-right" showCompass={false} />
+        <Source
+          id={SOURCE_ID}
+          type="geojson"
+          data={locationsGeoJson}
+          cluster
+          clusterRadius={50}
+          clusterMaxZoom={MAX_ZOOM - 1}
+        >
+          <Layer {...clusterLayer} />
+          <Layer {...clusterCountLayer} />
+          <Layer {...pointLayer} />
+          <Layer {...selectedLayer} />
+        </Source>
+        {nearMeActive && userLocation && (
+          <Marker longitude={userLocation[1]} latitude={userLocation[0]} anchor="center">
+            <span
+              aria-hidden="true"
+              className="block h-3.5 w-3.5 rounded-full border-2 border-white bg-sky-400 shadow-[0_0_0_6px_rgba(56,189,248,0.25)]"
+            />
+          </Marker>
+        )}
         {hoveredLocation && (
-          <InfoWindowF
-            position={{
-              lat: hoveredLocation.coordinates[0],
-              lng: hoveredLocation.coordinates[1],
-            }}
-            options={{ disableAutoPan: true, pixelOffset: new google.maps.Size(0, -12) }}
-            onCloseClick={() => setHoveredId(null)}
+          <Popup
+            longitude={hoveredLocation.coordinates[1]}
+            latitude={hoveredLocation.coordinates[0]}
+            anchor="bottom"
+            offset={12}
+            closeButton={false}
+            closeOnClick={false}
+            maxWidth="260px"
+            className="sacred-map-popup"
           >
             <div className="min-w-[180px] text-xs">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-semibold text-gray-900">{hoveredLocation.name}</p>
-                <span className="rounded-full bg-gray-200 px-2 py-0.5 text-[0.65rem] uppercase tracking-wide text-gray-600">
+                <p className="font-semibold text-amber-50">{hoveredLocation.name}</p>
+                <span className="rounded-full bg-white/10 px-2 py-0.5 text-[0.65rem] uppercase tracking-wide text-zinc-300">
                   {hoveredLocation.region}
                 </span>
               </div>
-              <p className="mt-1 text-gray-600">{hoveredLocationCategory}</p>
-              <p className="mt-1 text-gray-500">{hoveredLocation.description}</p>
+              <p className="mt-1 text-zinc-300">{hoveredLocationCategory}</p>
+              <p className="mt-1 text-zinc-400">{hoveredLocation.description}</p>
             </div>
-          </InfoWindowF>
+          </Popup>
         )}
-      </GoogleMap>
+      </MapGL>
+
+      {!mapLoaded && (
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-b from-zinc-900/70 to-black/80">
+          <span className="text-sm text-zinc-400">Loading map…</span>
+        </div>
+      )}
 
       {!compact && !hideLegend && (
         <div className="absolute left-3 top-3 flex flex-col rounded-xl border border-white/10 bg-black/70 backdrop-blur">

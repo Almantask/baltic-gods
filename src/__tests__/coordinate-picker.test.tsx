@@ -51,7 +51,7 @@ describe("Field report coordinate picker", () => {
   it("updates the coordinates field when the map is long-pressed", () => {
     const { getByTestId, getByLabelText } = renderWithProviders(<FieldReportPage />);
 
-    const mapEl = getByTestId("google-map");
+    const mapEl = getByTestId("map-canvas");
     type MapEl = HTMLElement & { __onMouseDown?: (e: unknown) => void; __onMouseUp?: () => void };
 
     // Simulate a long-press via the stashed handler
@@ -60,7 +60,7 @@ describe("Field report coordinate picker", () => {
 
     act(() => {
       onMouseDown!({
-        latLng: { lat: () => 56.12345, lng: () => 24.67890 },
+        lngLat: { lat: 56.12345, lng: 24.67890 },
       });
     });
 
@@ -74,7 +74,7 @@ describe("Field report coordinate picker", () => {
   it("does not place a pin when press is shorter than 2 seconds", () => {
     const { getByTestId, getByLabelText } = renderWithProviders(<FieldReportPage />);
 
-    const mapEl = getByTestId("google-map");
+    const mapEl = getByTestId("map-canvas");
     type MapEl = HTMLElement & { __onMouseDown?: (e: unknown) => void; __onMouseUp?: () => void };
 
     const onMouseDown = (mapEl as MapEl).__onMouseDown;
@@ -82,7 +82,7 @@ describe("Field report coordinate picker", () => {
 
     act(() => {
       onMouseDown!({
-        latLng: { lat: () => 56.0, lng: () => 24.0 },
+        lngLat: { lat: 56.0, lng: 24.0 },
       });
     });
 
@@ -98,25 +98,25 @@ describe("Field report coordinate picker", () => {
   it("does not place a pin when zoom changes during press", () => {
     const { getByTestId, getByLabelText } = renderWithProviders(<FieldReportPage />);
 
-    const mapEl = getByTestId("google-map");
+    const mapEl = getByTestId("map-canvas");
     type MapEl = HTMLElement & {
       __onMouseDown?: (e: unknown) => void;
       __onMouseUp?: () => void;
-      __onZoomChanged?: () => void;
+      __onZoomStart?: () => void;
     };
 
     const onMouseDown = (mapEl as MapEl).__onMouseDown;
-    const onZoomChanged = (mapEl as MapEl).__onZoomChanged;
+    const onZoomStart = (mapEl as MapEl).__onZoomStart;
 
     act(() => {
       onMouseDown!({
-        latLng: { lat: () => 56.0, lng: () => 24.0 },
+        lngLat: { lat: 56.0, lng: 24.0 },
       });
     });
 
-    // Simulate a zoom change (e.g. pinch-to-zoom) before 2 seconds
+    // Simulate a zoom start (e.g. pinch-to-zoom) before 2 seconds
     act(() => jest.advanceTimersByTime(500));
-    act(() => { onZoomChanged!(); });
+    act(() => { onZoomStart!(); });
     act(() => jest.advanceTimersByTime(2000));
 
     const coordInput = getByLabelText(/Coordinates/i) as HTMLInputElement;

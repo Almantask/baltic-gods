@@ -14,7 +14,7 @@ describe("Story detail page", () => {
     expect(getByText("Velnias")).toBeInTheDocument();
     expect(getAllByText(/Oak/).length).toBeGreaterThan(0);
     expect(getAllByText(/Aukštaitij/).length).toBeGreaterThan(0);
-    expect(getByTestId("google-map")).toBeInTheDocument();
+    expect(getByTestId("map-canvas")).toBeInTheDocument();
   });
 
   it("renders translated location tags when available", () => {

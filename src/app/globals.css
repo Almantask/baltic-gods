@@ -5,6 +5,7 @@
 @import "@fontsource/source-sans-3/400.css";
 @import "@fontsource/source-sans-3/600.css";
 @import "@fontsource/source-sans-3/700.css";
+@import "maplibre-gl/dist/maplibre-gl.css";
 
 :root {
   --bg: #050708;
@@ -66,4 +67,60 @@ a {
   width: 100%;
   border-radius: 0;
   background: var(--bg);
+}
+
+/* ---------- MapLibre dark theme overrides ---------- */
+.maplibregl-map {
+  font-family: var(--font-sans);
+}
+
+.sacred-map-popup .maplibregl-popup-content {
+  background: rgba(12, 17, 15, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  padding: 0.6rem 0.75rem;
+  color: var(--sand);
+}
+
+.sacred-map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip {
+  border-top-color: rgba(12, 17, 15, 0.95);
+}
+
+.sacred-map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip {
+  border-bottom-color: rgba(12, 17, 15, 0.95);
+}
+
+.maplibregl-ctrl-group {
+  background: rgba(0, 0, 0, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(0.85);
+}
+
+.maplibregl-ctrl-group button:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.maplibregl-ctrl-attrib,
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgba(0, 0, 0, 0.6) !important;
+  color: #a1a1aa;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #d4d4d8;
+}
+
+.maplibregl-ctrl-attrib-button {
+  filter: invert(0.85);
+  background-color: transparent !important;
 }

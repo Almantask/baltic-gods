@@ -186,5 +186,5 @@ references: [
 
 - **No online presence**: Flag entire entry as ❓. Check for 19th-century fabrication (Narbutt pantheon).
 - **Conflicting sources**: Report both. Prefer more recent peer-reviewed source. If equal, present both to user.
-- **Coordinates**: Verify via Google Maps / OSM. Folklore ±0.1°; archaeological ±0.01°.
+- **Coordinates**: Verify via OpenStreetMap (OSM). Folklore ±0.1°; archaeological ±0.01°.
 - **Multilingual consistency**: Verify `lt`/`lv` translations convey the same meaning as `en`. Flag divergences.

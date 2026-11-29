@@ -7,8 +7,8 @@ This plan outlines the specific changes to improve the performance of rendering 
 ### 1. Map Rendering Optimizations
 
 #### [MODIFY] [SacredMap.tsx](file:///c:/Repos/baltic-gods/src/components/SacredMap.tsx)
--   **Add Clustering:** Wrapping the `visibleLocations.map` inside Google Maps `<MarkerClustererF>` component. This dynamically groups proximal markers together based on zoom level. We will use the default cluster styles.
--   **Memoization:** Structure the `MarkerF` creation / properties so it performs minimally on selection state changes. 
+-   **Add Clustering:** Render locations via a clustered MapLibre GeoJSON Source (`cluster: true`). This dynamically groups proximal markers together based on zoom level using GPU-accelerated circle layers.
+-   **Layer-level rendering:** Draw unclustered and clustered locations as WebGL layers instead of heavy DOM or JS markers.
 
 ### 2. Sidebar List Optimizations
 

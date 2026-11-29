@@ -44,9 +44,9 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole, getByTestId, getByPlaceholderText } = renderWithProviders(<MapPage />);
 
-    const mapEl = getByTestId("google-map") as HTMLElement & { __map?: { panTo: jest.Mock } };
-    const panSpy = mapEl.__map?.panTo;
-    expect(panSpy).toBeDefined();
+    const mapEl = getByTestId("map-canvas") as HTMLElement & { __map?: { easeTo: jest.Mock } };
+    const easeSpy = mapEl.__map?.easeTo;
+    expect(easeSpy).toBeDefined();
 
     const input = getByPlaceholderText(/Ridge, dune, spring/i);
     await user.type(input, "Aukštaitija Thunder");
@@ -58,7 +58,7 @@ describe("Map page", () => {
     await user.click(listItem);
 
     await waitFor(() => {
-      expect(panSpy).toHaveBeenCalledWith({ lat: 55.3, lng: 26.0 });
+      expect(easeSpy).toHaveBeenCalledWith({ center: [26.0, 55.3] });
     });
   });
 
@@ -109,9 +109,9 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole, getByTestId } = renderWithProviders(<MapPage />);
 
-    const mapEl = getByTestId("google-map") as HTMLElement & { __map?: { panTo: jest.Mock } };
-    const panSpy = mapEl.__map?.panTo;
-    expect(panSpy).toBeDefined();
+    const mapEl = getByTestId("map-canvas") as HTMLElement & { __map?: { easeTo: jest.Mock } };
+    const easeSpy = mapEl.__map?.easeTo;
+    expect(easeSpy).toBeDefined();
 
     await user.click(getByRole("button", { name: /Near me/i }));
 
@@ -123,7 +123,7 @@ describe("Map page", () => {
     });
 
     await waitFor(() => {
-      expect(panSpy).toHaveBeenCalledWith({ lat: 54.7, lng: 25.3 });
+      expect(easeSpy).toHaveBeenCalledWith({ center: [25.3, 54.7], zoom: 9 });
     });
   });
 

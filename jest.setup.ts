@@ -1,9 +1,4 @@
 import "@testing-library/jest-dom";
-import type { MutableRefObject } from "react";
-
-// Ensure API keys are not used during tests
-delete process.env.GOOGLE_API_KEY;
-delete process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
 
 jest.mock("next/navigation", () => ({
   useRouter: () => ({
@@ -33,96 +28,119 @@ jest.mock("@tanstack/react-virtual", () => ({
   }
 }));
 
-/* ---------- Google Maps stubs for SacredMap ---------- */
-// eslint-disable-next-line @typescript-eslint/no-require-imports
-const React = require("react");
+/* ---------- MapLibre / react-map-gl stubs (jsdom has no WebGL) ---------- */
+jest.mock("react-map-gl/maplibre", () => {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const React = require("react") as typeof import("react");
 
-Object.defineProperty(globalThis, "google", {
-  value: {
-    maps: {
-      SymbolPath: { CIRCLE: 0 },
-      ControlPosition: { RIGHT_TOP: 3 },
-      GeocoderStatus: { OK: "OK" },
-      Size: class Size {
-        width: number;
-        height: number;
-        constructor(w: number, h: number) {
-          this.width = w;
-          this.height = h;
-        }
-      },
-      Geocoder: class Geocoder {
-        geocode(
-          _request: { address: string },
-          callback: (
-            results: { geometry: { location: { lat: () => number; lng: () => number } } }[] | null,
-            status: string,
-          ) => void,
-        ) {
-          callback(null, "ZERO_RESULTS");
-        }
-      },
-      LatLng: class LatLng {
-        lat: number;
-        lng: number;
-        constructor(lat: number, lng: number) { this.lat = lat; this.lng = lng; }
-      },
-      LatLngBounds: class LatLngBounds {
-        contains() { return true; }
-      },
-    },
-  },
-  writable: true,
+  type Handler = (e?: unknown) => void;
+  type MapProps = {
+    children?: React.ReactNode;
+    onLoad?: Handler;
+    onClick?: Handler;
+    onMouseMove?: Handler;
+    onMouseLeave?: Handler;
+    onMouseDown?: Handler;
+    onMouseUp?: Handler;
+    onTouchStart?: Handler;
+    onTouchMove?: Handler;
+    onTouchEnd?: Handler;
+    onDragStart?: Handler;
+    onZoomStart?: Handler;
+  };
+  type MockFeature = { properties: Record<string, unknown>; geometry: { type: string; coordinates: number[] } };
+
+  const MapEventsContext = React.createContext<MapProps>({});
+
+  const Map = React.forwardRef<unknown, MapProps>(function MockMap(props, ref) {
+    const divRef = React.useRef<HTMLDivElement | null>(null);
+    const mapInstance = React.useRef<Record<string, unknown> | null>(null);
+    if (!mapInstance.current) {
+      mapInstance.current = {
+        easeTo: jest.fn(),
+        flyTo: jest.fn(),
+        getZoom: jest.fn(() => 7),
+        setZoom: jest.fn(),
+        getSource: jest.fn(() => ({ getClusterExpansionZoom: jest.fn(() => Promise.resolve(9)) })),
+        getCanvas: () => divRef.current,
+        getContainer: () => divRef.current,
+      };
+    }
+
+    React.useImperativeHandle(ref, () => mapInstance.current, []);
+
+    const { onLoad } = props;
+    React.useEffect(() => {
+      onLoad?.({ target: mapInstance.current });
+    }, [onLoad]);
+
+    /* Expose the map instance and handlers on the DOM node so tests can drive events. */
+    React.useLayoutEffect(() => {
+      if (!divRef.current) return;
+      Object.assign(divRef.current, {
+        __map: mapInstance.current,
+        __onClick: props.onClick,
+        __onMouseMove: props.onMouseMove,
+        __onMouseLeave: props.onMouseLeave,
+        __onMouseDown: props.onMouseDown,
+        __onMouseUp: props.onMouseUp,
+        __onTouchStart: props.onTouchStart,
+        __onTouchMove: props.onTouchMove,
+        __onTouchEnd: props.onTouchEnd,
+        __onDragStart: props.onDragStart,
+        __onZoomStart: props.onZoomStart,
+      });
+    });
+
+    return React.createElement(
+      MapEventsContext.Provider,
+      { value: props },
+      React.createElement("div", { "data-testid": "map-canvas", ref: divRef }, props.children),
+    );
+  });
+
+  /* Renders each GeoJSON feature as a clickable element, routed through the Map's onClick. */
+  const Source = ({ data, children }: { data?: unknown; children?: React.ReactNode }) => {
+    const { onClick, onMouseMove } = React.useContext(MapEventsContext);
+    const features =
+      data && typeof data === "object" && "features" in data
+        ? ((data as { features: MockFeature[] }).features ?? [])
+        : [];
+    return React.createElement(
+      "div",
+      { "data-testid": "map-source" },
+      features.map((feature, i) => {
+        const event = { features: [{ ...feature, layer: { id: "mock-point-layer" } }] };
+        return React.createElement("div", {
+          key: String(feature.properties.id ?? i),
+          "data-testid": "map-feature",
+          "data-id": feature.properties.id,
+          onClick: () => onClick?.(event),
+          onMouseEnter: () => onMouseMove?.(event),
+        });
+      }),
+      children,
+    );
+  };
+
+  const Marker = ({ latitude, longitude, children }: { latitude: number; longitude: number; children?: React.ReactNode }) =>
+    React.createElement("div", { "data-testid": "map-marker", "data-lat": latitude, "data-lng": longitude }, children);
+
+  const Popup = ({ children }: { children?: React.ReactNode }) =>
+    React.createElement("div", { "data-testid": "map-popup" }, children);
+
+  const Null = () => null;
+
+  return {
+    __esModule: true,
+    default: Map,
+    Map,
+    Source,
+    Layer: Null,
+    Marker,
+    Popup,
+    NavigationControl: Null,
+    AttributionControl: Null,
+  };
 });
 
-jest.mock("@react-google-maps/api", () => ({
-  useJsApiLoader: () => ({ isLoaded: true }),
-  GoogleMap: ({ children, onMouseDown, onMouseUp, onDragStart, onZoomChanged, onLoad }: {
-    children?: React.ReactNode;
-    onMouseDown?: (e: unknown) => void;
-    onMouseUp?: () => void;
-    onDragStart?: () => void;
-    onZoomChanged?: () => void;
-    onLoad?: (map: google.maps.Map) => void;
-  }) => {
-    const divRef = React.useRef(null) as MutableRefObject<HTMLElement | null>;
-    const mapInstanceRef = React.useRef(null) as MutableRefObject<google.maps.Map | null>;
-
-    const ref = React.useCallback((el: HTMLElement | null) => {
-      if (!el) return;
-
-      divRef.current = el;
-      if (!mapInstanceRef.current) {
-        mapInstanceRef.current = {
-          panTo: jest.fn(),
-          setZoom: jest.fn(),
-          getZoom: jest.fn(() => 7),
-          getBounds: jest.fn(() => new globalThis.google.maps.LatLngBounds()),
-          getDiv: () => divRef.current ?? el,
-        } as unknown as google.maps.Map;
-
-        onLoad?.(mapInstanceRef.current);
-      }
-
-      const map = mapInstanceRef.current;
-
-      (el as unknown as Record<string, unknown>).__onMouseDown = onMouseDown;
-      (el as unknown as Record<string, unknown>).__onMouseUp = onMouseUp;
-      (el as unknown as Record<string, unknown>).__onDragStart = onDragStart;
-      (el as unknown as Record<string, unknown>).__onZoomChanged = onZoomChanged;
-      (el as unknown as Record<string, unknown>).__map = map;
-    }, [onDragStart, onLoad, onMouseDown, onMouseUp, onZoomChanged]);
-    return React.createElement("div", { "data-testid": "google-map", ref }, children);
-  },
-  MarkerF: ({ onClick, position }: { onClick?: () => void; position?: { lat: number; lng: number } }) =>
-    React.createElement("div", {
-      "data-testid": "map-marker",
-      onClick,
-      "data-lat": position?.lat,
-      "data-lng": position?.lng,
-    }),
-  MarkerClustererF: ({ children }: { children?: (clusterer: unknown) => React.ReactNode }) => 
-    React.createElement("div", { "data-testid": "marker-clusterer" }, children?.({})),
-  InfoWindowF: ({ children }: { children?: React.ReactNode }) =>
-    React.createElement("div", { "data-testid": "info-window" }, children),
-}));
