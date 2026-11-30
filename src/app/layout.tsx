@@ -5,6 +5,7 @@ import { TopNav } from "@/components/TopNav";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://baltic-gods.lt"),
   title: "Baltic Gods",
   description:
     "An archival atlas of Baltic deities, sacred geography, folk tales, and field reports across Lithuania, Latvia, and Old Prussia.",

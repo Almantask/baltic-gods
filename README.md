@@ -4,7 +4,7 @@ A multilingual digital compendium of Baltic mythology (Lithuanian, Latvian, and 
 
 ## Links
 
-- **Live Site**: [https://almantask.github.io/baltic-gods/](https://almantask.github.io/baltic-gods/)
+- **Live Site**: [https://baltic-gods.lt/](https://baltic-gods.lt/)
 - **Releases**: [https://github.com/Almantask/baltic-gods/releases](https://github.com/Almantask/baltic-gods/releases)
 
 ## Features
