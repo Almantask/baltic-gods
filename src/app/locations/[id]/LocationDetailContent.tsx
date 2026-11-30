@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { SacredMap } from "@/components/SacredMap";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { locationEntryById, findLocationPoint } from "@/content/locations";
 import { deityBySlug } from "@/content/deities";
 import { auraPalette } from "@/lib/constants";
@@ -28,105 +29,134 @@ export function LocationDetailContent({ id }: { id: string }) {
   const LocationContent = entry.contentByLang[language] ?? entry.Content;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
+      <Breadcrumbs
+        items={[
+          { label: strings.nav.home, href: "/" },
+          { label: strings.nav.map, href: "/map" },
+          { label: location.name },
+        ]}
+      />
+
       <section
-        className="relative overflow-hidden rounded-3xl border border-white/10 px-8 py-12 shadow-2xl"
+        className="relative overflow-hidden rounded-xl border border-[var(--border-warm)] px-7 py-10 shadow-2xl sm:px-10 sm:py-12"
         style={{
-          backgroundImage: `linear-gradient(130deg, rgba(5,7,8,0.92), rgba(5,7,8,0.86)), radial-gradient(circle at 12% 18%, ${aura}33, transparent 38%), radial-gradient(circle at 80% 10%, ${aura}24, transparent 32%)`,
+          backgroundImage: `linear-gradient(130deg, rgba(6,9,8,0.94), rgba(10,15,13,0.88)), radial-gradient(circle at 12% 18%, ${aura}33, transparent 42%), radial-gradient(circle at 85% 12%, ${aura}24, transparent 36%)`,
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-black/70" />
+        <span
+          aria-hidden="true"
+          className="absolute inset-x-0 top-0 h-[2px]"
+          style={{ background: `linear-gradient(90deg, transparent, ${aura}, transparent)` }}
+        />
+
         <div className="relative flex flex-col gap-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[0.7rem] uppercase tracking-[0.25em] text-amber-100">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="rounded-md border border-amber-200/35 bg-amber-200/10 px-2.5 py-1 font-semibold uppercase tracking-[0.2em] text-amber-100">
               {strings.location.overview}
             </span>
-            <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-amber-50">
+            <span className="rounded-md border border-[var(--border-warm)] bg-white/[0.04] px-2.5 py-1 text-amber-50">
               {strings.map.categories[meta.siteType] ?? meta.siteType}
             </span>
-            <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-200">
+            <span className="rounded-md border border-[var(--moss)] bg-[#19241e]/80 px-2.5 py-1 text-[var(--moss-text)]">
               {strings.location.regions[meta.region] ?? meta.region}
             </span>
           </div>
+
           <h1 className="text-4xl font-semibold text-amber-50 sm:text-5xl">
             {location.name}
           </h1>
-          <p className="max-w-3xl text-lg text-zinc-200">
+
+          <p className="max-w-3xl text-lg leading-relaxed text-zinc-200">
             {meta.description[language] ?? meta.description.en}
           </p>
-          <div className="mt-1 flex flex-wrap gap-2 text-xs text-zinc-200">
-            <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1">
+
+          <div className="mt-1 flex flex-wrap gap-3 text-xs text-[var(--sand-muted)]">
+            <span className="rounded-md border border-[var(--border-warm)] bg-black/40 px-3 py-1 font-mono">
               {strings.location.coordinates}: {coordinates}
             </span>
-            <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 capitalize">
+            <span className="rounded-md border border-[var(--border-warm)] bg-black/40 px-3 py-1 capitalize">
               {strings.location.aura}: {strings.location.auraNames[meta.aura] ?? meta.aura}
             </span>
           </div>
         </div>
       </section>
 
-      <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div className="space-y-4">
-          <div className="glass rounded-3xl p-6">
+      <div className="grid items-start gap-6 lg:grid-cols-[1.25fr_0.75fr]">
+        <div className="space-y-5">
+          <div className="glass rounded-xl p-6">
             <h2 className="text-xl font-semibold text-amber-100">
               {strings.location.significance}
             </h2>
-            <p className="mt-3 text-zinc-200">
+            <p className="mt-3 leading-relaxed text-zinc-200">
               {meta.significance[language] ?? meta.significance.en}
             </p>
           </div>
-          <div className="glass rounded-3xl p-6">
+          <div className="glass rounded-xl p-6 sm:p-8">
             <h2 className="text-xl font-semibold text-amber-100">
               {strings.location.lore}
             </h2>
-            <div className="mt-3 prose prose-invert max-w-none">
+            <div className="editorial-prose mt-4">
               <LocationContent />
             </div>
           </div>
         </div>
-        <div className="glass flex flex-col gap-3 rounded-3xl p-6">
+
+        <div className="glass flex flex-col gap-4 rounded-xl p-6 lg:sticky lg:top-24">
           <h3 className="text-lg font-semibold text-amber-100">
             {strings.location.overview}
           </h3>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-            <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-zinc-200">
-              <p className="text-amber-100">{strings.location.region}</p>
-              <p>{strings.location.regions[meta.region] ?? meta.region}</p>
+          <dl className="divide-y divide-[var(--border-warm)] text-sm">
+            <div className="py-2.5 first:pt-0">
+              <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200/85">
+                {strings.location.region}
+              </dt>
+              <dd className="mt-1 text-zinc-200">
+                {strings.location.regions[meta.region] ?? meta.region}
+              </dd>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-zinc-200">
-              <p className="text-amber-100">{strings.location.siteType}</p>
-              <p>{strings.map.categories[meta.siteType] ?? meta.siteType}</p>
+            <div className="py-2.5">
+              <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200/85">
+                {strings.location.siteType}
+              </dt>
+              <dd className="mt-1 text-zinc-200">
+                {strings.map.categories[meta.siteType] ?? meta.siteType}
+              </dd>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-zinc-200">
-              <p className="text-amber-100">{strings.location.coordinates}</p>
-              <p>{coordinates}</p>
+            <div className="py-2.5">
+              <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200/85">
+                {strings.location.coordinates}
+              </dt>
+              <dd className="mt-1 font-mono text-xs text-zinc-200">{coordinates}</dd>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-zinc-200">
-              <p className="text-amber-100">{strings.location.deityLink}</p>
-              <p>{deity?.meta.name ?? meta.deity}</p>
+            <div className="py-2.5 last:pb-0">
+              <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200/85">
+                {strings.location.deityLink}
+              </dt>
+              <dd className="mt-1 text-zinc-200">{deity?.meta.name ?? meta.deity}</dd>
             </div>
-          </div>
+          </dl>
           {deity && (
             <Link
               href={`/pantheon/${deity.meta.slug}?location=${meta.id}`}
-              className="inline-flex items-center justify-center rounded-full border border-amber-200/50 bg-amber-200/10 px-4 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-200/20"
+              className="inline-flex items-center justify-center rounded-md border border-amber-200/45 bg-amber-200/10 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-amber-100 transition hover:bg-amber-200/20"
             >
-              {strings.location.openDeity}
+              {strings.location.openDeity} →
             </Link>
           )}
         </div>
       </div>
 
-      <div className="glass rounded-3xl p-6">
+      <div className="glass rounded-xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h3 className="text-lg font-semibold text-amber-100">
             {strings.location.mapPreview}
           </h3>
           <Link
             href="/map"
-            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.18em] text-amber-50 transition hover:border-amber-200/40"
+            className="rounded-md border border-[var(--border-warm)] bg-white/[0.04] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-amber-100 transition hover:border-amber-200/45"
           >
-            {strings.location.backToMap}
+            ← {strings.location.backToMap}
           </Link>
         </div>
         <div className="mt-4">
@@ -140,37 +170,35 @@ export function LocationDetailContent({ id }: { id: string }) {
       </div>
 
       {(meta.references ?? []).length > 0 && (
-        <div className="flex flex-col gap-3 rounded-3xl border border-white/10 bg-gradient-to-r from-black/70 via-zinc-900/50 to-black/70 px-6 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <span className="text-xs uppercase tracking-[0.2em] text-zinc-400">
-            {strings.deity.references}:
-          </span>
-          <div className="flex flex-wrap gap-2">
-            {(meta.references ?? []).map((ref) => {
+        <section className="glass rounded-xl p-6">
+          <h3 className="text-base font-semibold text-amber-100">
+            {strings.deity.references}
+          </h3>
+          <ol className="mt-4 grid grid-cols-1 gap-x-8 gap-y-2 text-xs leading-relaxed text-zinc-300 md:grid-cols-2">
+            {(meta.references ?? []).map((ref, idx) => {
               const formatted = formatReference(ref, language);
-              if (formatted.url) {
-                return (
-                  <a
-                    key={ref}
-                    href={formatted.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-md border border-amber-200/20 bg-amber-200/10 px-2 py-1 text-[10px] text-amber-200 transition hover:bg-amber-200/20"
-                  >
-                    {formatted.text} ↗
-                  </a>
-                );
-              }
               return (
-                <span
-                  key={ref}
-                  className="rounded-md border border-white/5 bg-white/5 px-2 py-1 text-[10px] text-zinc-400"
-                >
-                  {formatted.text}
-                </span>
+                <li key={`${ref}-${idx}`} className="flex items-start gap-2">
+                  <span className="w-5 shrink-0 font-mono text-amber-200/65">
+                    {String(idx + 1).padStart(2, "0")}.
+                  </span>
+                  {formatted.url ? (
+                    <a
+                      href={formatted.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-amber-100/90 underline decoration-amber-200/35 underline-offset-4 transition hover:text-amber-200"
+                    >
+                      {formatted.text} ↗
+                    </a>
+                  ) : (
+                    <span>{formatted.text}</span>
+                  )}
+                </li>
               );
             })}
-          </div>
-        </div>
+          </ol>
+        </section>
       )}
     </div>
   );

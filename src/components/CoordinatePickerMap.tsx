@@ -10,6 +10,7 @@ import {
 } from "react-map-gl/maplibre";
 import clsx from "clsx";
 import {
+  ensureMapLibreWorker,
   MAP_CENTER,
   MAX_BOUNDS,
   MAX_ZOOM,
@@ -17,6 +18,8 @@ import {
   SACRED_DARK_STYLE,
 } from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
+
+ensureMapLibreWorker();
 
 const LONG_PRESS_DURATION_MS = 2000;
 

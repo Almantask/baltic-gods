@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { StoryCard } from "@/components/StoryCard";
+import { JuostaDivider } from "@/components/BalticMotifs";
 import { useTranslation } from "@/lib/i18n";
 import { filterStories } from "@/lib/search";
 
@@ -13,24 +14,29 @@ export default function StoriesPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-2 border-b border-white/10 pb-4">
-        <p className="text-xs uppercase tracking-[0.3em] text-amber-200">
+      <div className="flex flex-col gap-2">
+        <p className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-200">
           {strings.stories.title}
         </p>
-        <h1 className="text-4xl font-semibold text-amber-50">
+        <h1 className="text-4xl font-semibold text-amber-50 sm:text-5xl">
           {strings.stories.legendsAndTales}
         </h1>
-        <p className="text-zinc-300">
-          {filtered.length} {filtered.length === 1 ? strings.stories.storyFound : strings.stories.storiesFound}
+        <p className="max-w-2xl text-sm text-[var(--sand-muted)]">
+          {strings.stories.intro} · {filtered.length}{" "}
+          {filtered.length === 1 ? strings.stories.storyFound : strings.stories.storiesFound}
         </p>
       </div>
 
-      <label className="block text-sm text-zinc-200">
-        <span>{strings.stories.searchPlaceholder}</span>
+      <JuostaDivider />
+
+      <label className="block max-w-xl text-sm text-zinc-200">
+        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--sand-muted)]">
+          {strings.stories.searchPlaceholder}
+        </span>
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="mt-2 w-full rounded-2xl border border-white/10 bg-white/5 px-3 py-3 text-amber-50 placeholder:text-zinc-500 focus:border-amber-200 focus:outline-none"
+          className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#0b100e]/85 px-4 py-2.5 text-sm text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
           placeholder={strings.stories.inputPlaceholder}
         />
       </label>

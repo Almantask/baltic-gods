@@ -17,6 +17,7 @@ import {
 import type { GeoJSONSource } from "maplibre-gl";
 import { ALL_CATEGORIES, locationCategories, auraPalette, toggleCategoryFocus } from "@/lib/constants";
 import {
+  ensureMapLibreWorker,
   MAP_CENTER,
   MAP_FONT_BOLD,
   MAX_BOUNDS,
@@ -26,6 +27,8 @@ import {
 } from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
 import type { LocationPoint, SiteCategory } from "@/types/content";
+
+ensureMapLibreWorker();
 
 const SOURCE_ID = "sacred-locations";
 const CLUSTER_LAYER_ID = "sacred-clusters";
@@ -39,8 +42,8 @@ const clusterLayer: LayerProps = {
   type: "circle",
   filter: ["has", "point_count"],
   paint: {
-    "circle-color": "#1b231f",
-    "circle-opacity": 0.92,
+    "circle-color": "#161f1a",
+    "circle-opacity": 0.94,
     "circle-stroke-color": auraPalette.amber,
     "circle-stroke-width": 1.5,
     "circle-radius": ["step", ["get", "point_count"], 14, 10, 18, 50, 22],
@@ -67,8 +70,8 @@ const pointLayer: LayerProps = {
   paint: {
     "circle-color": ["get", "color"],
     "circle-radius": 7,
-    "circle-stroke-color": "#ffffff",
-    "circle-stroke-width": 1,
+    "circle-stroke-color": "#e7e0d0",
+    "circle-stroke-width": 1.25,
   },
 };
 
@@ -137,6 +140,13 @@ export function SacredMap({
   const isControlled = hiddenCategoriesProp !== undefined;
   const hiddenCategories = isControlled ? hiddenCategoriesProp : hiddenCategoriesInternal;
 
+  const displayedCategories = useMemo<SiteCategory[]>(() => {
+    if (locations.length === 0 || locations.length >= 25) return ALL_CATEGORIES;
+    const present = new Set(locations.map((loc) => loc.siteType));
+    const subset = ALL_CATEGORIES.filter((cat) => present.has(cat));
+    return subset.length > 0 ? subset : ALL_CATEGORIES;
+  }, [locations]);
+
   const visibleLocations = useMemo(
     () => hiddenCategories.size === 0
       ? locations
@@ -199,8 +209,8 @@ export function SacredMap({
       paint: {
         "circle-color": ["get", "color"],
         "circle-radius": 10,
-        "circle-stroke-color": "#ffffff",
-        "circle-stroke-width": 2,
+        "circle-stroke-color": "#f3dfb1",
+        "circle-stroke-width": 2.5,
       },
     }),
     [selectedLocationId],
@@ -277,8 +287,8 @@ export function SacredMap({
     <div
       ref={containerRef}
       className={clsx(
-        "sacred-map-container relative overflow-hidden border border-white/10 shadow-2xl",
-        isFullscreen ? "h-full w-full" : compact ? "h-80 rounded-3xl" : "h-[520px] rounded-3xl",
+        "sacred-map-container relative overflow-hidden border border-[var(--border-warm)] bg-[#070b09] shadow-2xl",
+        isFullscreen ? "h-full w-full" : compact ? "h-80 rounded-xl" : "h-[540px] rounded-xl",
       )}
     >
       <MapGL
@@ -318,7 +328,7 @@ export function SacredMap({
           <Marker longitude={userLocation[1]} latitude={userLocation[0]} anchor="center">
             <span
               aria-hidden="true"
-              className="block h-3.5 w-3.5 rounded-full border-2 border-white bg-sky-400 shadow-[0_0_0_6px_rgba(56,189,248,0.25)]"
+              className="block h-3.5 w-3.5 rounded-full border-2 border-amber-50 bg-sky-400 shadow-[0_0_0_6px_rgba(56,189,248,0.25)]"
             />
           </Marker>
         )}
@@ -335,46 +345,51 @@ export function SacredMap({
           >
             <div className="min-w-[180px] text-xs">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-semibold text-amber-50">{hoveredLocation.name}</p>
-                <span className="rounded-full bg-white/10 px-2 py-0.5 text-[0.65rem] uppercase tracking-wide text-zinc-300">
-                  {hoveredLocation.region}
+                <p className="font-serif font-semibold text-amber-50">{hoveredLocation.name}</p>
+                <span className="rounded bg-white/10 px-2 py-0.5 text-[0.7rem] uppercase tracking-wide text-zinc-300">
+                  {strings.location.regions[hoveredLocation.region] ?? hoveredLocation.region}
                 </span>
               </div>
-              <p className="mt-1 text-zinc-300">{hoveredLocationCategory}</p>
-              <p className="mt-1 text-zinc-400">{hoveredLocation.description}</p>
+              <p className="mt-1 text-amber-200/80">{hoveredLocationCategory}</p>
+              <p className="mt-1 line-clamp-3 text-zinc-300">{hoveredLocation.description}</p>
             </div>
           </Popup>
         )}
       </MapGL>
 
       {!mapLoaded && (
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-b from-zinc-900/70 to-black/80">
-          <span className="text-sm text-zinc-400">Loading map…</span>
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-b from-[#0b100e]/85 to-[#050708]/90">
+          <span className="text-sm tracking-wide text-[var(--sand-muted)]">Loading map…</span>
         </div>
       )}
 
       {!compact && !hideLegend && (
-        <div className="absolute left-3 top-3 flex flex-col rounded-xl border border-white/10 bg-black/70 backdrop-blur">
+        <div className="absolute left-3 top-3 flex max-w-[235px] flex-col rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/88 shadow-xl backdrop-blur-md">
           <button
             type="button"
             onClick={() => setLegendCollapsed((prev) => !prev)}
             aria-expanded={!legendCollapsed}
             aria-label={legendCollapsed ? strings.map.showLegend : strings.map.hideLegend}
-            className="flex items-center gap-1 px-2 py-1.5 text-[0.6rem] text-zinc-300 hover:bg-white/10 focus:outline-none focus:ring-1 focus:ring-white/20"
+            className="flex items-center justify-between gap-2 px-3 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-amber-100/90 transition hover:bg-white/5"
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 20 20"
-              fill="currentColor"
-              className={clsx("h-3 w-3 transition-transform", legendCollapsed && "-rotate-90")}
-            >
-              <path fillRule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clipRule="evenodd" />
-            </svg>
-            {strings.map.legendToggle}
+            <span className="flex items-center gap-1.5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                className={clsx("h-3.5 w-3.5 text-amber-200/75 transition-transform", legendCollapsed && "-rotate-90")}
+              >
+                <path fillRule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clipRule="evenodd" />
+              </svg>
+              {strings.map.legendToggle}
+            </span>
+            {hiddenCategories.size > 0 && (
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-300" aria-hidden="true" />
+            )}
           </button>
           {!legendCollapsed && (
-            <div className="flex flex-col gap-1 px-2 pb-1.5">
-              {ALL_CATEGORIES.map((category) => {
+            <div className="custom-scrollbar flex max-h-[250px] flex-col gap-0.5 overflow-y-auto border-t border-[var(--border-warm)] px-2 py-1.5">
+              {displayedCategories.map((category) => {
                 const color = locationCategories[category];
                 const isHidden = hiddenCategories.has(category);
                 return (
@@ -384,15 +399,15 @@ export function SacredMap({
                     onClick={() => toggleCategory(category)}
                     aria-pressed={!isHidden}
                     className={clsx(
-                      "flex items-center gap-1.5 rounded-md px-1 py-0.5 text-left transition-opacity hover:bg-white/10 focus:outline-none focus:ring-1 focus:ring-white/20",
+                      "flex items-center gap-2 rounded px-1.5 py-1 text-left transition hover:bg-white/10",
                       isHidden ? "opacity-40" : "opacity-100",
                     )}
                   >
                     <span
-                      className="inline-block h-2 w-2 shrink-0 rounded-full"
+                      className="inline-block h-2.5 w-2.5 shrink-0 rounded-full ring-1 ring-white/25"
                       style={{ backgroundColor: color }}
                     />
-                    <span className="text-[0.6rem] leading-tight text-zinc-300">
+                    <span className="text-xs leading-snug text-zinc-200">
                       {strings.map.categories[category]}
                     </span>
                   </button>
@@ -407,17 +422,17 @@ export function SacredMap({
               disabled={nearMeLoading}
               aria-pressed={nearMeActive}
               className={clsx(
-                "flex items-center gap-1.5 rounded-b-xl border-t px-2 py-1.5 text-xs transition focus:outline-none focus:ring-1 focus:ring-white/20",
+                "flex items-center gap-2 rounded-b-lg border-t px-3 py-2 text-xs font-semibold transition",
                 nearMeActive
-                  ? "border-amber-200/50 bg-amber-200/20 font-semibold text-amber-100"
-                  : "border-white/10 text-zinc-300 hover:bg-white/10",
+                  ? "border-amber-200/40 bg-amber-200/15 text-amber-100"
+                  : "border-[var(--border-warm)] text-zinc-200 hover:bg-white/10",
               )}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 20 20"
                 fill="currentColor"
-                className="h-3.5 w-3.5"
+                className="h-3.5 w-3.5 shrink-0 text-amber-200/80"
               >
                 <path fillRule="evenodd" d="m9.69 18.933.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 0 0 .281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 1 0 3 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 0 0 2.274 1.765 11.842 11.842 0 0 0 .976.544l.062.029.018.008.006.003ZM10 11.25a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z" clipRule="evenodd" />
               </svg>
@@ -432,8 +447,8 @@ export function SacredMap({
           onClick={toggleFullscreen}
           aria-label={isFullscreen ? strings.map.exitFullscreen : strings.map.fullscreen}
           className={clsx(
-            "absolute right-3 top-3 flex items-center justify-center rounded-xl border border-white/10 bg-black/70 p-2 backdrop-blur",
-            "text-zinc-300 hover:bg-white/10 focus:outline-none focus:ring-1 focus:ring-white/20",
+            "absolute right-3 top-3 flex items-center justify-center rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/85 p-2 shadow-lg backdrop-blur-md",
+            "text-zinc-200 transition hover:border-amber-200/40 hover:text-amber-100",
           )}
         >
           {isFullscreen ? (

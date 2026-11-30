@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Providers } from "@/components/Providers";
 import { TopNav } from "@/components/TopNav";
+import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Baltic Gods",
   description:
-    "A dark editorial atlas of Baltic deities, sacred geography, and field reports.",
+    "An archival atlas of Baltic deities, sacred geography, folk tales, and field reports across Lithuania, Latvia, and Old Prussia.",
 };
 
 export default function RootLayout({
@@ -16,12 +17,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[var(--bg)] text-[var(--sand)] antialiased">
+      <body className="flex min-h-screen flex-col bg-[var(--bg)] text-[var(--sand)] antialiased">
         <Providers>
           <TopNav />
-          <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-6 pb-16 pt-6">
+          <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-6 pb-8 pt-6">
             {children}
           </main>
+          <Footer />
         </Providers>
       </body>
     </html>

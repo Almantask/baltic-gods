@@ -363,8 +363,8 @@ export const laimaMeta: DeityMeta = {
   accent: "#9cc29b",
   altNames: {
     en: "Laima, Laimė (Abstract)",
-    lt: "Laima, Laimė (abstrakti), Laimė (Abstract)",
-    lv: "Laima, Laime (abstrakta), Laimė (Abstract)",
+    lt: "Laima, Laimė",
+    lv: "Laima, Laime",
   },
   keywords: [
     "fate",

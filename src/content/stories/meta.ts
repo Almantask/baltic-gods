@@ -408,7 +408,7 @@ export const egleQueenOfSerpentsMeta: StoryMeta = {
     lt: "Jauna mergaitė atrandą gyvatę savo lino marškinėlių rankove, ištekinama už Žilvino žalčių karaliaus ir brolių išdavystės paverčiama egle.",
     lv: "Jauna sieviete atrod čūsku savā linu krekla piedurknē, apprecas ar Žilvinu zalkšu karali un brāļu nodevības dēļ pārvēršas par egli.",
   },
-  beings: ["velnias"],
+  beings: ["egle", "zaltys"],
   locationIds: ["druskininkai-mist"],
   locations: [{ en: "Nemunas River", lt: "Nemunas", lv: "Nemuna upe" }, { en: "Baltic Sea", lt: "Baltijos jūra", lv: "Baltijas jūra" }],
   regionDetails: {
@@ -429,7 +429,7 @@ export const egleQueenOfSerpentsMeta: StoryMeta = {
   references: [
     "Jonas Basanavičius: Lietuviškos pasakos (1898–1902)",
     "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
-    "Visuotinė lietuvių enciklopedija (https://www.vle.lt/straipsnis/velnias/)"
+    "Visuotinė lietuvių enciklopedija (https://www.vle.lt/straipsnis/egle-zalciu-karaliene/)"
   ],
 };
 

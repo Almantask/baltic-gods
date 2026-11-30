@@ -10,10 +10,17 @@
 :root {
   --bg: #050708;
   --charcoal: #0c110f;
+  --surface: #0e1411;
   --moss: #2f3f36;
+  --moss-soft: #6b8d70;
+  --moss-text: #9bb8a0;
   --amber: #d6a74f;
+  --amber-bright: #e7c278;
   --mist: #7aa0a9;
   --sand: #e7e0d0;
+  --sand-muted: #b3aa98;
+  --border-warm: rgba(231, 224, 208, 0.12);
+  --border-amber: rgba(214, 167, 79, 0.34);
   color-scheme: dark;
 }
 
@@ -27,15 +34,33 @@
 }
 
 body {
+  position: relative;
   min-height: 100vh;
-  background: radial-gradient(circle at 20% 20%, rgba(81, 104, 88, 0.15), transparent 40%),
-    radial-gradient(circle at 80% 0%, rgba(210, 167, 79, 0.14), transparent 35%),
-    radial-gradient(circle at 50% 80%, rgba(92, 118, 134, 0.12), transparent 40%),
-    linear-gradient(180deg, #0a0f0d 0%, #050708 60%, #020303 100%);
+  background: radial-gradient(circle at 18% 12%, rgba(47, 63, 54, 0.24), transparent 42%),
+    radial-gradient(circle at 84% 4%, rgba(214, 167, 79, 0.13), transparent 36%),
+    radial-gradient(circle at 50% 85%, rgba(122, 160, 169, 0.1), transparent 44%),
+    linear-gradient(180deg, #0a0f0d 0%, #060908 55%, #030505 100%);
+  background-attachment: fixed;
   color: var(--sand);
   font-family: var(--font-sans);
   line-height: 1.7;
   letter-spacing: 0.01em;
+}
+
+/* Subtle archival linen/charcoal grain */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
 }
 
 h1,
@@ -43,7 +68,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-serif);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.015em;
 }
 
 a {
@@ -51,14 +76,223 @@ a {
   text-decoration: none;
 }
 
-.glow-border {
-  box-shadow: 0 0 40px rgba(214, 167, 79, 0.12);
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid rgba(214, 167, 79, 0.7);
+  outline-offset: 2px;
 }
 
+.glow-border {
+  box-shadow: 0 0 36px rgba(214, 167, 79, 0.11);
+}
+
+/* Archival monograph panel */
 .glass {
-  background: rgba(12, 16, 14, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(180deg, rgba(16, 22, 19, 0.86) 0%, rgba(9, 13, 11, 0.9) 100%);
+  border: 1px solid var(--border-warm);
+  box-shadow:
+    inset 0 1px 0 rgba(231, 224, 208, 0.05),
+    0 18px 50px rgba(0, 0, 0, 0.42);
+}
+
+/* Framed specimen card with subtle double-rule feel on hover */
+.baltic-card {
+  background: linear-gradient(180deg, rgba(16, 22, 19, 0.78) 0%, rgba(9, 12, 11, 0.92) 100%);
+  border: 1px solid var(--border-warm);
+  box-shadow:
+    inset 0 1px 0 rgba(231, 224, 208, 0.045),
+    0 12px 32px rgba(0, 0, 0, 0.34);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.baltic-card:hover {
+  border-color: var(--border-amber);
+  box-shadow:
+    inset 0 1px 0 rgba(214, 167, 79, 0.14),
+    0 16px 38px rgba(0, 0, 0, 0.46),
+    0 0 28px rgba(214, 167, 79, 0.07);
+}
+
+/* ---------- Editorial MDX & Story Prose Typography ---------- */
+.editorial-prose {
+  color: #ddd6c6;
+  font-size: 1.035rem;
+  line-height: 1.82;
+}
+
+.editorial-prose > * + * {
+  margin-top: 1.1rem;
+}
+
+.editorial-prose h2 {
+  margin-top: 2.35rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid rgba(214, 167, 79, 0.22);
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #f4e2bc;
+}
+
+.editorial-prose h2:first-child {
+  margin-top: 0;
+}
+
+.editorial-prose h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #ebd5a9;
+}
+
+.editorial-prose h4 {
+  margin-top: 1.35rem;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #e7e0d0;
+}
+
+.editorial-prose p {
+  margin-top: 0;
+  margin-bottom: 1.15rem;
+}
+
+.editorial-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.editorial-prose strong {
+  color: #f5ecdc;
+  font-weight: 600;
+}
+
+.editorial-prose em {
+  color: #e9dec7;
+  font-style: italic;
+}
+
+.editorial-prose ul {
+  margin-top: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.35rem;
+  list-style: none;
+}
+
+.editorial-prose ul > li {
+  position: relative;
+  padding-left: 0.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.editorial-prose ul > li::before {
+  content: "◆";
+  position: absolute;
+  left: -1.1rem;
+  top: 0.32rem;
+  font-size: 0.52rem;
+  color: rgba(214, 167, 79, 0.78);
+}
+
+.editorial-prose ol {
+  margin-top: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+
+.editorial-prose ol > li {
+  margin-bottom: 0.6rem;
+  padding-left: 0.25rem;
+}
+
+.editorial-prose ol > li::marker {
+  color: rgba(214, 167, 79, 0.8);
+  font-weight: 600;
+}
+
+.editorial-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1.25rem;
+  border-left: 2px solid var(--amber);
+  background: rgba(214, 167, 79, 0.05);
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+  color: #ede4cf;
+}
+
+.editorial-prose a {
+  color: var(--amber-bright);
+  text-decoration: underline;
+  text-decoration-color: rgba(214, 167, 79, 0.4);
+  text-underline-offset: 3px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.editorial-prose a:hover {
+  color: #f8e5b8;
+  text-decoration-color: rgba(248, 229, 184, 0.8);
+}
+
+.editorial-prose hr {
+  margin: 2rem 0;
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(214, 167, 79, 0.32), transparent);
+}
+
+.editorial-prose code {
+  font-size: 0.88em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  background: rgba(231, 224, 208, 0.08);
+  color: #f3dfb1;
+}
+
+/* Folk tale drop cap */
+.story-prose > p:first-of-type::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 3.4rem;
+  line-height: 0.84;
+  font-weight: 600;
+  padding-right: 0.6rem;
+  padding-top: 0.22rem;
+  color: var(--amber);
+}
+
+/* ---------- Custom Dark Archival Scrollbar ---------- */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(214, 167, 79, 0.35) rgba(12, 17, 15, 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(12, 17, 15, 0.5);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(214, 167, 79, 0.32);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 167, 79, 0.55);
 }
 
 .sacred-map-container:fullscreen,
@@ -75,31 +309,31 @@ a {
 }
 
 .sacred-map-popup .maplibregl-popup-content {
-  background: rgba(12, 17, 15, 0.95);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 0.75rem;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
-  padding: 0.6rem 0.75rem;
+  background: rgba(12, 17, 15, 0.96);
+  border: 1px solid rgba(214, 167, 79, 0.24);
+  border-radius: 0.625rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  padding: 0.65rem 0.8rem;
   color: var(--sand);
 }
 
 .sacred-map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip {
-  border-top-color: rgba(12, 17, 15, 0.95);
+  border-top-color: rgba(12, 17, 15, 0.96);
 }
 
 .sacred-map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip {
-  border-bottom-color: rgba(12, 17, 15, 0.95);
+  border-bottom-color: rgba(12, 17, 15, 0.96);
 }
 
 .maplibregl-ctrl-group {
-  background: rgba(0, 0, 0, 0.7) !important;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 0.75rem !important;
+  background: rgba(10, 15, 13, 0.82) !important;
+  border: 1px solid rgba(231, 224, 208, 0.14);
+  border-radius: 0.5rem !important;
   overflow: hidden;
 }
 
 .maplibregl-ctrl-group button + button {
-  border-top-color: rgba(255, 255, 255, 0.1) !important;
+  border-top-color: rgba(231, 224, 208, 0.12) !important;
 }
 
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
@@ -107,12 +341,12 @@ a {
 }
 
 .maplibregl-ctrl-group button:hover {
-  background-color: rgba(255, 255, 255, 0.1) !important;
+  background-color: rgba(214, 167, 79, 0.14) !important;
 }
 
 .maplibregl-ctrl-attrib,
 .maplibregl-ctrl-attrib.maplibregl-compact {
-  background: rgba(0, 0, 0, 0.6) !important;
+  background: rgba(10, 15, 13, 0.72) !important;
   color: #a1a1aa;
 }
 

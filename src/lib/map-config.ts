@@ -1,5 +1,23 @@
+import * as maplibregl from "maplibre-gl";
 import type { ExpressionSpecification, StyleSpecification } from "maplibre-gl";
 import { mapBounds } from "@/lib/constants";
+
+let workerConfigured = false;
+
+/**
+ * Configures MapLibre GL JS v6 to load its ESM web worker from `/maplibre/`,
+ * where both `maplibre-gl-worker.mjs` and its sibling `maplibre-gl-shared.mjs`
+ * are synced during `npm run generate`. Prevents MIME-type 404 failures in
+ * Next.js static exports (`output: "export"`).
+ */
+export function ensureMapLibreWorker() {
+  if (workerConfigured || typeof window === "undefined") return;
+  workerConfigured = true;
+  if (typeof maplibregl.setWorkerUrl === "function") {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+    maplibregl.setWorkerUrl(`${basePath}/maplibre/maplibre-gl-worker.mjs`);
+  }
+}
 
 /**
  * Shared configuration for the MapLibre-based maps (SacredMap, CoordinatePickerMap).

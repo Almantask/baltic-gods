@@ -221,11 +221,28 @@ export const deities: DeityEntry[] = Object.values(deityBySlug);
   console.log(`✓ Generated ${outPath}`);
 }
 
+function copyMapLibreAssets() {
+  const distDir = path.join(process.cwd(), 'node_modules', 'maplibre-gl', 'dist');
+  const outDir = path.join(process.cwd(), 'public', 'maplibre');
+  const files = ['maplibre-gl-worker.mjs', 'maplibre-gl-shared.mjs'];
+
+  if (!fs.existsSync(distDir)) return;
+  fs.mkdirSync(outDir, { recursive: true });
+  for (const file of files) {
+    const src = path.join(distDir, file);
+    if (fs.existsSync(src)) {
+      fs.copyFileSync(src, path.join(outDir, file));
+    }
+  }
+  console.log(`✓ Synced MapLibre worker assets to ${outDir}`);
+}
+
 function run() {
   console.log("Generating content indexes...");
   generateStoriesIndex();
   generateLocationsIndex();
   generateDeitiesIndex();
+  copyMapLibreAssets();
   console.log("Done!");
 }
 

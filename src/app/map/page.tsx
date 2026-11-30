@@ -4,6 +4,7 @@ import { useCallback, useMemo, useState, useRef } from "react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { SacredMap } from "@/components/SacredMap";
 import { LeyIndexCard } from "@/components/LeyIndexCard";
+import { JuostaDivider } from "@/components/BalticMotifs";
 import { useTranslation } from "@/lib/i18n";
 import { searchLocations } from "@/lib/search";
 import { haversineDistance, NEAR_ME_RADIUS_KM } from "@/lib/geo";
@@ -38,7 +39,7 @@ export default function MapPage() {
   const rowVirtualizer = useVirtualizer({
     count: visibleLocations.length,
     getScrollElement: () => parentRef.current,
-    estimateSize: () => 90,
+    estimateSize: () => 116,
     overscan: 5,
   });
 
@@ -76,24 +77,29 @@ export default function MapPage() {
   return (
     <div className="space-y-6">
       <div className="flex flex-col gap-2">
-        <p className="text-xs uppercase tracking-[0.3em] text-amber-200">
+        <p className="text-xs font-semibold uppercase tracking-[0.28em] text-amber-200">
           {strings.map.legend}
         </p>
-        <h1 className="text-4xl font-semibold text-amber-50">{strings.map.title}</h1>
-        <p className="text-zinc-300">{strings.map.markerAction}</p>
+        <h1 className="text-4xl font-semibold text-amber-50 sm:text-5xl">{strings.map.title}</h1>
+        <p className="text-sm text-[var(--sand-muted)]">{strings.map.markerAction}</p>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
-        <div className="space-y-3">
-          <label className="block text-sm text-zinc-200">
-            <span>{strings.map.searchPlaceholder}</span>
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              className="mt-2 w-full rounded-2xl border border-white/10 bg-white/5 px-3 py-3 text-amber-50 placeholder:text-zinc-500 focus:border-amber-200 focus:outline-none"
-              placeholder="Ridge, dune, spring..."
-            />
-          </label>
+      <JuostaDivider />
+
+      <label className="block text-sm text-zinc-200">
+        <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--sand-muted)]">
+          {strings.map.searchPlaceholder}
+        </span>
+        <input
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#0b100e]/85 px-4 py-2.5 text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
+          placeholder="Ridge, dune, spring..."
+        />
+      </label>
+
+      <div className="grid items-start gap-6 lg:grid-cols-[1fr_360px]">
+        <div>
           <SacredMap
             locations={nearFiltered}
             selectedLocationId={effectiveSelected}
@@ -107,21 +113,27 @@ export default function MapPage() {
             userLocation={userLocation}
           />
         </div>
-        <aside className="glass flex flex-col gap-4 rounded-3xl p-5">
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-            <p className="text-xs uppercase tracking-[0.2em] text-amber-200">
-              {strings.map.legend}
-            </p>
-            <div 
+
+        <aside className="glass flex flex-col gap-4 rounded-xl p-4">
+          <div>
+            <div className="flex items-center justify-between border-b border-[var(--border-warm)] pb-2.5">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">
+                {strings.map.legend}
+              </p>
+              <span className="font-mono text-xs text-[var(--sand-muted)]">
+                {visibleLocations.length}
+              </span>
+            </div>
+            <div
               ref={parentRef}
-              className="mt-3 text-sm text-zinc-200 overflow-y-auto pr-2 custom-scrollbar"
-              style={{ maxHeight: '400px' }}
+              className="custom-scrollbar mt-3 overflow-y-auto pr-1.5 text-sm text-zinc-200"
+              style={{ maxHeight: "360px" }}
             >
               <div
                 style={{
                   height: `${rowVirtualizer.getTotalSize()}px`,
-                  width: '100%',
-                  position: 'relative',
+                  width: "100%",
+                  position: "relative",
                 }}
               >
                 {rowVirtualizer.getVirtualItems().map((virtualItem) => {
@@ -132,12 +144,12 @@ export default function MapPage() {
                       data-index={virtualItem.index}
                       ref={rowVirtualizer.measureElement}
                       style={{
-                        position: 'absolute',
+                        position: "absolute",
                         top: 0,
                         left: 0,
-                        width: '100%',
+                        width: "100%",
                         transform: `translateY(${virtualItem.start}px)`,
-                        paddingBottom: '8px',
+                        paddingBottom: "8px",
                       }}
                     >
                       <LeyIndexCard
@@ -152,21 +164,28 @@ export default function MapPage() {
               </div>
             </div>
           </div>
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-zinc-200">
-            <p className="text-xs uppercase tracking-[0.2em] text-amber-200">
+
+          <div className="border-t border-[var(--border-warm)] pt-3.5 text-sm text-zinc-200">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">
               {strings.map.coordinates}
             </p>
             {selectedLocation ? (
-              <div className="mt-2 space-y-1">
-                <p className="text-amber-100">{selectedLocation.name}</p>
-                <p className="text-zinc-300">
+              <div className="mt-2 space-y-1.5">
+                <p className="font-serif text-base font-semibold text-amber-100">
+                  {selectedLocation.name}
+                </p>
+                <p className="font-mono text-xs text-[var(--sand-muted)]">
                   {selectedLocation.coordinates[0].toFixed(3)}°N ·{" "}
                   {selectedLocation.coordinates[1].toFixed(3)}°E
                 </p>
-                <p className="text-zinc-400">{selectedLocation.significance}</p>
+                <p className="text-sm leading-relaxed text-zinc-300">
+                  {selectedLocation.significance}
+                </p>
               </div>
             ) : (
-              <p className="mt-2 text-zinc-400">{strings.map.selectMarker}</p>
+              <p className="mt-2 text-xs text-[var(--sand-muted)]">
+                {strings.map.selectMarker}
+              </p>
             )}
           </div>
         </aside>
