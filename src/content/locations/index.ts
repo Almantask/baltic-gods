@@ -73,15 +73,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       lv: dynamic(() => import("./lv/araisi-lake.mdx")),
     }
   },
-  "aukstaiciai-lake": {
-    meta: meta.aukstaiciaiLakeMeta,
-    Content: dynamic(() => import("./lt/aukstaiciai-lake.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/aukstaiciai-lake.mdx")),
-      lt: dynamic(() => import("./lt/aukstaiciai-lake.mdx")),
-      lv: dynamic(() => import("./lv/aukstaiciai-lake.mdx")),
-    }
-  },
   "aukstaitija-oaks": {
     meta: meta.aukstaitijaOaksMeta,
     Content: dynamic(() => import("./lt/aukstaitija-oaks.mdx")),
@@ -199,15 +190,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       lv: dynamic(() => import("./lv/dobele-mound.mdx")),
     }
   },
-  "druskininkai-mist": {
-    meta: meta.druskininkaiMistMeta,
-    Content: dynamic(() => import("./lt/druskininkai-mist.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/druskininkai-mist.mdx")),
-      lt: dynamic(() => import("./lt/druskininkai-mist.mdx")),
-      lv: dynamic(() => import("./lv/druskininkai-mist.mdx")),
-    }
-  },
   "dubingiai-sanctuary": {
     meta: meta.dubingiaiSanctuaryMeta,
     Content: dynamic(() => import("./lt/dubingiai-sanctuary.mdx")),
@@ -260,15 +242,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       en: dynamic(() => import("./en/erglu-klintis.mdx")),
       lt: dynamic(() => import("./lt/erglu-klintis.mdx")),
       lv: dynamic(() => import("./lv/erglu-klintis.mdx")),
-    }
-  },
-  "gauja-corridor": {
-    meta: meta.gaujaCorridorMeta,
-    Content: dynamic(() => import("./lt/gauja-corridor.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/gauja-corridor.mdx")),
-      lt: dynamic(() => import("./lt/gauja-corridor.mdx")),
-      lv: dynamic(() => import("./lv/gauja-corridor.mdx")),
     }
   },
   "girgzdute-hill": {
@@ -370,15 +343,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       lv: dynamic(() => import("./lv/kaunas-confluence.mdx")),
     }
   },
-  "kaunas-hearth": {
-    meta: meta.kaunasHearthMeta,
-    Content: dynamic(() => import("./lt/kaunas-hearth.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/kaunas-hearth.mdx")),
-      lt: dynamic(() => import("./lt/kaunas-hearth.mdx")),
-      lv: dynamic(() => import("./lv/kaunas-hearth.mdx")),
-    }
-  },
   "kauno-marios": {
     meta: meta.kaunoMariosMeta,
     Content: dynamic(() => import("./lt/kauno-marios.mdx")),
@@ -413,15 +377,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       en: dynamic(() => import("./en/kernave-mounds.mdx")),
       lt: dynamic(() => import("./lt/kernave-mounds.mdx")),
       lv: dynamic(() => import("./lv/kernave-mounds.mdx")),
-    }
-  },
-  "klaipeda-drift": {
-    meta: meta.klaipedaDriftMeta,
-    Content: dynamic(() => import("./lt/klaipeda-drift.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/klaipeda-drift.mdx")),
-      lt: dynamic(() => import("./lt/klaipeda-drift.mdx")),
-      lv: dynamic(() => import("./lv/klaipeda-drift.mdx")),
     }
   },
   "koknese-ford": {
@@ -530,15 +485,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       en: dynamic(() => import("./en/lubana-lake.mdx")),
       lt: dynamic(() => import("./lt/lubana-lake.mdx")),
       lv: dynamic(() => import("./lv/lubana-lake.mdx")),
-    }
-  },
-  "madona-ember": {
-    meta: meta.madonaEmberMeta,
-    Content: dynamic(() => import("./lt/madona-ember.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/madona-ember.mdx")),
-      lt: dynamic(() => import("./lt/madona-ember.mdx")),
-      lv: dynamic(() => import("./lv/madona-ember.mdx")),
     }
   },
   "medininkai-castle": {
@@ -694,24 +640,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       lv: dynamic(() => import("./lv/rezekne-hill.mdx")),
     }
   },
-  "riga-spires": {
-    meta: meta.rigaSpiresMeta,
-    Content: dynamic(() => import("./lt/riga-spires.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/riga-spires.mdx")),
-      lt: dynamic(() => import("./lt/riga-spires.mdx")),
-      lv: dynamic(() => import("./lv/riga-spires.mdx")),
-    }
-  },
-  "romuva-grove": {
-    meta: meta.romuvaGroveMeta,
-    Content: dynamic(() => import("./lt/romuva-grove.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/romuva-grove.mdx")),
-      lt: dynamic(() => import("./lt/romuva-grove.mdx")),
-      lv: dynamic(() => import("./lv/romuva-grove.mdx")),
-    }
-  },
   "romuva-sanctuary": {
     meta: meta.romuvaSanctuaryMeta,
     Content: dynamic(() => import("./lt/romuva-sanctuary.mdx")),
@@ -809,24 +737,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       en: dynamic(() => import("./en/selpils-mound.mdx")),
       lt: dynamic(() => import("./lt/selpils-mound.mdx")),
       lv: dynamic(() => import("./lv/selpils-mound.mdx")),
-    }
-  },
-  "siauliai-hill": {
-    meta: meta.siauliaiHillMeta,
-    Content: dynamic(() => import("./lt/siauliai-hill.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/siauliai-hill.mdx")),
-      lt: dynamic(() => import("./lt/siauliai-hill.mdx")),
-      lv: dynamic(() => import("./lv/siauliai-hill.mdx")),
-    }
-  },
-  "sigulda-springs": {
-    meta: meta.siguldaSpringsMeta,
-    Content: dynamic(() => import("./lt/sigulda-springs.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/sigulda-springs.mdx")),
-      lt: dynamic(() => import("./lt/sigulda-springs.mdx")),
-      lv: dynamic(() => import("./lv/sigulda-springs.mdx")),
     }
   },
   "sprude-hill": {
@@ -1009,15 +919,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       lv: dynamic(() => import("./lv/veliuona-mound.mdx")),
     }
   },
-  "ventspils-shore": {
-    meta: meta.ventspilsShoreMeta,
-    Content: dynamic(() => import("./lt/ventspils-shore.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/ventspils-shore.mdx")),
-      lt: dynamic(() => import("./lt/ventspils-shore.mdx")),
-      lv: dynamic(() => import("./lv/ventspils-shore.mdx")),
-    }
-  },
   "verkiai-grove": {
     meta: meta.verkiaiGroveMeta,
     Content: dynamic(() => import("./lt/verkiai-grove.mdx")),
@@ -1070,15 +971,6 @@ export const locationEntryById: Record<string, LocationEntry> = {
       en: dynamic(() => import("./en/zaltvyksle-spring.mdx")),
       lt: dynamic(() => import("./lt/zaltvyksle-spring.mdx")),
       lv: dynamic(() => import("./lv/zaltvyksle-spring.mdx")),
-    }
-  },
-  "zemaitija-sky": {
-    meta: meta.zemaitijaSkyMeta,
-    Content: dynamic(() => import("./lt/zemaitija-sky.mdx")),
-    contentByLang: {
-      en: dynamic(() => import("./en/zemaitija-sky.mdx")),
-      lt: dynamic(() => import("./lt/zemaitija-sky.mdx")),
-      lv: dynamic(() => import("./lv/zemaitija-sky.mdx")),
     }
   },
   "zilaiskalns-hill": {

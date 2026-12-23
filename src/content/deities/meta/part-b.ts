@@ -575,7 +575,7 @@ export const janisMeta: DeityMeta = {
   ],
   locations: [
     {
-      id: "gauja-corridor",
+      id: "turaida-springs",
       name: "Gauja Shadow Corridor",
       coordinates: [
         57.1,
@@ -2558,105 +2558,63 @@ export const udensMateMeta: DeityMeta = {
   slug: "udens-mate",
   name: "Ūdens māte",
   altNames: {
-    en: "Ūdens māte, Mother of Fresh Water, Water Mother",
-    lt: "Ūdens māte, Vandens motina, Vandens motė",
-    lv: "Ūdens māte, Upes māte, Avota māte",
+    "en": "Ūdens māte, Mother of Water",
+    "lt": "Ūdens māte, Vandens motė",
+    "lv": "Ūdens māte"
   },
   domain: "God",
   epithet: {
-    en: "Mother of Fresh Water, Guardian of Springs and Rivers",
-    lt: "Gėlo vandens motina, šaltinių ir upių globėja",
-    lv: "Ūdens māte — saldūdeņu, avotu un upju aizbildne",
+    "en": "Mother of Water",
+    "lt": "Vandens motė",
+    "lv": "Ūdens māte"
   },
   summary: {
-    en: "Ūdens māte is the supreme goddess of inland freshwater in Baltic mythology, presiding over rivers, lakes, sacred springs, and domestic wells. As the guardian of life-giving water and healing dawn springs, she receives silver coin and woven ribbon offerings and oversees the sacred boundary between the living world and the ancestral realm.",
-    lt: "Ūdens māte (liet. Vandens motina) — aukščiausioji vidaus gėlųjų vandenų deivė baltų mitologijoje, valdanti upes, ežerus, šventuosius šaltinius bei sodybų šulinius. Būdama gyvybę teikiančio bei gydomojo aušros vandens globėja, ji priima sidabro monetų bei austų juostų aukas ir sergi sakralią ribą tarp šio pasaulio ir vėlių karalystės.",
-    lv: "Ūdens māte ir augstākā iekšzemes saldūdeņu dievība latviešu mitoloģijā, kas pārrauga upes, ezerus, svētavotus un sētas akas. Būdama dzīvības uzturētāja un dziednieciskā rīta ūdens sargātāja, viņa saņem sudraba naudas un prievīšu ziedojumus un pārrauga svēto robežu starp šo sauli un viņsauli.",
+    "en": "Ūdens māte, “Mother of Water”, is one of the Latvian mātes, the mothers who preside over natural phenomena.",
+    "lt": "Ūdens māte, „Vandens motė“, – viena iš latvių motinų (mātes), globojančių gamtos reiškinius.",
+    "lv": "Ūdens māte ir viena no latviešu mātēm, kas pārzina dabas parādības."
   },
   heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
   overlay: "rgba(80, 80, 60, 0.27)",
   accent: "#8a8a6a",
   keywords: [
-    "Fresh water",
-    "Lakes",
-    "Springs",
-    "Wells",
-    "Purity",
-    "Life transitions",
-    "Mātes",
-    "Healing",
+    "Water",
+    "Mātes"
   ],
   symbols: [
     {
-      label: "Water elements",
-      detail: "Freshwater spring (svētavots), clear riverbend, rising water bubbles, water reeds",
-    },
-    {
-      label: "Votive objects",
-      detail: "Silver coins (sudraba nauda), woven wool ribbons (prievītes / dzīpari), bread with salt",
-    },
-    {
-      label: "Sacred fauna",
-      detail: "Silver pike (līdakas), wild ducks, white swans, grass snakes (zalkši)",
-    },
-    {
-      label: "Sacred realm",
-      detail: "Hillside springheads, river confluences, Gauja sandstone caves, domestic wells",
-    },
+      "label": {
+        "en": "Water",
+        "lt": "Vanduo",
+        "lv": "Ūdens"
+      },
+      "detail": {
+        "en": "The element in which she is embodied",
+        "lt": "Stichija, kurioje ji įsikūnija",
+        "lv": "Stihija, kurā viņa iemiesojas"
+      }
+    }
   ],
-  locations: [
-    {
-      id: "cesis-svetavots-spring",
-      name: "Cēsis Svētavots (Gauja Sacred Spring)",
-      coordinates: [57.301, 25.295],
-      region: "Latvia",
-      description: "An ancient natural sacred sandstone cave spring in the Gauja valley near Cēsis, historically celebrated as a sanctuary where offerings of coins, ribbons, and bread were dedicated to Ūdens māte.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "moss",
-      deity: "udens-mate",
-      significance: "Women and healers offered silver coins, ribbons, and bread at this spring at sunrise to receive Ūdens māte's blessings for health, sight restoration, and life transitions.",
-    },
-    {
-      id: "bolenu-eye-spring",
-      name: "Bolēnu Eye Sacred Spring (Bolēnu acs)",
-      coordinates: [56.915, 26.012],
-      region: "Latvia",
-      description: "A prominent healing spring in the Vidzeme highlands flowing eastward, historically venerated for sunrise eye-healing and votive rituals.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "moss",
-      deity: "udens-mate",
-      significance: "Visited before sunrise in total silence, where offerings of silver coins and woolen threads were left in exchange for curative spring water.",
-    },
-  ],
+  locations: [],
   gallery: [],
-  materialLegacy: [
-    "Votive offerings of silver coins, bread, and woven ribbons deposited at sacred springs (svētavoti) across Latvia and Lithuania",
-    "Silent dawn eastward-flowing water washing rituals (mēmā mazgāšanās) for lustral healing and bridal purification",
-    "Classical freshwater dainas in Krišjāņa Barona Dainu skapis (LD 30774, LD 30890, LD 31009) dedicated to the Water Mother",
-  ],
+  materialLegacy: [],
   regionDetails: {
-    en: "Latvia & Lithuania (Pan-Baltic freshwater cult)",
-    lt: "Latvija ir Lietuva (visas gėlųjų vandenų kulto arealas)",
-    lv: "Latvija un Lietuva (visā Baltijas saldūdeņu kulta areālā)",
+    "en": "Latvia",
+    "lt": "Latvija",
+    "lv": "Latvija"
   },
   tribe: {
-    en: "Latvians, Lithuanians, Curonians, Semigallians, Selonians",
-    lt: "Latviai, lietuviai, kuršiai, žiemgaliai, sėliai",
-    lv: "Latvieši, lietuvieši, kurši, zemgaļi, sēļi",
+    "en": "Latvians",
+    "lt": "Latviai",
+    "lv": "Latvieši"
   },
   period: {
-    en: "17th Century (Paul Einhorn 1636, 1649); 19th–20th c. dainas",
-    lt: "XVII a. (Paul Einhorn 1636, 1649 m.); XIX–XX a. dainos",
-    lv: "17. gs. (Paul Einhorn 1636, 1649); 19.–20. gs. dainas",
+    "en": "Latvian folklore",
+    "lt": "Latvių tautosaka",
+    "lv": "Latviešu folklora"
   },
   references: [
-    "Paul Einhorn: Reformatio Gentis Letticae (1636) & Historia Lettica (1649)",
-    "Krišjānis Barons: Latvju dainas (Dainu skapis, LD 30770–31050: Ūdens un zvejniecības dziesmas)",
-    "Haralds Biezais: Die Hauptgöttinnen der alten Letten (1955)",
-    "Pēteris Šmits: Latviešu mitoloģija (1926)",
-    "Daiva Vaitkevičienė: Ugnis ir vanduo baltų mitologijoje (2014)",
-    "Vykintas Vaitkevičius: Alkai: baltų šventviečių studija (2003)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/117399-latvie%C5%A1u-mitolo%C4%A3ija)",
+    "Janīna Kursīte: Bāba, māte, dieviete tradīcijā un mūsdienās, Letonica 26 (2013) (https://lulfmi.lv/storage/files/letonica2013-2.pdf)",
+    "Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/103988-latvie%C5%A1u-mitolo%C4%A3ija)"
   ],
 };
 

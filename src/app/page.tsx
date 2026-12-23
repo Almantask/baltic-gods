@@ -14,7 +14,7 @@ const CURATED_LOCATION_IDS = [
   "aukstaitija-oaks",
   "nida-dunes",
   "kernave-mounds",
-  "sigulda-springs",
+  "turaida-springs",
 ];
 
 const CURATED_STORY_SLUGS = [

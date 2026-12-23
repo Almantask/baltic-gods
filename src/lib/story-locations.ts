@@ -3,10 +3,10 @@ import type { Language, LocationPoint, StoryMeta } from "@/types/content";
 
 const LABEL_FALLBACKS: Record<string, string> = {
   "curonian spit": "nida-dunes",
-  "palanga amber coast": "klaipeda-drift",
+  "palanga amber coast": "palanga-amber",
   "rambynas hill": "telsiai-altars",
   "sventoji oak sanctuary": "aukstaitija-oaks",
-  "turaida sacred spring": "sigulda-springs",
+  "turaida sacred spring": "turaida-springs",
 };
 
 const normalize = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();

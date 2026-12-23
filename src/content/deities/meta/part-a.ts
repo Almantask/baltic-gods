@@ -323,17 +323,6 @@ export const sauleMeta: DeityMeta = {
   ],
   locations: [
     {
-      id: "siauliai-hill",
-      name: "Saulės Kalnas",
-      coordinates: [55.93, 23.32],
-      region: "Lithuania",
-      description: "A place associated with the Sun; see the location page.",
-      siteType: "Seasonal festival locations",
-      aura: "amber",
-      deity: "saule",
-      significance: "A place associated with the Sun; see the location page.",
-    },
-    {
       id: "jurmala-shore",
       name: "Jūrmala Veil",
       coordinates: [56.97, 23.78],
@@ -868,17 +857,6 @@ export const velniasMeta: DeityMeta = {
   ],
   locations: [
     {
-      id: "druskininkai-mist",
-      name: "Nemunas Mist Hollow",
-      coordinates: [54.02, 23.97],
-      region: "Lithuania",
-      description: "A wetland setting typical of the places where devils are said to dwell.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "mist",
-      deity: "velnias",
-      significance: "A wetland setting typical of the places where devils are said to dwell.",
-    },
-    {
       id: "nida-dunes",
       name: "Curonian Hollow",
       coordinates: [55.3, 20.99],
@@ -1236,19 +1214,7 @@ export const menulisMeta: DeityMeta = {
     },
   },
   gallery: [],
-  locations: [
-    {
-      id: "aukstaiciai-lake",
-      name: "Lake Moon Ladder",
-      coordinates: [55.4, 25],
-      region: "Lithuania",
-      description: "A lake landscape linked to the night sky; see the location page.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "mist",
-      deity: "menulis",
-      significance: "A lake landscape linked to the night sky; see the location page.",
-    },
-  ],
+  locations: [],
   materialLegacy: [
     {
       en: "Lithuanian folk name padaužos / paraižos for the days before the Moon begins to wane",
@@ -1376,28 +1342,6 @@ export const dievasMeta: DeityMeta = {
     },
   ],
   locations: [
-    {
-      id: "riga-spires",
-      name: "Riga Spire Line",
-      coordinates: [56.95, 24.11],
-      region: "Latvia",
-      description: "See the location page for the history of this place in Riga.",
-      siteType: "Mythic hills / burial mounds",
-      aura: "amber",
-      deity: "dievas",
-      significance: "See the location page for the history of this place in Riga.",
-    },
-    {
-      id: "zemaitija-sky",
-      name: "Žemaitija Star Field",
-      coordinates: [55.57, 22.35],
-      region: "Lithuania",
-      description: "See the location page for this Samogitian place.",
-      siteType: "Seasonal festival locations",
-      aura: "moss",
-      deity: "dievas",
-      significance: "See the location page for this Samogitian place.",
-    },
     {
       id: "rambynas-hill",
       name: "Rambynas Sacred Hill",
@@ -1629,30 +1573,7 @@ export const gabijaMeta: DeityMeta = {
       },
     },
   ],
-  locations: [
-    {
-      id: "kaunas-hearth",
-      name: "Kaunas Hearth Archive",
-      coordinates: [54.9, 23.9],
-      region: "Lithuania",
-      description: "See the location page for this hearth-fire place.",
-      siteType: "Hearth cult zones",
-      aura: "amber",
-      deity: "gabija",
-      significance: "See the location page for this hearth-fire place.",
-    },
-    {
-      id: "madona-ember",
-      name: "Madona Ember Seat",
-      coordinates: [56.86, 26.22],
-      region: "Latvia",
-      description: "See the location page for this place in Latvia.",
-      siteType: "Hearth cult zones",
-      aura: "moss",
-      deity: "gabija",
-      significance: "See the location page for this place in Latvia.",
-    },
-  ],
+  locations: [],
   materialLegacy: [
     {
       en: "Coals banked under ash overnight",
@@ -1830,17 +1751,6 @@ export const bangputysMeta: DeityMeta = {
   ],
   locations: [
     {
-      id: "klaipeda-drift",
-      name: "Klaipėda Drift Line",
-      coordinates: [55.72, 21.12],
-      region: "Lithuania",
-      description: "The Klaipėda coast, where fishermen's songs kept the name of Bangpūtys.",
-      siteType: "Springs, rivers, lakes with cult significance",
-      aura: "amber",
-      deity: "bangputys",
-      significance: "The Klaipėda coast, where fishermen's songs kept the name of Bangpūtys.",
-    },
-    {
       id: "kolka-surge",
       name: "Kolka Surge Watch",
       coordinates: [57.75, 22.58],
@@ -1990,7 +1900,7 @@ export const medineMeta: DeityMeta = {
       significance: "Mapped with Hare Churches as landscape markers of Žvėrūna-Medeina cult.",
     },
     {
-      id: "gauja-corridor",
+      id: "turaida-springs",
       name: "Gauja Shadow Corridor",
       coordinates: [57.1, 25],
       region: "Latvia",

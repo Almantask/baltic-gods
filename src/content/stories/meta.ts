@@ -49,7 +49,7 @@ export const weavingOfLaimaMeta: StoryMeta = {
     lv: "Kā likteņa dieviete vērpj likteņa pavedienus katram bērnam, kas dzimis zem Baltijas debesīm.",
   },
   beings: ["laima"],
-  locationIds: ["sigulda-springs"],
+  locationIds: ["turaida-springs"],
   locations: [{ en: "Turaida Sacred Spring", lt: "Turaidos šventasis šaltinis", lv: "Turaidas svētais avots" }],
   regionDetails: {
     en: "Vidzeme",
@@ -121,7 +121,7 @@ export const sauleAndMenulisMeta: StoryMeta = {
     lv: "Debesu Saules un Mēness laulības un kāpēc viņi tika šķirti uz mūžiem.",
   },
   beings: ["saule", "menulis", "perkunas", "dievas", "ausrine"],
-  locationIds: ["klaipeda-drift"],
+  locationIds: ["palanga-amber"],
   locations: [{ en: "Palanga Amber Coast", lt: "Palangos gintaro pajūris", lv: "Palangā dzintara krasts" }],
   regionDetails: {
     en: "Coastal / Neringa",
@@ -229,7 +229,7 @@ export const gabijasHearthMeta: StoryMeta = {
     lv: "Kāpēc pavarda ugunij nekad nedrīkst pilnībā izdzist un gars, kas to sargā.",
   },
   beings: ["gabija"],
-  locationIds: ["kaunas-hearth"],
+  locationIds: ["kernave-mounds"],
   locations: [{ en: "Kernavė", lt: "Kernavė", lv: "Kernavė" }],
   regionDetails: {
     en: "Aukštaitija / Kernavė",
@@ -409,7 +409,7 @@ export const egleQueenOfSerpentsMeta: StoryMeta = {
     lv: "Jauna sieviete atrod čūsku savā linu krekla piedurknē, apprecas ar Žilvinu zalkšu karali un brāļu nodevības dēļ pārvēršas par egli.",
   },
   beings: ["egle", "zaltys"],
-  locationIds: ["druskininkai-mist"],
+  locationIds: [],
   locations: [{ en: "Nemunas River", lt: "Nemunas", lv: "Nemuna upe" }, { en: "Baltic Sea", lt: "Baltijos jūra", lv: "Baltijas jūra" }],
   regionDetails: {
     en: "Dzūkija / Aukštaitija",
@@ -446,7 +446,7 @@ export const jurateAndKastytisMeta: StoryMeta = {
     lv: "Praamžima meita, jūras karaliene Jūrate, iemīl zvejnieku Kastīti; Pērkons sagrauj viņas balta dzintara pili un nogalina viņu, bet jūras izskalotais dzintars esot šīs pils drumslas.",
   },
   beings: ["perkunas"],
-  locationIds: ["klaipeda-drift"],
+  locationIds: ["palanga-amber"],
   locations: [{ en: "Baltic Sea", lt: "Baltijos jūra", lv: "Baltijas jūra" }, { en: "Palanga Amber Coast", lt: "Palangos gintaro pajūris", lv: "Palangas dzintara piekraste" }],
   regionDetails: {
     en: "Mouth of the Šventoji River, Lithuanian coast",

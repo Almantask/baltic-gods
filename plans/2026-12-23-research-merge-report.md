@@ -2497,3 +2497,11 @@ LT and LV texts were badly garbled (misspellings, wrong words such as LV 'vārds
 - **unverified:** Velinas steals Perkunas's cattle, water sources or family; rain = released 'stolen water' — VLE confirms only stone/axe and bride; cattle theft appears in secondary summaries (wiki) only; 'stolen water' etiology not confirmed.
 - **unverified:** Velnias serpent-like; goat/horse vs serpent/goat animals; 'symbolizing moral justice' — Generic dossier metadata; dropped.
 - **unverified:** Velnius applied the Basic Myth to thousands of Lithuanian texts (1981); VLE calls it the central Baltic narrative — VLE Perkunas speaks of 'some researchers' reading the conflict as sky vs chthonic world; no 'central narrative' wording found.
+
+## Cleanup of duplicate and invented content (2026-12-23)
+
+The flags above are partly resolved. Removed: 10 invented location pages, 2 duplicate locations (`gauja-corridor` folded into `turaida-springs`; `romuva-grove`), 18 invented deity entries, `salna-mate`, the orphan `miglas-mate` files, and 4 pages with nothing sourced left (`vilku-mate`, `lietus-mate`, `spindulys`, `rungis`).
+
+Cut down to sourced text: `tiruma-mate`, `piena-mate`, `udens-mate`, `ugniazaltis`. Invented sections cut: `perkunas`, `laima`, `duobkasis`, `sietynas`, `kovas`, `bendikas`. `ragana`: unsupported goddess claim and dead citation links removed; the rest still needs a fact-check.
+
+Still to decide: whether `ugniazaltis`, `pjutis-dievas` and `duobkasis` should exist at all, since no source attests them as beings.

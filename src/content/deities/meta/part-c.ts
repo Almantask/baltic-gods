@@ -1,78 +1,5 @@
 import type { DeityMeta } from "@/types/content";
 
-export const ejagusteMeta: DeityMeta = {
-  slug: "ejaguste",
-  name: "Ejagustė",
-  altNames: {
-    en: "Ejagustė, Eagustis, Ėjagustė",
-    lt: "Ejagustė, Eagustis, Ėjagustė",
-    lv: "Ejaguste, Eagustis",
-  },
-  domain: "God",
-  epithet: {
-    en: "Spirit of the Fortunate Trail — Numen of Hunting Luck and Favorable Encounter",
-    lt: "Laimingo tako dvasia — medžioklės sėkmės ir palankaus ėjimo globėja",
-    lv: "Laimīgās takas gars — medību veiksmes un labvēlīgas gaitas aizstāve",
-  },
-  summary: {
-    en: "Ejagustė (also written Eagustis or Ėjagustė) appears in secondary literature as a personification of hunting luck on forest trails. The form is not found in Jan Łasicki's list of Samogitian gods, and no early source for it is confirmed.",
-    lt: "Ejagustė (dar rašoma Eagustis, Ėjagustė) antrinėje literatūroje pateikiama kaip medžioklės sėkmės miško takuose personifikacija. Šios formos nėra Jono Lasickio žemaičių dievų sąraše, o ankstyvas jos šaltinis nepatvirtintas.",
-    lv: "Ejaguste (rakstīts arī Eagustis vai Ėjagustė) sekundārajā literatūrā tiek minēta kā medību veiksmes personifikācija meža takās. Šīs formas nav Jana Lasicka žemaišu dievu sarakstā, un agrīns avots nav apstiprināts.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: [
-    "Hunting luck",
-    "Fortune",
-    "Trail",
-    "Chase",
-    "Samogitia",
-    "Animal tracks",
-    "Forest path",
-  ],
-  symbols: [
-    {
-      label: "Trail signs",
-      detail: "Animal footprints in fresh snow/moss, arrow fletchings, rustling leaves",
-    },
-    {
-      label: "Hunting tokens",
-      detail: "Trailside stone markers, hunting whistles, pre-dawn silence",
-    },
-    {
-      label: "Offerings",
-      detail: "Bread crusts, grain, and salt left at trail forks or tree roots",
-    },
-    {
-      label: "Sacred loci",
-      detail: "Samogitian hunting paths (Žemaitijos miškų takai), forest glades, trail crossroads",
-    },
-  ],
-  locations: [],
-  gallery: [],
-  materialLegacy: [],
-  regionDetails: {
-    en: "Lithuania (Samogitia) & Baltic Woodlands",
-    lt: "Lietuva (Žemaitija) ir baltų miškų erdvė",
-    lv: "Lietuva (Žemaitija) un baltu mežu josla",
-  },
-  tribe: {
-    en: "Samogitians, Lithuanians, Latvians",
-    lt: "Žemaičiai, lietuviai, latviai",
-    lv: "Žemaiši, lietuvieši, latvieši",
-  },
-  period: {
-    en: "Unconfirmed; no early attestation found",
-    lt: "Nenustatytas; ankstyvų paliudijimų nerasta",
-    lv: "Nav apstiprināts; agrīnas liecības nav atrastas",
-  },
-  references: [
-    "Jan Łasicki: De diis Samagitarum libellus (written c. 1582, printed 1615), ed. W. Mannhardt and A. Bielenstein, Riga, 1868 (https://archive.org/stream/lasicki-de-diis-samagitarum-libellus-1866/Lasicki%2C%20De%20Diis%20Samagitarum%20libellus%2C%201866_djvu.txt)",
-    "Visuotinė lietuvių enciklopedija: Medeina (https://www.vle.lt/straipsnis/medeina/)",
-  ],
-};
-
 export const silinytisMeta: DeityMeta = {
   slug: "silinytis",
   name: "Šilinytis",
@@ -947,9 +874,9 @@ export const pienaMateMetaData: DeityMeta = {
   },
   domain: "God",
   epithet: {
-    en: "Mother of Milk — Guardian of Dairy Abundance, Cream Purity, and Herd Lactation",
-    lt: "Pieno motė — pienininkystės skalsos, grietinės tyrumo ir bandos melžimo globėja",
-    lv: "Piena māte — piena svētības, krējuma treknuma un govju aizgādne",
+    "en": "Mother of Milk",
+    "lt": "Pieno motė",
+    "lv": "Piena māte"
   },
   summary: {
     en: "Piena māte, 'Mother of Milk', is a name by which Māra as keeper of cows is addressed in Latvian folk songs.",
@@ -961,33 +888,26 @@ export const pienaMateMetaData: DeityMeta = {
   accent: "#8a8a6a",
   keywords: [
     "Milk",
-    "Māra",
-    "Cattle",
-    "Latvia",
+    "Cows",
+    "Māra"
   ],
   symbols: [
     {
-      label: {
-        en: "Cows and milk",
-        lt: "Karvės ir pienas",
-        lv: "Govis un piens",
+      "label": {
+        "en": "Cows",
+        "lt": "Karvės",
+        "lv": "Govis"
       },
-      detail: {
-        en: "Songs ask the Mother of Milk to give of her good things",
-        lt: "Dainose Pieno motės prašoma suteikti gėrybių",
-        lv: "Dziesmās Piena māti lūdz dot no saviem labumiem",
-      },
-    },
+      "detail": {
+        "en": "The animals in her keeping",
+        "lt": "Jos globojami gyvuliai",
+        "lv": "Viņas gādībā esošie lopi"
+      }
+    }
   ],
   locations: [],
   gallery: [],
-  materialLegacy: [
-    {
-      en: "Latvian folk songs addressing the Mother of Milk",
-      lt: "Latvių liaudies dainos, kuriose kreipiamasi į Pieno motę",
-      lv: "Latviešu tautasdziesmas, kas uzrunā Piena māti",
-    },
-  ],
+  materialLegacy: [],
   regionDetails: {
     en: "Latvia (Vidzeme, Kurzeme, Latgale, Zemgale, Sēlija)",
     lt: "Latvija (Vidžemė, Kuržemė, Latgala, Žiemgala, Sėla)",
@@ -1031,84 +951,6 @@ export const pienaMateMetaData: DeityMeta = {
   },
 };
 
-export const vilkuMateMetaData: DeityMeta = {
-  slug: "vilku-mate",
-  name: "Vilku māte",
-  altNames: {
-    en: "Vilku māte, Vilkamāte, Mother of Wolves",
-    lt: "Vilku māte, Vilkų motina, Vilkamotė",
-    lv: "Vilku māte, Vilkamāte, Meža māte",
-  },
-  domain: "God",
-  epithet: {
-    en: "Mother of Wolves — Warden of the Wilderness Boundary and Predator Balance",
-    lt: "Vilkų motina — laukinės gamtos ribos ir plėšrūnų pusiausvyros sergėtoja",
-    lv: "Vilku māte — meža robežas un vilku bara sargātāja",
-  },
-  summary: {
-    en: "Vilku māte, 'Mother of Wolves', is presented here as a Latvian forest mother who governs wolves and stands between the wilderness and the herds. Her status as a distinct, attested being has not been confirmed.",
-    lt: "Vilku māte, „Vilkų motina“, čia pateikiama kaip latvių miško motina, valdanti vilkus ir stovinti tarp girios bei bandų. Kaip atskira, šaltiniais paliudyta būtybė ji nepatvirtinta.",
-    lv: "Vilku māte šeit minēta kā latviešu meža māte, kas valda pār vilkiem un stāv starp mežu un ganāmpulkiem. Tās kā atsevišķas, avotos apliecinātas būtnes statuss nav apstiprināts.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: [
-    "Wolves",
-    "Livestock protection",
-    "Wild boundary",
-    "Mediation",
-    "Vilka vārdi",
-    "Latvia",
-  ],
-  symbols: [
-    {
-      label: "Forest predator emblems",
-      detail: "Grey wolf pelt, iron teeth, wolf tracks in snow, woodland twilight",
-    },
-    {
-      label: "Binding talismans",
-      detail: "Iron lock and key for binding wolf jaws (vilka mutes slēgšana), rowan staff",
-    },
-    {
-      label: "Sacred offerings",
-      detail: "Autumn bread and meat left at the forest edge, silent pasture blessings",
-    },
-    {
-      label: "Sacred loci",
-      detail: "Forest-pasture peripheries, deep woodland thickets, wolf dens",
-    },
-  ],
-  locations: [],
-  gallery: [],
-  materialLegacy: [
-    {
-      en: "Latvian wolf charms (vilka vārdi)",
-      lt: "Latvių užkalbėjimai nuo vilkų (vilka vārdi)",
-      lv: "Latviešu vilka vārdi",
-    },
-  ],
-  regionDetails: {
-    en: "Latvia (Vidzeme, Kurzeme, Latgale, Zemgale, Sēlija)",
-    lt: "Latvija (Vidžemė, Kuržemė, Latgala, Žiemgala, Sėla)",
-    lv: "Latvija (Vidzeme, Kurzeme, Latgale, Zemgale, Sēlija)",
-  },
-  tribe: {
-    en: "Latvians (Curonians, Semigallians, Latgalians, Selonians)",
-    lt: "Latviai (kuršiai, žiemgaliai, latgaliai, sėliai)",
-    lv: "Latvieši (kurši, zemgaļi, latgaļi, sēļi)",
-  },
-  period: {
-    en: "Oral tradition; early attestation not confirmed",
-    lt: "Žodinė tradicija; ankstyvas paliudijimas nepatvirtintas",
-    lv: "Mutvārdu tradīcija; agrīna liecība nav apstiprināta",
-  },
-  references: [
-    "Pēteris Šmits: Latviešu mitoloģija (Rīga: Valters un Rapa, 1926)",
-    "Latvijas Nacionālā enciklopēdija: Latviešu mitoloģija (https://enciklopedija.lv/skirklis/242766-latvie%C5%A1u-mitolo%C4%A3ija)",
-  ],
-};
-
 export const tirumaMateMetaData: DeityMeta = {
   slug: "tiruma-mate",
   name: "Tīruma māte",
@@ -1119,9 +961,9 @@ export const tirumaMateMetaData: DeityMeta = {
   },
   domain: "God",
   epithet: {
-    en: "Mother of the Plowed Field — Sovereign of Furrow Fertility, Sown Grain, and Tilth",
-    lt: "Ariamos žemės motė — vagos derlingumo, pasėtų javų ir dirvos globėja",
-    lv: "Tīruma māte — aramzemes, vagas auglības un sēto graudu aizgādne",
+    "en": "Mother of the Plowed Field",
+    "lt": "Ariamos žemės motė",
+    "lv": "Aramzemes māte"
   },
   summary: {
     en: "Tīruma māte (also Lauka māte, Lauku māte), 'Mother of the Field', is the Latvian mother of the cultivated ploughland, worshipped at ploughing time. Paul Einhorn's 17th-century writing names a mother of the fields.",
@@ -1565,81 +1407,6 @@ export const kovasMeta: DeityMeta = {
       lv: "Kauriraris",
     },
   },
-};
-
-export const linksmineMeta: DeityMeta = {
-  slug: "linksmine",
-  name: "Linksmine",
-  altNames: {
-    en: "Linksminė, Linksmine, Linksmybė",
-    lt: "Linksminė, Linksmine, Linksmybė",
-    lv: "Linksmine, Linksminė",
-  },
-  domain: "God",
-  epithet: {
-    en: "Lady of Festive Merriment — Guardian of Communal Joy and Peaceful Feasting",
-    lt: "Švenčių džiaugsmo deivė — bendrystės linksmybės ir vaišių ramybės globėja",
-    lv: "Svētku līksmības dieviete — saimes prieka un cienastu saticības aizbildne",
-  },
-  summary: {
-    en: "Linksminė is presented here as a Lithuanian deity of joy and festive merriment, with a name from linksmas, 'merry'. No reliable early source for this deity has been found.",
-    lt: "Linksminė čia pateikiama kaip lietuvių džiaugsmo ir švenčių linksmybės dievybė; vardas sietinas su žodžiu linksmas. Patikimo ankstyvo šios dievybės šaltinio nerasta.",
-    lv: "Linksmine šeit minēta kā lietuviešu prieka un svētku līksmības dievība; vārds saistāms ar vārdu linksmas (līksms). Uzticams agrīns avots par šo dievību nav atrasts.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: [
-    "Joy",
-    "Happiness",
-    "Merriment",
-    "Feasts",
-  ],
-  symbols: [
-    {
-      label: "Festive emblems",
-      detail: "Carved wooden beer cup (alaus kaušas), festive kanklės, sunburst pattern, wildflower crown (vainikas)",
-    },
-    {
-      label: "Social tokens",
-      detail: "Embroidered linen festive towel, open banquet table, shared toast",
-    },
-    {
-      label: "Sacred offerings",
-      detail: "First wedding cup poured on the threshold, first-brew festive libation",
-    },
-    {
-      label: "Sacred loci",
-      detail: "Village feast greens, wedding banqueting halls, post-harvest assembly barns",
-    },
-  ],
-  locations: [],
-  gallery: [],
-  materialLegacy: [
-    {
-      en: "Communal feast customs (sambariai, talkos)",
-      lt: "Bendruomenės vaišių papročiai (sambariai, talkos)",
-      lv: "Kopienas mielastu paražas (sambariai, talkas)",
-    },
-  ],
-  regionDetails: {
-    en: "Lithuania (Samogitia, Aukštaitija)",
-    lt: "Lietuva (Žemaitija, Aukštaitija)",
-    lv: "Lietuva (Žemaitija, Augštaitija)",
-  },
-  tribe: {
-    en: "Samogitians, Lithuanians",
-    lt: "Žemaičiai, lietuviai",
-    lv: "Žemaiši, lietuvieši",
-  },
-  period: {
-    en: "Unconfirmed; no early attestation found",
-    lt: "Nenustatytas; ankstyvų paliudijimų nerasta",
-    lv: "Nav apstiprināts; agrīnas liecības nav atrastas",
-  },
-  references: [
-    "Lietuvių literatūros ir tautosakos institutas (http://www.llti.lt/)",
-  ],
 };
 
 export const rasaMeta: DeityMeta = {
@@ -2798,64 +2565,6 @@ export const asviniaiMeta: DeityMeta = {
       lv: "Dieva dēli",
     },
   },
-};
-
-export const erketusMeta: DeityMeta = {
-  slug: "erketus",
-  name: "Erketus",
-  altNames: {
-    en: "Erketus",
-    lt: "Erketus",
-    lv: "Erketus",
-  },
-  domain: "God",
-  epithet: {
-    en: "Spirit of Thorns and Protective Barriers",
-    lt: "Erškėčių ir apsauginių kliūčių dvasia",
-    lv: "Ērkšķu un aizsargbarjeru gars",
-  },
-  summary: {
-    en: "Erketus is listed here as a spirit of thorns and brier hedges. The attestation is unconfirmed: the name has not been found in Jan Łasicki's treatise, the source formerly given for it.",
-    lt: "Erketus čia pateikiamas kaip erškėčių ir dygliuotų gyvatvorių dvasia. Paliudijimas nepatvirtintas: vardo nerasta Jono Lasickio veikale, anksčiau nurodytame kaip šaltinis.",
-    lv: "Erketus šeit minēts kā ērkšķu un dzeloņainu dzīvžogu gars. Liecība nav apstiprināta: vārds nav atrasts Jana Lasicka traktātā, kas iepriekš norādīts kā avots.",
-  },
-  heroImage: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80",
-  overlay: "rgba(80, 80, 60, 0.27)",
-  accent: "#8a8a6a",
-  keywords: [
-    "Thorns",
-    "Briers",
-    "Protective barriers",
-    "Boundaries",
-    "Hawthorn",
-  ],
-  symbols: [
-    {
-      label: "Sacred symbols",
-      detail: "Thorn branch, Brier, Hawthorn hedge, Protective boundary",
-    },
-  ],
-  locations: [],
-  gallery: [],
-  materialLegacy: [],
-  regionDetails: {
-    en: "Lithuania (Samogitia)",
-    lt: "Lietuva (Žemaitija)",
-    lv: "Lietuva (Žemaitija)",
-  },
-  tribe: {
-    en: "Samogitians, Lithuanians",
-    lt: "Žemaičiai, lietuviai",
-    lv: "Žemaiši, lietuvieši",
-  },
-  period: {
-    en: "Unconfirmed",
-    lt: "Nenustatytas",
-    lv: "Nav apstiprināts",
-  },
-  references: [
-    "Gintaras Beresnevičius: Trumpas lietuvių ir prūsų religijos žodynas (Vilnius: Aidai, 2001)",
-  ],
 };
 
 export const veliuonaMeta: DeityMeta = {
