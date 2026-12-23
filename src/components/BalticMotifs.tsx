@@ -16,6 +16,24 @@ interface IconProps {
   "aria-hidden"?: boolean;
 }
 
+/** The site's mark: a plain sun with eight rays. */
+export function SunMark({ className, ...rest }: IconProps) {
+  return (
+    <svg
+      viewBox="-16 -16 32 32"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      aria-hidden={rest["aria-hidden"] ?? true}
+      className={clsx("h-5 w-5", className)}
+    >
+      <circle r="5" />
+      <path d="M0-7V-14.5M0 7V14.5M-7 0H-14.5M7 0H14.5M-5-5l-5.3-5.3M5-5l5.3-5.3M-5 5l-5.3 5.3M5 5l5.3 5.3" />
+    </svg>
+  );
+}
+
 /**
  * Eight-pointed Baltic Morning Star (Auseklis / Žvaigždė) — traditional
  * Lithuanian & Latvian protective light motif.

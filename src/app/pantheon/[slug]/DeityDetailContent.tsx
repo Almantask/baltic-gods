@@ -355,7 +355,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
             {(entry.meta.gallery ?? []).map((item, idx) => (
               <div
                 key={typeof item.title === "string" ? item.title : item.title.en}
-                className="flex flex-col rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/70 p-4 text-sm"
+                className="flex flex-col rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/70 p-4 text-sm"
               >
                 <div className="flex items-center justify-between gap-2 text-xs text-[var(--sand-muted)]">
                   <span className="font-mono uppercase tracking-[0.2em]">

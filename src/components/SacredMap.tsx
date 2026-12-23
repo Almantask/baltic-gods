@@ -287,7 +287,7 @@ export function SacredMap({
     <div
       ref={containerRef}
       className={clsx(
-        "sacred-map-container relative overflow-hidden border border-[var(--border-warm)] bg-[#070b09] shadow-2xl",
+        "sacred-map-container relative overflow-hidden border border-[var(--border-warm)] bg-[#0a1230] shadow-2xl",
         isFullscreen ? "h-full w-full" : compact ? "h-80 rounded-xl" : "h-[540px] rounded-xl",
       )}
     >
@@ -358,13 +358,13 @@ export function SacredMap({
       </MapGL>
 
       {!mapLoaded && (
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-b from-[#0b100e]/85 to-[#050708]/90">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-b from-[#0a1230]/85 to-[#060a1c]/90">
           <span className="text-sm tracking-wide text-[var(--sand-muted)]">Loading map…</span>
         </div>
       )}
 
       {!compact && !hideLegend && (
-        <div className="absolute left-3 top-3 flex max-w-[235px] flex-col rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/88 shadow-xl backdrop-blur-md">
+        <div className="absolute left-3 top-3 flex max-w-[235px] flex-col rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/88 shadow-xl backdrop-blur-md">
           <button
             type="button"
             onClick={() => setLegendCollapsed((prev) => !prev)}
@@ -447,7 +447,7 @@ export function SacredMap({
           onClick={toggleFullscreen}
           aria-label={isFullscreen ? strings.map.exitFullscreen : strings.map.fullscreen}
           className={clsx(
-            "absolute right-3 top-3 flex items-center justify-center rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/85 p-2 shadow-lg backdrop-blur-md",
+            "absolute right-3 top-3 flex items-center justify-center rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/85 p-2 shadow-lg backdrop-blur-md",
             "text-zinc-200 transition hover:border-amber-200/40 hover:text-amber-100",
           )}
         >

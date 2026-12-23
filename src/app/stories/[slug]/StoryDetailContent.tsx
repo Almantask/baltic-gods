@@ -92,7 +92,7 @@ export function StoryDetailContent({ slug }: { slug: string }) {
                   <Link
                     key={loc.id}
                     href={`/locations/${loc.id}`}
-                    className="rounded-md border border-[var(--moss)] bg-[#19241e]/85 px-2.5 py-1 text-xs text-[var(--moss-text)] transition hover:border-amber-200/45 hover:text-amber-100"
+                    className="rounded-md border border-[var(--moss)] bg-[#22305f]/85 px-2.5 py-1 text-xs text-[var(--moss-text)] transition hover:border-amber-200/45 hover:text-amber-100"
                   >
                     {loc.name}
                   </Link>
@@ -100,7 +100,7 @@ export function StoryDetailContent({ slug }: { slug: string }) {
               : meta.locations.map((loc) => (
                   <span
                     key={loc.en}
-                    className="rounded-md border border-[var(--moss)] bg-[#19241e]/85 px-2.5 py-1 text-xs text-[var(--moss-text)]"
+                    className="rounded-md border border-[var(--moss)] bg-[#22305f]/85 px-2.5 py-1 text-xs text-[var(--moss-text)]"
                   >
                     {loc[language]}
                   </span>

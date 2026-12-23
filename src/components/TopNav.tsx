@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import clsx from "clsx";
 import { useTranslation } from "@/lib/i18n";
 import { SUPPORTED_LANGUAGES } from "@/lib/constants";
-import { AuseklisMark } from "@/components/BalticMotifs";
+import { SunMark } from "@/components/BalticMotifs";
 import { GlobalSearchModal } from "@/components/GlobalSearchModal";
 
 const navLinks = [
@@ -34,23 +34,39 @@ export function TopNav() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  const onHome = pathname === "/";
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-[var(--border-warm)] bg-[#060908]/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2.5 px-6 py-3.5 text-sm text-zinc-200/90">
+      <header
+        className={clsx(
+          "inset-x-0 top-0 z-40",
+          onHome
+            ? "header-sky fixed"
+            : "sticky border-b border-[var(--border-warm)] bg-[#0b1430]/85 backdrop-blur-md",
+        )}
+      >
+        <div
+          className={clsx(
+            "mx-auto flex flex-wrap items-center gap-x-2 gap-y-0.5 py-2 text-[var(--sand)] sm:gap-x-7 lg:py-3",
+            onHome ? "px-[max(4vw,20px)]" : "max-w-6xl px-6",
+          )}
+        >
           <Link
             href="/"
-            className="group inline-flex items-center gap-2.5 font-serif text-lg font-semibold tracking-[0.2em] text-amber-200 transition hover:text-amber-100"
+            className="group mr-auto inline-flex items-center gap-2.5 whitespace-nowrap font-serif text-xl leading-none sm:gap-3 sm:text-2xl text-[var(--sand)]"
           >
-            <AuseklisMark className="h-5 w-5 text-amber-200/80 transition-transform duration-300 group-hover:rotate-45 group-hover:text-amber-200" />
-            <span>BALTIC GODS</span>
+            <SunMark className="h-7 w-7 text-amber-200 transition-transform duration-500 group-hover:rotate-45" />
+            <span>Baltic Gods</span>
           </Link>
 
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <nav aria-label="Main navigation" className="flex flex-wrap items-center gap-x-5 gap-y-1.5">
+          <div className="contents">
+            <nav
+              aria-label="Main navigation"
+              className="-mx-5 flex w-[calc(100%+2.5rem)] items-center gap-x-5 overflow-x-auto px-5 [scrollbar-width:none] lg:mx-0 lg:w-auto lg:gap-x-6 lg:overflow-visible lg:px-0 max-lg:order-last"
+            >
               {navLinks.map((link) => {
                 const active = isActive(link.href);
                 return (
@@ -58,10 +74,11 @@ export function TopNav() {
                     key={link.key}
                     href={link.href}
                     className={clsx(
-                      "relative py-1 text-xs font-semibold uppercase tracking-[0.16em] transition-colors",
+                      "relative whitespace-nowrap py-2 text-[1.06rem] transition-colors after:absolute after:inset-x-0 after:bottom-1 after:h-px after:bg-amber-200 after:transition-opacity",
                       active
-                        ? "text-amber-200 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-amber-200/80"
-                        : "text-[var(--sand-muted)] hover:text-amber-100",
+                        ? "text-amber-200 after:opacity-100"
+                        : "text-[var(--sand)] after:opacity-0 hover:after:opacity-100",
+                      link.href === "/" && "max-lg:hidden",
                     )}
                   >
                     {strings.nav[link.key]}
@@ -70,21 +87,19 @@ export function TopNav() {
               })}
             </nav>
 
-            <span aria-hidden="true" className="hidden h-4 w-px bg-[var(--border-warm)] sm:inline-block" />
-
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center sm:gap-2">
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
                 aria-label={strings.search.openSearch}
                 title={`${strings.search.openSearch} (Ctrl+K)`}
-                className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border-warm)] bg-white/[0.03] px-2.5 py-1 text-xs text-[var(--sand-muted)] transition hover:border-amber-200/40 hover:text-amber-100"
+                className="inline-flex h-10 min-w-10 items-center justify-center gap-2 rounded-full px-3 text-[var(--sand)] transition hover:bg-white/10 hover:text-amber-100"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 20 20"
                   fill="currentColor"
-                  className="h-3.5 w-3.5"
+                  className="h-[1.1rem] w-[1.1rem]"
                   aria-hidden="true"
                 >
                   <path
@@ -93,10 +108,10 @@ export function TopNav() {
                     clipRule="evenodd"
                   />
                 </svg>
-                <span className="hidden md:inline text-[0.7rem] tracking-wider opacity-75">⌘K</span>
+                <span className="hidden text-sm opacity-75 xl:inline">⌘K</span>
               </button>
 
-              <div className="flex items-center gap-0.5 text-xs tracking-wider">
+              <div className="flex items-center text-base">
                 {SUPPORTED_LANGUAGES.map((code) => (
                   <button
                     key={code}
@@ -105,10 +120,10 @@ export function TopNav() {
                     aria-pressed={language === code}
                     onClick={() => setLanguage(code)}
                     className={clsx(
-                      "rounded px-2 py-0.5 uppercase transition-colors",
+                      "h-10 min-w-9 px-2 uppercase transition-colors",
                       language === code
-                        ? "border-b border-amber-200/70 text-amber-200 font-semibold"
-                        : "text-zinc-400 hover:text-amber-100",
+                        ? "border-b-2 border-amber-200 text-amber-200"
+                        : "border-b-2 border-transparent text-[var(--sand)] opacity-80 hover:text-amber-100 hover:opacity-100",
                     )}
                   >
                     {code}

@@ -1,9 +1,11 @@
 'use client';
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import clsx from "clsx";
 import { useTranslation } from "@/lib/i18n";
 import { SUPPORTED_LANGUAGES } from "@/lib/constants";
-import { AustrasKoksMark, JuostaDivider } from "@/components/BalticMotifs";
+import { SunMark } from "@/components/BalticMotifs";
 
 const footerLinks = [
   { href: "/pantheon", key: "pantheon" },
@@ -13,54 +15,60 @@ const footerLinks = [
   { href: "/field-report", key: "field" },
 ] as const;
 
+/** The ground under every page: earth, then embers. */
 export function Footer() {
+  const pathname = usePathname();
+  const onHome = pathname === "/";
   const { language, setLanguage, strings } = useTranslation();
 
   return (
-    <footer className="mt-20 border-t border-[var(--border-warm)] bg-gradient-to-b from-[#080c0a]/80 to-[#040606]">
-      <div className="mx-auto max-w-6xl px-6 py-12">
-        <JuostaDivider className="mb-10" />
+    <footer
+      className={clsx(
+        "text-[#ecd2bd]",
+        onHome
+          ? "bg-gradient-to-b from-[#240e06] to-[#2d1006]"
+          : "mt-20 bg-[linear-gradient(transparent,#170d14_30%,#1c0c06_60%,#2d1006)] pt-16",
+      )}
+    >
+      <div className={clsx("mx-auto pb-12 pt-10", onHome ? "px-[max(6vw,20px)]" : "max-w-6xl px-6")}>
+        <p className="max-w-3xl text-balance font-serif text-4xl leading-tight text-[#ffd9a8] sm:text-5xl">
+          {strings.footer.closing}
+        </p>
+        <p className="mt-4 max-w-2xl">{strings.footer.sourcesNote}</p>
 
-        <div className="grid gap-8 md:grid-cols-[1.3fr_1fr_auto] md:items-start">
-          <div className="space-y-3">
-            <Link
-              href="/"
-              className="inline-flex items-center gap-2.5 font-serif text-lg font-semibold tracking-[0.2em] text-amber-200 transition hover:text-amber-100"
-            >
-              <AustrasKoksMark className="h-5 w-5 text-amber-200/80" />
-              <span>BALTIC GODS</span>
-            </Link>
-            <p className="max-w-md text-sm italic text-[var(--sand-muted)]">
-              {strings.footer.closing}
-            </p>
-            <p className="text-xs text-zinc-500">
-              {strings.footer.sourcesNote}
-            </p>
-          </div>
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-x-10 gap-y-5 border-t border-[#ffd9a8]/20 pt-6">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2.5 font-serif text-xl text-[#ffd9a8] transition-colors hover:text-amber-100"
+          >
+            <SunMark className="h-6 w-6" />
+            <span>Baltic Gods</span>
+          </Link>
 
-          <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-2 text-xs uppercase tracking-[0.18em] text-zinc-300/85">
+          <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-1">
             {footerLinks.map((link) => (
               <Link
                 key={link.key}
                 href={link.href}
-                className="transition-colors hover:text-amber-200"
+                className="py-1.5 underline-offset-4 transition-colors hover:text-amber-100 hover:underline"
               >
                 {strings.nav[link.key]}
               </Link>
             ))}
           </nav>
 
-          <div className="flex items-center gap-1.5 text-xs tracking-wider">
+          <div className="flex items-center">
             {SUPPORTED_LANGUAGES.map((code) => (
               <button
                 key={code}
                 type="button"
                 onClick={() => setLanguage(code)}
-                className={
+                className={clsx(
+                  "h-10 min-w-9 px-2 uppercase transition-colors",
                   language === code
-                    ? "rounded border border-amber-200/40 bg-amber-200/10 px-2.5 py-1 uppercase text-amber-200"
-                    : "rounded border border-transparent px-2.5 py-1 uppercase text-zinc-400 transition hover:text-amber-100"
-                }
+                    ? "border-b-2 border-[#ffd9a8] text-[#ffd9a8]"
+                    : "border-b-2 border-transparent opacity-80 hover:text-amber-100 hover:opacity-100",
+                )}
               >
                 {code}
               </button>

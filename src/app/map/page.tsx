@@ -93,7 +93,7 @@ export default function MapPage() {
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#0b100e]/85 px-4 py-2.5 text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
+          className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/85 px-4 py-2.5 text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
           placeholder="Ridge, dune, spring..."
         />
       </label>

@@ -12,7 +12,7 @@ import { useTranslation, formatReference } from "@/lib/i18n";
 const tagBeing =
   "rounded-md border border-amber-200/35 bg-amber-200/10 px-2.5 py-1 text-xs font-medium text-amber-100 transition hover:border-amber-200/65 hover:bg-amber-200/20";
 const tagPlace =
-  "rounded-md border border-[var(--moss)] bg-[#19241e]/85 px-2.5 py-1 text-xs text-[var(--moss-text)] transition hover:border-amber-200/45 hover:text-amber-100";
+  "rounded-md border border-[var(--moss)] bg-[#22305f]/85 px-2.5 py-1 text-xs text-[var(--moss-text)] transition hover:border-amber-200/45 hover:text-amber-100";
 const label = "text-xs font-semibold uppercase tracking-[0.18em] text-[var(--sand-muted)]";
 
 export function FestivalDetailContent({ slug }: { slug: string }) {

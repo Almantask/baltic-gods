@@ -84,7 +84,7 @@ export default function PantheonPage() {
               setQuery(e.target.value);
               setLetter(undefined);
             }}
-            className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#080d0b]/85 px-3.5 py-2.5 text-sm text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
+            className="mt-2 w-full rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/85 px-3.5 py-2.5 text-sm text-amber-50 placeholder:text-zinc-500 transition focus:border-amber-200/60 focus:outline-none"
             placeholder="Thunder, fate, earth..."
           />
         </label>
@@ -168,7 +168,7 @@ export default function PantheonPage() {
           </div>
         </div>
 
-        <blockquote className="mt-6 rounded-lg border-l-2 border-amber-200/50 bg-[#0b120e]/70 px-4 py-3 text-xs leading-relaxed text-zinc-300">
+        <blockquote className="mt-6 rounded-lg border-l-2 border-amber-200/50 bg-[#0a1230]/70 px-4 py-3 text-xs leading-relaxed text-zinc-300">
           <p className="italic text-amber-100/90">“{strings.pantheon.quote}”</p>
           <p className="mt-1.5 text-[var(--sand-muted)]">{strings.pantheon.archivistNote}</p>
         </blockquote>

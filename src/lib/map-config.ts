@@ -53,12 +53,12 @@ export const MAX_BOUNDS: [number, number, number, number] = [
   mapBounds.latMax + 3,
 ];
 
-/* Palette mirrors the previous Google Maps dark theme. */
-const LAND = "#0c110f";
-const WATER = "#050708";
-const LABEL = "#6b8d70";
-const WATER_LABEL = "#7aa0a9";
-const BORDER = "#2f3f36";
+/* Night palette, shared with the site's panels in globals.css. */
+const LAND = "#16203f";
+const WATER = "#080e24";
+const LABEL = "#9fb2dc";
+const WATER_LABEL = "#7f9fcf";
+const BORDER = "#4a5c92";
 
 const NAME: ExpressionSpecification = ["coalesce", ["get", "name:latin"], ["get", "name"]];
 

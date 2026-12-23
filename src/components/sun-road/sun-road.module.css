@@ -1,0 +1,489 @@
+/* The Sun's road: the home page's journey from first light to the roots of the oak. */
+
+.road {
+  --gold: #ffdf9a;
+  position: relative;
+  overflow-x: clip;
+  color: #fff;
+  font-size: 1.12rem;
+  line-height: 1.55;
+}
+
+.road h1,
+.road h2,
+.road h3 {
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+/* ---------- fixed backdrop ---------- */
+
+.backdrop {
+  position: fixed;
+  inset: 0 0 auto;
+  /* Largest viewport height, so phone toolbars do not resize the sky. */
+  height: 100vh;
+  height: 100lvh;
+  overflow: hidden;
+  pointer-events: none;
+  background: linear-gradient(#16264f, #7d5a86 48%, #ff9d5c 80%, #0c1022 80%);
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+}
+
+.layer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1.4s ease-out;
+}
+
+.backdrop[data-ready] .layer canvas {
+  opacity: 1;
+}
+
+.orb {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform: translate(70vw, 73vh);
+  will-change: transform;
+}
+
+.orb svg {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 62vh;
+  height: 62vh;
+  max-width: none;
+  margin: -31vh;
+}
+
+.iron {
+  color: #fff0c0;
+}
+
+.moon {
+  color: #eef4ff;
+  opacity: 0;
+}
+
+.road[data-motion="on"] .spin {
+  animation: spin 160s linear infinite;
+}
+
+.road[data-motion="on"] .spinBack {
+  animation: spin 220s linear infinite reverse;
+}
+
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+.god {
+  position: absolute;
+  bottom: 0;
+  height: 104vh;
+  max-width: none;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  opacity: 0;
+  translate: -50% 0;
+  will-change: opacity, transform;
+  mask-image: radial-gradient(ellipse 44% 50% at 50% 42%, #000 34%, rgb(0 0 0 / 0.55) 62%, transparent 96%);
+}
+
+/* ---------- hours of the day ---------- */
+
+.hours {
+  position: relative;
+  z-index: 1;
+}
+
+.hour {
+  display: flex;
+  align-items: center;
+  min-height: 150vh;
+  padding: 0 max(6vw, 20px);
+}
+
+.right {
+  justify-content: flex-end;
+  /* Clear of the pines on the right. */
+  padding-right: 13vw;
+}
+
+.words {
+  position: relative;
+  max-width: 31rem;
+  text-shadow: 0 0 18px rgb(var(--scrim, 20, 34, 63), 0.6);
+}
+
+/* A shadow in the colour of the hour, so text holds against any sky. */
+.words::before {
+  content: "";
+  position: absolute;
+  inset: -7rem -9rem;
+  z-index: -1;
+  background: radial-gradient(
+    closest-side,
+    rgb(var(--scrim, 20, 34, 63), 0.74),
+    rgb(var(--scrim, 20, 34, 63), 0.54) 55%,
+    transparent
+  );
+}
+
+.road .name {
+  margin-left: -0.04em;
+  font-size: clamp(3.6rem, 10vw, 9.4rem);
+  line-height: 0.95;
+}
+
+.epithet {
+  margin: 1.1rem 0 0.9rem;
+  font: 400 clamp(1.5rem, 2.5vw, 2.1rem) / 1.2 var(--font-serif);
+  color: var(--gold);
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--gold);
+  text-decoration: underline;
+  text-decoration-color: rgb(255 223 154 / 0.45);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 6px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.more:hover {
+  text-decoration-color: currentColor;
+}
+
+.road a:focus-visible,
+.road button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* ---------- first light ---------- */
+
+.dawn {
+  display: flex;
+  align-items: flex-start;
+  min-height: 118vh;
+  padding: 23vh max(6vw, 20px) 0;
+}
+
+.dawn .words {
+  max-width: 52rem;
+}
+
+.dawn h1 {
+  font-size: clamp(3.2rem, 8.3vw, 8rem);
+  line-height: 0.98;
+}
+
+.dawn h1 span {
+  display: block;
+}
+
+.dawn p {
+  max-width: 29rem;
+  margin: 1.8rem 0 2.2rem;
+  font-size: 1.24rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 99px;
+  background: #fff3d4;
+  color: #2c1430;
+  text-shadow: none;
+  font-weight: 700;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.action:hover {
+  background: var(--gold);
+}
+
+.actionQuiet {
+  background: rgb(var(--scrim, 20, 34, 63), 0.45);
+  box-shadow: inset 0 0 0 1.5px rgb(255 243 212 / 0.75);
+  color: #fff;
+}
+
+.actionQuiet:hover {
+  color: #2c1430;
+}
+
+.actions .more {
+  margin: 0 0 0 12px;
+  color: #fff;
+}
+
+/* ---------- stories at sunset ---------- */
+
+.sunset {
+  display: grid;
+  align-content: center;
+  gap: 5vh;
+  min-height: 150vh;
+  padding: 22vh max(6vw, 20px);
+}
+
+.sunset h2 {
+  font-size: clamp(3.2rem, 8vw, 7rem);
+  line-height: 0.95;
+}
+
+.tales {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 48px);
+}
+
+.tale {
+  padding: 22px 20px 40px;
+  border-top: 2px solid var(--gold);
+  background: linear-gradient(rgb(var(--scrim, 27, 22, 58), 0.86), rgb(var(--scrim, 27, 22, 58), 0.62));
+}
+
+.tale h3 {
+  margin-bottom: 0.7rem;
+  font-size: clamp(1.7rem, 2.5vw, 2.4rem);
+  line-height: 1.05;
+  transition: color 160ms ease;
+}
+
+.tale:hover h3 {
+  color: var(--gold);
+}
+
+.sunset .more {
+  justify-self: start;
+  margin: 0;
+  color: #fff;
+}
+
+/* ---------- sacred places by night ---------- */
+
+.night {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 4vw;
+  min-height: 150vh;
+  padding: 20vh max(6vw, 20px) 12vh;
+}
+
+.constellation {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.05;
+}
+
+.night h2 {
+  font-size: clamp(2.8rem, 4.4vw, 4.2rem);
+  line-height: 1;
+}
+
+.lands {
+  margin-top: 1rem;
+  color: #c6d3f2;
+}
+
+.places {
+  margin-top: 1.2rem;
+}
+
+.place {
+  display: block;
+  padding: 11px 0 13px;
+  border-top: 1px solid rgb(255 223 154 / 0.35);
+}
+
+.placeHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  margin-bottom: 3px;
+}
+
+.placeName {
+  font: 400 1.35rem / 1.2 var(--font-serif);
+  color: var(--gold);
+}
+
+.place:hover .placeName {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.placeRegion {
+  font-size: 1rem;
+  color: #c6d3f2;
+}
+
+/* ---------- under the roots ---------- */
+
+.underground {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  padding: 0 max(6vw, 20px) 12vh;
+  background: linear-gradient(#04060d, #0d0807 14%, #1c0c06 70%, #240e06);
+}
+
+.roots,
+.sparks {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  pointer-events: none;
+}
+
+.roots {
+  height: min(135vh, 1500px);
+}
+
+.sparks {
+  inset: auto 0 0;
+  height: 130vh;
+}
+
+.under {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 5vw;
+  min-height: 120vh;
+}
+
+.under img {
+  width: 100%;
+  max-height: 112vh;
+  object-fit: cover;
+  object-position: 50% 20%;
+  mask-image: radial-gradient(ellipse 50% 50%, #000 38%, transparent 96%);
+}
+
+.under:nth-of-type(even) img {
+  order: -1;
+}
+
+.under .words {
+  z-index: 1;
+}
+
+.under .words::before {
+  content: none;
+}
+
+.under .epithet {
+  color: #ffb36b;
+}
+
+.whole {
+  position: relative;
+  z-index: 1;
+  font: 400 clamp(1.7rem, 3vw, 2.6rem) / 1.2 var(--font-serif);
+}
+
+/* ---------- pause button ---------- */
+
+.motion {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 3;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 99px;
+  background: rgb(var(--scrim, 20, 34, 63), 0.7);
+  box-shadow: inset 0 0 0 1px rgb(255 243 212 / 0.45);
+  color: #fff;
+  cursor: pointer;
+}
+
+.motion:hover {
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+}
+
+@media (max-width: 820px) {
+  .road {
+    font-size: 1.03rem;
+  }
+
+  .god {
+    bottom: 18vh;
+    left: 50% !important;
+    height: 78vh;
+  }
+
+  .hour {
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 0 20px 31vh;
+  }
+
+  .words::before {
+    inset: -3rem -2rem;
+  }
+
+  .dawn {
+    padding-top: 20vh;
+  }
+
+  .actions .more {
+    min-height: 52px;
+    margin: 0;
+    padding: 0 22px;
+    border-radius: 99px;
+    background: rgb(var(--scrim, 20, 34, 63), 0.6);
+    text-decoration: none;
+  }
+
+  .tales,
+  .night,
+  .under {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .under {
+    min-height: 0;
+    padding: 14vh 0 4vh;
+  }
+
+  .under img {
+    order: -1;
+    max-height: 70vh;
+  }
+}

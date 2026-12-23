@@ -35,7 +35,7 @@ export const LeyIndexCard = memo(function LeyIndexCard({
       className={`group cursor-pointer rounded-lg border px-4 py-3.5 transition-all duration-200 ${
         isSelected
           ? "border-amber-200/55 bg-amber-200/[0.08] shadow-[0_0_20px_rgba(214,167,79,0.1)]"
-          : "border-[var(--border-warm)] bg-[#0a0f0d]/60 hover:border-amber-200/35 hover:bg-white/[0.03]"
+          : "border-[var(--border-warm)] bg-[#0a1230]/60 hover:border-amber-200/35 hover:bg-white/[0.03]"
       }`}
     >
       <div className="flex w-full items-start justify-between gap-2 text-left">

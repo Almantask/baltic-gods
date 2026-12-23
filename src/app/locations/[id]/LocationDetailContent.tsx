@@ -60,7 +60,7 @@ export function LocationDetailContent({ id }: { id: string }) {
             <span className="rounded-md border border-[var(--border-warm)] bg-white/[0.04] px-2.5 py-1 text-amber-50">
               {strings.map.categories[meta.siteType] ?? meta.siteType}
             </span>
-            <span className="rounded-md border border-[var(--moss)] bg-[#19241e]/80 px-2.5 py-1 text-[var(--moss-text)]">
+            <span className="rounded-md border border-[var(--moss)] bg-[#22305f]/80 px-2.5 py-1 text-[var(--moss-text)]">
               {strings.location.regions[meta.region] ?? meta.region}
             </span>
           </div>

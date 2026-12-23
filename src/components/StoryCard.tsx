@@ -53,7 +53,7 @@ export function StoryCard({ story }: Props) {
         {story.locations.map((loc) => (
           <span
             key={loc.en}
-            className="rounded-md border border-[var(--moss)] bg-[#19241e]/80 px-2 py-0.5 text-xs text-[var(--moss-text)]"
+            className="rounded-md border border-[var(--moss)] bg-[#22305f]/80 px-2 py-0.5 text-xs text-[var(--moss-text)]"
           >
             {loc[language]}
           </span>
