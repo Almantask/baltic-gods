@@ -156,3 +156,27 @@ export interface FestivalEntry {
   Content: FestivalContent;
   contentByLang: Record<Language, FestivalContent>;
 }
+
+/* ---------- Trimmed shapes that pages send to the browser ---------- */
+
+export interface BeingRef {
+  slug: string;
+  name: string;
+}
+
+export type DeityCardData = Pick<
+  DeityMeta,
+  "slug" | "name" | "domain" | "epithet" | "summary" | "altNames" | "accent" | "keywords"
+>;
+
+export type StoryCardData = Pick<
+  StoryMeta,
+  "slug" | "title" | "summary" | "locations" | "regionDetails"
+> & { beings: BeingRef[] };
+
+export type FestivalCardData = Pick<
+  FestivalMeta,
+  "slug" | "name" | "altNames" | "summary" | "date" | "season" | "tradition" | "accent"
+> & { beings: BeingRef[] };
+
+export type LocationMapData = Omit<LocationMeta, "tribe" | "period" | "references">;

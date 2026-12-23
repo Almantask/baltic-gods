@@ -3,6 +3,7 @@ import { within } from "@testing-library/react";
 import { DeityDetailContent } from "@/app/pantheon/[slug]/DeityDetailContent";
 import { deities, deityBySlug } from "@/content/deities";
 import { findLocationPoint } from "@/content/locations";
+import { getDeityDetail } from "@/lib/page-data";
 import { renderWithProviders } from "../testing/render-with-providers";
 
 jest.mock("next/navigation", () => ({
@@ -30,7 +31,7 @@ afterAll(() => {
 describe("Deity detail page", () => {
   it("renders lore and highlights passed location", () => {
     const { getByRole, getByText } = renderWithProviders(
-      <DeityDetailContent slug="perkunas" />,
+      <DeityDetailContent {...getDeityDetail("perkunas")!} />,
     );
 
     expect(getByRole("heading", { name: /Perkūnas/ })).toBeInTheDocument();
@@ -40,23 +41,20 @@ describe("Deity detail page", () => {
   it("renders each deity without errors", () => {
     for (const entry of deities) {
       const { getByRole, unmount } = renderWithProviders(
-        <DeityDetailContent slug={entry.meta.slug} />,
+        <DeityDetailContent {...getDeityDetail(entry.meta.slug)!} />,
       );
       expect(getByRole("heading", { level: 1 })).toHaveTextContent(entry.meta.name);
       unmount();
     }
   });
 
-  it("renders nothing for an unknown slug", () => {
-    const { container } = renderWithProviders(
-      <DeityDetailContent slug="unknown-deity" />,
-    );
-    expect(container.innerHTML).toBe("");
+  it("has no page data for an unknown slug", () => {
+    expect(getDeityDetail("unknown-deity")).toBeUndefined();
   });
 
   it("displays domain and alt names", () => {
     const { getAllByText } = renderWithProviders(
-      <DeityDetailContent slug="perkunas" />,
+      <DeityDetailContent {...getDeityDetail("perkunas")!} />,
     );
     expect(getAllByText("Dievas").length).toBeGreaterThan(0);
   });
@@ -65,7 +63,7 @@ describe("Deity detail page", () => {
     const entry = deityBySlug["perkunas"];
     const firstLocation = findLocationPoint(entry.meta.locations[0].id, "lt", entry.meta.locations[0])!;
     const { getAllByText } = renderWithProviders(
-      <DeityDetailContent slug="perkunas" />,
+      <DeityDetailContent {...getDeityDetail("perkunas")!} />,
     );
     expect(getAllByText(firstLocation.name).length).toBeGreaterThan(0);
   });
@@ -77,7 +75,7 @@ describe("Deity detail page", () => {
       (loc) => findLocationPoint(loc.id, "lt", loc)!,
     );
     const { getByRole, getByText } = renderWithProviders(
-      <DeityDetailContent slug="perkunas" />,
+      <DeityDetailContent {...getDeityDetail("perkunas")!} />,
     );
 
     // Both locations should be visible initially

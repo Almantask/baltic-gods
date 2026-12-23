@@ -1,34 +1,22 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo } from "react";
-import { SacredMap } from "@/components/SacredMap";
+import { Link } from "@/components/Link";
+import { LazySacredMap } from "@/components/LazyMaps";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { locationEntryById, findLocationPoint } from "@/content/locations";
-import { deityBySlug } from "@/content/deities";
-import { getFestivalsForLocation } from "@/content/festivals";
 import { RelatedFestivals } from "@/components/RelatedFestivals";
 import { auraPalette } from "@/lib/constants";
-import { useTranslation, formatReference } from "@/lib/i18n";
+import { useTranslation } from "@/lib/i18n";
+import { toLocationPoint } from "@/lib/location-point";
+import { formatReference } from "@/lib/localize";
+import type { LocationDetailData } from "@/lib/page-data";
 
-export function LocationDetailContent({ id }: { id: string }) {
+export function LocationDetailContent({ location: meta, deity, festivals, lore }: LocationDetailData) {
   const { language, strings } = useTranslation();
-  const entry = locationEntryById[id];
-  const meta = entry?.meta;
-
-  const location = useMemo(
-    () => (meta ? findLocationPoint(id, language) : undefined),
-    [id, language, meta],
-  );
-
-  if (!entry || !meta || !location) {
-    return null;
-  }
-
-  const deity = deityBySlug[meta.deity];
+  const location = useMemo(() => toLocationPoint(meta, language), [meta, language]);
+  const mapLocations = useMemo(() => [location], [location]);
   const aura = auraPalette[meta.aura];
   const coordinates = `${meta.coordinates[0].toFixed(3)}°N · ${meta.coordinates[1].toFixed(3)}°E`;
-  const LocationContent = entry.contentByLang[language] ?? entry.Content;
 
   return (
     <div className="space-y-8">
@@ -99,7 +87,7 @@ export function LocationDetailContent({ id }: { id: string }) {
               {strings.location.lore}
             </h2>
             <div className="editorial-prose mt-4">
-              <LocationContent />
+              {lore[language]}
             </div>
           </div>
         </div>
@@ -135,12 +123,12 @@ export function LocationDetailContent({ id }: { id: string }) {
               <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200/85">
                 {strings.location.deityLink}
               </dt>
-              <dd className="mt-1 text-zinc-200">{deity?.meta.name ?? meta.deity}</dd>
+              <dd className="mt-1 text-zinc-200">{deity?.name ?? meta.deity}</dd>
             </div>
           </dl>
           {deity && (
             <Link
-              href={`/pantheon/${deity.meta.slug}?location=${meta.id}`}
+              href={`/pantheon/${deity.slug}?location=${meta.id}`}
               className="inline-flex items-center justify-center rounded-md border border-amber-200/45 bg-amber-200/10 px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-amber-100 transition hover:bg-amber-200/20"
             >
               {strings.location.openDeity} →
@@ -162,8 +150,8 @@ export function LocationDetailContent({ id }: { id: string }) {
           </Link>
         </div>
         <div className="mt-4">
-          <SacredMap
-            locations={[location]}
+          <LazySacredMap
+            locations={mapLocations}
             selectedLocationId={location.id}
             compact
             allowNavigate={false}
@@ -171,7 +159,7 @@ export function LocationDetailContent({ id }: { id: string }) {
         </div>
       </div>
 
-      <RelatedFestivals festivals={getFestivalsForLocation(id)} />
+      <RelatedFestivals festivals={festivals} />
 
       {(meta.references ?? []).length > 0 && (
         <section className="glass rounded-xl p-6">

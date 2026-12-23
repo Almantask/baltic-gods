@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation";
-import { stories, storyBySlug } from "@/content/stories";
+import { getStoryCards, getStoryDetail } from "@/lib/page-data";
 import { StoryDetailContent } from "./StoryDetailContent";
 
 export async function generateStaticParams() {
-  return stories.map((entry) => ({ slug: entry.meta.slug }));
+  return getStoryCards().map(({ slug }) => ({ slug }));
 }
 
 export default async function StoryDetail({
@@ -12,10 +12,11 @@ export default async function StoryDetail({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const detail = getStoryDetail(slug);
 
-  if (!storyBySlug[slug]) {
+  if (!detail) {
     notFound();
   }
 
-  return <StoryDetailContent slug={slug} />;
+  return <StoryDetailContent {...detail} />;
 }

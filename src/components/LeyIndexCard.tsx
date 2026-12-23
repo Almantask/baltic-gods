@@ -1,7 +1,7 @@
 'use client';
 
 import { memo } from "react";
-import Link from "next/link";
+import { Link } from "@/components/Link";
 import { useTranslation } from "@/lib/i18n";
 import type { LocationPoint } from "@/types/content";
 

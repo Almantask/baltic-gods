@@ -1,24 +1,18 @@
 'use client';
 
-import Link from "next/link";
+import { Link } from "@/components/Link";
 import { useMemo, useState } from "react";
-import { storyBySlug } from "@/content/stories";
-import { deityBySlug } from "@/content/deities";
-import { SacredMap } from "@/components/SacredMap";
+import { LazySacredMap } from "@/components/LazyMaps";
 import { LeyIndexCard } from "@/components/LeyIndexCard";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JuostaDivider } from "@/components/BalticMotifs";
-import { getStoryLocations } from "@/lib/story-locations";
-import { useTranslation, formatReference } from "@/lib/i18n";
-import type { LocationPoint } from "@/types/content";
+import { useTranslation } from "@/lib/i18n";
+import { formatReference } from "@/lib/localize";
+import type { StoryDetailData } from "@/lib/page-data";
 
-export function StoryDetailContent({ slug }: { slug: string }) {
+export function StoryDetailContent({ story: meta, beings, locationsByLang, lore }: StoryDetailData) {
   const { language, strings } = useTranslation();
-  const entry = storyBySlug[slug];
-  const relatedLocations = useMemo<LocationPoint[]>(
-    () => (entry ? getStoryLocations(entry.meta, language) : []),
-    [entry, language],
-  );
+  const relatedLocations = locationsByLang[language];
   const [manualSelectedId, setManualSelectedId] = useState<string | undefined>(undefined);
   const selectedLocationId = useMemo(() => {
     if (manualSelectedId && relatedLocations.some((loc) => loc.id === manualSelectedId)) {
@@ -26,11 +20,6 @@ export function StoryDetailContent({ slug }: { slug: string }) {
     }
     return relatedLocations[0]?.id;
   }, [manualSelectedId, relatedLocations]);
-
-  if (!entry) return null;
-  const { meta } = entry;
-
-  const StoryContent = entry.contentByLang[language];
 
   return (
     <article className="flex flex-col gap-8">
@@ -69,18 +58,15 @@ export function StoryDetailContent({ slug }: { slug: string }) {
             <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--sand-muted)]">
               {strings.stories.beings}:
             </span>
-            {meta.beings.map((beingSlug) => {
-              const deity = deityBySlug[beingSlug];
-              return (
-                <Link
-                  key={beingSlug}
-                  href={`/pantheon/${beingSlug}`}
-                  className="rounded-md border border-amber-200/35 bg-amber-200/10 px-2.5 py-1 text-xs font-medium text-amber-100 transition hover:border-amber-200/65 hover:bg-amber-200/20"
-                >
-                  {deity ? deity.meta.name : beingSlug}
-                </Link>
-              );
-            })}
+            {beings.map((being) => (
+              <Link
+                key={being.slug}
+                href={`/pantheon/${being.slug}`}
+                className="rounded-md border border-amber-200/35 bg-amber-200/10 px-2.5 py-1 text-xs font-medium text-amber-100 transition hover:border-amber-200/65 hover:bg-amber-200/20"
+              >
+                {being.name}
+              </Link>
+            ))}
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -111,7 +97,7 @@ export function StoryDetailContent({ slug }: { slug: string }) {
 
       <section className="glass rounded-xl px-6 py-10 sm:px-12 sm:py-12">
         <div className="editorial-prose story-prose mx-auto max-w-[65ch]">
-          <StoryContent />
+          {lore[language]}
         </div>
         <JuostaDivider className="mx-auto mt-10 max-w-xs" />
       </section>
@@ -135,7 +121,7 @@ export function StoryDetailContent({ slug }: { slug: string }) {
             </span>
           </div>
           <div className="grid items-start gap-5 lg:grid-cols-[1.25fr_0.75fr]">
-            <SacredMap
+            <LazySacredMap
               locations={relatedLocations}
               selectedLocationId={selectedLocationId}
               onSelect={(loc) => setManualSelectedId(loc.id)}

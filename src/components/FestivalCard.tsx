@@ -1,13 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import type { FestivalMeta } from "@/types/content";
-import { deityBySlug } from "@/content/deities";
+import { Link } from "@/components/Link";
+import type { FestivalCardData } from "@/types/content";
 import { useTranslation } from "@/lib/i18n";
 import { AuseklisMark } from "@/components/BalticMotifs";
 
 interface Props {
-  festival: FestivalMeta;
+  festival: FestivalCardData;
   /** Compact variant for "Festivals" blocks on deity and location pages. */
   compact?: boolean;
 }
@@ -48,12 +47,12 @@ export function FestivalCard({ festival, compact = false }: Props) {
 
       {!compact && festival.beings.length > 0 && (
         <div className="mt-auto flex flex-wrap gap-1.5 border-t border-[var(--border-warm)] pt-3">
-          {festival.beings.map((slug) => (
+          {festival.beings.map((being) => (
             <span
-              key={slug}
+              key={being.slug}
               className="rounded-md border border-amber-200/30 bg-amber-200/10 px-2 py-0.5 text-xs text-amber-100"
             >
-              {deityBySlug[slug]?.meta.name ?? slug}
+              {being.name}
             </span>
           ))}
         </div>

@@ -18,6 +18,7 @@ function generateStoriesIndex() {
   let out = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 // Run 'npm run generate' to update.
 
+import "server-only";
 import * as React from "react";
 import dynamic from "next/dynamic";
 import type { StoryEntry } from "@/types/content";
@@ -68,9 +69,11 @@ function generateLocationsIndex() {
   let out = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 // Run 'npm run generate' to update.
 
+import "server-only";
 import * as React from "react";
 import dynamic from "next/dynamic";
 import { DEFAULT_LANGUAGE } from "@/lib/constants";
+import { toLocationPoint } from "@/lib/location-point";
 import type { Language, LocationEntry, LocationMeta, LocationPoint } from "@/types/content";
 import * as meta from "./meta";
 
@@ -111,20 +114,6 @@ export const locationById: Record<string, LocationMeta> = Object.fromEntries(
   locationEntries.map((entry) => [entry.meta.id, entry.meta])
 );
 
-export function toLocationPoint(metaInfo: LocationMeta, language: Language, fallback?: LocationPoint): LocationPoint {
-  return {
-    id: metaInfo.id,
-    name: metaInfo.name[language] ?? fallback?.name ?? metaInfo.name.en,
-    coordinates: metaInfo.coordinates,
-    region: metaInfo.region,
-    description: metaInfo.description[language] ?? fallback?.description ?? metaInfo.description.en,
-    siteType: metaInfo.siteType,
-    aura: metaInfo.aura,
-    deity: metaInfo.deity,
-    significance: metaInfo.significance[language] ?? fallback?.significance ?? metaInfo.significance.en,
-  };
-}
-
 export function getLocationPoints(language: Language = DEFAULT_LANGUAGE) {
   return locationEntries.map((entry) => toLocationPoint(entry.meta, language));
 }
@@ -157,6 +146,7 @@ function generateDeitiesIndex() {
   let out = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 // Run 'npm run generate' to update.
 
+import "server-only";
 import * as React from "react";
 import dynamic from "next/dynamic";
 import type { DeityEntry } from "@/types/content";
@@ -234,6 +224,7 @@ function generateFestivalsIndex() {
   let out = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 // Run 'npm run generate' to update.
 
+import "server-only";
 import * as React from "react";
 import dynamic from "next/dynamic";
 import type { FestivalEntry } from "@/types/content";

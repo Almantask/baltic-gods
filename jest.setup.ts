@@ -28,6 +28,12 @@ jest.mock("@tanstack/react-virtual", () => ({
   }
 }));
 
+/* Page tests exercise the maps themselves; lazy-maps.test.tsx covers the deferral. */
+jest.mock("./src/components/LazyMaps", () => ({
+  LazySacredMap: jest.requireActual("./src/components/SacredMap").SacredMap,
+  LazyCoordinatePickerMap: jest.requireActual("./src/components/CoordinatePickerMap").CoordinatePickerMap,
+}));
+
 /* ---------- MapLibre / react-map-gl stubs (jsdom has no WebGL) ---------- */
 jest.mock("react-map-gl/maplibre", () => {
   // eslint-disable-next-line @typescript-eslint/no-require-imports

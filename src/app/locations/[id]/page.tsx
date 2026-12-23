@@ -1,10 +1,9 @@
-import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { locationById, locationMetas } from "@/content/locations";
+import { getLocationDetail, getMapLocations } from "@/lib/page-data";
 import { LocationDetailContent } from "./LocationDetailContent";
 
 export async function generateStaticParams() {
-  return locationMetas.map((loc) => ({ id: loc.id }));
+  return getMapLocations().map(({ id }) => ({ id }));
 }
 
 export default async function LocationDetail({
@@ -13,14 +12,11 @@ export default async function LocationDetail({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
+  const detail = getLocationDetail(id);
 
-  if (!locationById[id]) {
+  if (!detail) {
     notFound();
   }
 
-  return (
-    <Suspense>
-      <LocationDetailContent id={id} />
-    </Suspense>
-  );
+  return <LocationDetailContent {...detail} />;
 }

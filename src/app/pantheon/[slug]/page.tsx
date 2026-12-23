@@ -1,10 +1,11 @@
-import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { deities, deityBySlug } from "@/content/deities";
+import { HeroPreload } from "@/components/HeroPreload";
+import { getDeityHeroImage } from "@/lib/deity-visuals";
+import { getDeityCards, getDeityDetail } from "@/lib/page-data";
 import { DeityDetailContent } from "./DeityDetailContent";
 
 export async function generateStaticParams() {
-  return deities.map((entry) => ({ slug: entry.meta.slug }));
+  return getDeityCards().map(({ slug }) => ({ slug }));
 }
 
 export default async function DeityDetail({
@@ -13,14 +14,16 @@ export default async function DeityDetail({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const detail = getDeityDetail(slug);
 
-  if (!deityBySlug[slug]) {
+  if (!detail) {
     notFound();
   }
 
   return (
-    <Suspense>
-      <DeityDetailContent slug={slug} />
-    </Suspense>
+    <>
+      <HeroPreload src={getDeityHeroImage(detail.deity)} />
+      <DeityDetailContent {...detail} />
+    </>
   );
 }

@@ -18,6 +18,7 @@ import {
   SACRED_DARK_STYLE,
 } from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
+import "./maplibre.css";
 
 ensureMapLibreWorker();
 

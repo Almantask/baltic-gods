@@ -1,32 +1,30 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
-import Link from "next/link";
-import { SacredMap } from "@/components/SacredMap";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Link } from "@/components/Link";
+import { LazySacredMap } from "@/components/LazyMaps";
 import { LeyIndexCard } from "@/components/LeyIndexCard";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { DeitySigil, JuostaDivider } from "@/components/BalticMotifs";
 import { DeityLoreBody, type TocHeading } from "@/components/DeityLoreBody";
-import { deityBySlug } from "@/content/deities";
-import { findLocationPoint } from "@/content/locations";
-import { getFestivalsForDeity } from "@/content/festivals";
 import { RelatedFestivals } from "@/components/RelatedFestivals";
 import { useSearchParams } from "next/navigation";
+import { useTranslation } from "@/lib/i18n";
 import {
-  useTranslation,
   resolveTranslatedText,
   formatReference,
   localizeSymbol,
   localizeKeyword,
   localizeMaterialLegacy,
-} from "@/lib/i18n";
+} from "@/lib/localize";
 import { domainPalette, toggleCategoryFocus } from "@/lib/constants";
 import {
   getDeityHeroImage,
   getDeityMotif,
   getUniqueDisplayKeywords,
 } from "@/lib/deity-visuals";
-import type { Domain, LocationPoint, SiteCategory } from "@/types/content";
+import type { DeityDetailData } from "@/lib/page-data";
+import type { Domain, SiteCategory } from "@/types/content";
 
 const domainKey: Record<Domain, "domainGod" | "domainCreature" | "domainPerson"> = {
   God: "domainGod",
@@ -36,10 +34,19 @@ const domainKey: Record<Domain, "domainGod" | "domainCreature" | "domainPerson">
 
 const ROMAN_PLATES = ["I", "II", "III", "IV", "V", "VI"];
 
-export function DeityDetailContent({ slug }: { slug: string }) {
-  const searchParams = useSearchParams();
+/**
+ * Reports the `?location=` a reader arrived with. Kept apart because reading
+ * search params leaves the surrounding Suspense boundary out of the static HTML.
+ */
+function RequestedLocation({ onChange }: { onChange: (id: string | undefined) => void }) {
+  const id = useSearchParams().get("location") ?? undefined;
+  useEffect(() => onChange(id), [id, onChange]);
+  return null;
+}
+
+export function DeityDetailContent({ deity, locationsByLang, festivals, lore }: DeityDetailData) {
   const { language, strings } = useTranslation();
-  const entry = deityBySlug[slug];
+  const locations = locationsByLang[language];
   const [hiddenCategories, setHiddenCategories] = useState<Set<SiteCategory>>(new Set());
   const [tocHeadings, setTocHeadings] = useState<TocHeading[]>([]);
 
@@ -48,16 +55,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
   }, []);
 
   const [manualSelectedId, setManualSelectedId] = useState<string | undefined>(undefined);
-
-  const locations = useMemo<LocationPoint[]>(
-    () =>
-      entry
-        ? entry.meta.locations
-            .map((loc) => findLocationPoint(loc.id, language, loc))
-            .filter((loc): loc is LocationPoint => Boolean(loc))
-        : [],
-    [entry, language],
-  );
+  const [requestedLocation, setRequestedLocation] = useState<string | undefined>(undefined);
 
   const visibleLocations = useMemo(
     () =>
@@ -67,11 +65,6 @@ export function DeityDetailContent({ slug }: { slug: string }) {
     [hiddenCategories, locations],
   );
 
-  if (!entry) {
-    return null;
-  }
-
-  const requestedLocation = searchParams.get("location") ?? undefined;
   const selectedLocationId =
     manualSelectedId ||
     (locations.some((l) => l.id === requestedLocation)
@@ -81,30 +74,31 @@ export function DeityDetailContent({ slug }: { slug: string }) {
     ? locations.find((loc) => loc.id === requestedLocation)
     : undefined;
 
-  const accent = entry.meta.accent || domainPalette[entry.meta.domain] || "#d6a74f";
-  const motif = getDeityMotif(entry.meta);
-  const heroImageUrl = getDeityHeroImage(entry.meta);
+  const accent = deity.accent || domainPalette[deity.domain] || "#d6a74f";
+  const motif = getDeityMotif(deity);
+  const heroImageUrl = getDeityHeroImage(deity);
 
-  const localizedAltName = entry.meta.altNames?.[language]?.trim();
+  const localizedAltName = deity.altNames?.[language]?.trim();
   const showAltName = Boolean(
-    localizedAltName && localizedAltName.toLowerCase() !== entry.meta.name.trim().toLowerCase(),
+    localizedAltName && localizedAltName.toLowerCase() !== deity.name.trim().toLowerCase(),
   );
 
   const displayKeywords = getUniqueDisplayKeywords(
-    entry.meta,
-    (word) => entry.meta.keywordsByLang?.[word]?.[language] ?? localizeKeyword(word, language),
+    deity,
+    (word) => deity.keywordsByLang?.[word]?.[language] ?? localizeKeyword(word, language),
     6,
   );
 
-  const LangContent = entry.contentByLang[language] ?? entry.Content;
-
   return (
     <div className="space-y-8">
+      <Suspense fallback={null}>
+        <RequestedLocation onChange={setRequestedLocation} />
+      </Suspense>
       <Breadcrumbs
         items={[
           { label: strings.nav.home, href: "/" },
           { label: strings.nav.pantheon, href: "/pantheon" },
-          { label: entry.meta.name },
+          { label: deity.name },
         ]}
       />
 
@@ -137,12 +131,12 @@ export function DeityDetailContent({ slug }: { slug: string }) {
                   className="h-1.5 w-1.5 rounded-full"
                   style={{ backgroundColor: accent }}
                 />
-                {strings.pantheon[domainKey[entry.meta.domain]]}
+                {strings.pantheon[domainKey[deity.domain]]}
               </span>
             </div>
 
             <h1 className="text-4xl font-semibold text-amber-50 sm:text-5xl lg:text-6xl">
-              {entry.meta.name}
+              {deity.name}
             </h1>
 
             {showAltName && (
@@ -155,11 +149,11 @@ export function DeityDetailContent({ slug }: { slug: string }) {
             )}
 
             <p className="font-serif text-xl italic text-amber-100/90">
-              {entry.meta.epithet[language]}
+              {deity.epithet[language]}
             </p>
 
             <p className="max-w-2xl text-base leading-relaxed text-zinc-200/95">
-              {entry.meta.summary[language]}
+              {deity.summary[language]}
             </p>
 
             {displayKeywords.length > 0 && (
@@ -208,10 +202,10 @@ export function DeityDetailContent({ slug }: { slug: string }) {
           </h2>
           <DeityLoreBody
             factCheckLabel={strings.deity.factCheckToggle}
-            contentKey={`${slug}-${language}`}
+            contentKey={`${deity.slug}-${language}`}
             onHeadingsReady={setTocHeadings}
           >
-            <LangContent />
+            {lore[language]}
           </DeityLoreBody>
         </article>
 
@@ -245,7 +239,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
                     </a>
                   </li>
                 )}
-                {(entry.meta.references ?? []).length > 0 && (
+                {(deity.references ?? []).length > 0 && (
                   <li>
                     <a
                       href="#scholarly-references"
@@ -259,13 +253,13 @@ export function DeityDetailContent({ slug }: { slug: string }) {
             </nav>
           )}
 
-          {(entry.meta.symbols ?? []).length > 0 && (
+          {(deity.symbols ?? []).length > 0 && (
             <div className="glass rounded-xl p-5">
               <h3 className="text-lg font-semibold text-amber-100">
                 {strings.deity.symbolicCards}
               </h3>
               <dl className="mt-3 divide-y divide-[var(--border-warm)] text-sm">
-                {(entry.meta.symbols ?? []).map((symbol, idx) => {
+                {(deity.symbols ?? []).map((symbol, idx) => {
                   const localized = localizeSymbol(symbol, language);
                   return (
                     <div key={`${localized.label}-${idx}`} className="py-2.5 first:pt-0 last:pb-0">
@@ -282,13 +276,13 @@ export function DeityDetailContent({ slug }: { slug: string }) {
             </div>
           )}
 
-          {(entry.meta.materialLegacy ?? []).length > 0 && (
+          {(deity.materialLegacy ?? []).length > 0 && (
             <div className="glass rounded-xl p-5">
               <h3 className="text-lg font-semibold text-amber-100">
                 {strings.deity.materialLegacy}
               </h3>
               <ul className="mt-3 space-y-2.5 text-sm leading-relaxed text-zinc-300">
-                {(entry.meta.materialLegacy ?? []).map((item, idx) => (
+                {(deity.materialLegacy ?? []).map((item, idx) => (
                   <li key={typeof item === "string" ? item : idx} className="flex items-start gap-2.5">
                     <span
                       aria-hidden="true"
@@ -318,7 +312,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
               </p>
             </div>
             <div className="grid items-start gap-6 lg:grid-cols-[1fr_360px]">
-              <SacredMap
+              <LazySacredMap
                 locations={locations}
                 selectedLocationId={selectedLocationId}
                 onSelect={(loc) => setManualSelectedId(loc.id)}
@@ -344,15 +338,15 @@ export function DeityDetailContent({ slug }: { slug: string }) {
         </>
       )}
 
-      <RelatedFestivals festivals={getFestivalsForDeity(slug)} />
+      <RelatedFestivals festivals={festivals} />
 
-      {(entry.meta.gallery ?? []).length > 0 && (
+      {(deity.gallery ?? []).length > 0 && (
         <section className="glass rounded-xl p-6 sm:p-8">
           <h3 className="text-2xl font-semibold text-amber-100">
             {strings.deity.gallery}
           </h3>
           <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
-            {(entry.meta.gallery ?? []).map((item, idx) => (
+            {(deity.gallery ?? []).map((item, idx) => (
               <div
                 key={typeof item.title === "string" ? item.title : item.title.en}
                 className="flex flex-col rounded-lg border border-[var(--border-warm)] bg-[#0a1230]/70 p-4 text-sm"
@@ -380,7 +374,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
         </section>
       )}
 
-      {(entry.meta.references ?? []).length > 0 && (
+      {(deity.references ?? []).length > 0 && (
         <section
           id="scholarly-references"
           className="glass scroll-mt-24 rounded-xl p-6 sm:p-8"
@@ -397,7 +391,7 @@ export function DeityDetailContent({ slug }: { slug: string }) {
             </Link>
           </div>
           <ol className="mt-5 grid grid-cols-1 gap-x-8 gap-y-2.5 text-xs leading-relaxed text-zinc-300 md:grid-cols-2">
-            {(entry.meta.references ?? []).map((ref, idx) => {
+            {(deity.references ?? []).map((ref, idx) => {
               const formatted = formatReference(ref, language);
               return (
                 <li key={`${ref}-${idx}`} className="flex items-start gap-2.5">

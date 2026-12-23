@@ -27,6 +27,7 @@ import {
 } from "@/lib/map-config";
 import { useTranslation } from "@/lib/i18n";
 import type { LocationPoint, SiteCategory } from "@/types/content";
+import "./maplibre.css";
 
 ensureMapLibreWorker();
 

@@ -9,12 +9,12 @@ export function withBasePath(assetPath: string): string {
 }
 
 export const HERO_IMAGES = {
-  grove: "/images/hero-baltic-grove.jpg",
-  thunder: "/images/hero-thunder-oak.jpg",
-  coast: "/images/hero-amber-coast.jpg",
-  earth: "/images/hero-earth-meadow.jpg",
-  hearth: "/images/hero-hearth-fire.jpg",
-  field: "/images/hero-field-atlas.jpg",
+  grove: "/images/hero-baltic-grove.webp",
+  thunder: "/images/hero-thunder-oak.webp",
+  coast: "/images/hero-amber-coast.webp",
+  earth: "/images/hero-earth-meadow.webp",
+  hearth: "/images/hero-hearth-fire.webp",
+  field: "/images/hero-field-atlas.webp",
 } as const;
 
 /**
@@ -148,7 +148,7 @@ export function getDeityHeroImage(deity: Pick<DeityMeta, "slug" | "domain" | "ke
  * Deduplicates keywords case-insensitively and returns clean display labels.
  */
 export function getUniqueDisplayKeywords(
-  deity: DeityMeta,
+  deity: Pick<DeityMeta, "keywords">,
   localize: (word: string) => string,
   limit = 6,
 ): string[] {

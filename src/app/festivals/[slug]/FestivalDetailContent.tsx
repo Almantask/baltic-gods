@@ -1,13 +1,12 @@
 'use client';
 
-import Link from "next/link";
-import { festivalBySlug } from "@/content/festivals";
-import { deityBySlug } from "@/content/deities";
-import { findLocationPoint } from "@/content/locations";
+import { Link } from "@/components/Link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JuostaDivider } from "@/components/BalticMotifs";
 import { DeityLoreBody } from "@/components/DeityLoreBody";
-import { useTranslation, formatReference } from "@/lib/i18n";
+import { useTranslation } from "@/lib/i18n";
+import { formatReference } from "@/lib/localize";
+import type { FestivalDetailData } from "@/lib/page-data";
 
 const tagBeing =
   "rounded-md border border-amber-200/35 bg-amber-200/10 px-2.5 py-1 text-xs font-medium text-amber-100 transition hover:border-amber-200/65 hover:bg-amber-200/20";
@@ -15,17 +14,14 @@ const tagPlace =
   "rounded-md border border-[var(--moss)] bg-[#22305f]/85 px-2.5 py-1 text-xs text-[var(--moss-text)] transition hover:border-amber-200/45 hover:text-amber-100";
 const label = "text-xs font-semibold uppercase tracking-[0.18em] text-[var(--sand-muted)]";
 
-export function FestivalDetailContent({ slug }: { slug: string }) {
+export function FestivalDetailContent({
+  festival: meta,
+  beings,
+  places,
+  parallels,
+  lore,
+}: FestivalDetailData) {
   const { language, strings } = useTranslation();
-  const entry = festivalBySlug[slug];
-  if (!entry) return null;
-
-  const { meta } = entry;
-  const FestivalContent = entry.contentByLang[language] ?? entry.Content;
-  const places = (meta.locationIds ?? [])
-    .map((id) => findLocationPoint(id, language))
-    .filter((loc): loc is NonNullable<typeof loc> => Boolean(loc));
-  const parallels = (meta.relatedFestivals ?? []).filter((s) => festivalBySlug[s]);
 
   return (
     <article className="flex flex-col gap-8">
@@ -72,14 +68,14 @@ export function FestivalDetailContent({ slug }: { slug: string }) {
           </div>
         </dl>
 
-        {(meta.beings.length > 0 || places.length > 0 || parallels.length > 0) && (
+        {(beings.length > 0 || places.length > 0 || parallels.length > 0) && (
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-            {meta.beings.length > 0 && (
+            {beings.length > 0 && (
               <div className="flex flex-wrap items-center gap-2">
                 <span className={label}>{strings.festivals.beings}:</span>
-                {meta.beings.map((beingSlug) => (
-                  <Link key={beingSlug} href={`/pantheon/${beingSlug}`} className={tagBeing}>
-                    {deityBySlug[beingSlug]?.meta.name ?? beingSlug}
+                {beings.map((being) => (
+                  <Link key={being.slug} href={`/pantheon/${being.slug}`} className={tagBeing}>
+                    {being.name}
                   </Link>
                 ))}
               </div>
@@ -89,7 +85,7 @@ export function FestivalDetailContent({ slug }: { slug: string }) {
                 <span className={label}>{strings.festivals.locations}:</span>
                 {places.map((loc) => (
                   <Link key={loc.id} href={`/locations/${loc.id}`} className={tagPlace}>
-                    {loc.name}
+                    {loc.name[language]}
                   </Link>
                 ))}
               </div>
@@ -97,9 +93,9 @@ export function FestivalDetailContent({ slug }: { slug: string }) {
             {parallels.length > 0 && (
               <div className="flex flex-wrap items-center gap-2">
                 <span className={label}>{strings.festivals.parallels}:</span>
-                {parallels.map((s) => (
-                  <Link key={s} href={`/festivals/${s}`} className={tagBeing}>
-                    {festivalBySlug[s].meta.name[language]}
+                {parallels.map((parallel) => (
+                  <Link key={parallel.slug} href={`/festivals/${parallel.slug}`} className={tagBeing}>
+                    {parallel.name[language]}
                   </Link>
                 ))}
               </div>
@@ -110,8 +106,8 @@ export function FestivalDetailContent({ slug }: { slug: string }) {
 
       <section className="glass rounded-xl px-6 py-10 sm:px-12 sm:py-12">
         <div className="mx-auto max-w-[65ch]">
-          <DeityLoreBody factCheckLabel={strings.festivals.factCheckToggle} contentKey={`${slug}-${language}`}>
-            <FestivalContent />
+          <DeityLoreBody factCheckLabel={strings.festivals.factCheckToggle} contentKey={`${meta.slug}-${language}`}>
+            {lore[language]}
           </DeityLoreBody>
         </div>
         <JuostaDivider className="mx-auto mt-10 max-w-xs" />

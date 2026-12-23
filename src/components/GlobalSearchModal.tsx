@@ -1,8 +1,16 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
-import { filterDeities, filterFestivals, filterStories, searchLocations } from "@/lib/search";
+import { Link } from "@/components/Link";
+import {
+  filterDeities,
+  filterFestivals,
+  filterLocations,
+  filterStories,
+  type SearchIndex,
+} from "@/lib/search";
+import { loadSearchIndex } from "@/lib/search-index";
+import { toLocationPoint } from "@/lib/location-point";
 import { useTranslation } from "@/lib/i18n";
 import { AuseklisMark } from "@/components/BalticMotifs";
 
@@ -14,6 +22,8 @@ interface GlobalSearchModalProps {
 export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
   const { language, strings } = useTranslation();
   const [query, setQuery] = useState("");
+  const [index, setIndex] = useState<SearchIndex | null>(null);
+  const [failed, setFailed] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -29,23 +39,43 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
     };
   }, [open, onClose]);
 
+  useEffect(() => {
+    if (!open || index) return;
+    let active = true;
+    loadSearchIndex().then(
+      (loaded) => {
+        if (active) setIndex(loaded);
+      },
+      () => {
+        if (active) setFailed(true);
+      },
+    );
+    return () => {
+      active = false;
+    };
+  }, [open, index]);
+
   const trimmed = query.trim();
+  const locationPoints = useMemo(
+    () => index?.locations.map((location) => toLocationPoint(location, language)) ?? [],
+    [index, language],
+  );
 
   const deityResults = useMemo(
-    () => (trimmed ? filterDeities({ query: trimmed }).slice(0, 5) : []),
-    [trimmed],
+    () => (index && trimmed ? filterDeities(index.deities, { query: trimmed }).slice(0, 5) : []),
+    [index, trimmed],
   );
   const storyResults = useMemo(
-    () => (trimmed ? filterStories(trimmed).slice(0, 4) : []),
-    [trimmed],
+    () => (index && trimmed ? filterStories(index.stories, trimmed).slice(0, 4) : []),
+    [index, trimmed],
   );
   const festivalResults = useMemo(
-    () => (trimmed ? filterFestivals(trimmed).slice(0, 4) : []),
-    [trimmed],
+    () => (index && trimmed ? filterFestivals(index.festivals, trimmed).slice(0, 4) : []),
+    [index, trimmed],
   );
   const locationResults = useMemo(
-    () => (trimmed ? searchLocations(trimmed, language).slice(0, 4) : []),
-    [trimmed, language],
+    () => (trimmed ? filterLocations(locationPoints, trimmed).slice(0, 4) : []),
+    [locationPoints, trimmed],
   );
 
   if (!open) return null;
@@ -92,6 +122,10 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
             <p className="py-6 text-center text-sm text-[var(--sand-muted)]">
               {strings.search.emptyPrompt}
             </p>
+          ) : !index ? (
+            <p role="status" className="py-6 text-center text-sm text-[var(--sand-muted)]">
+              {failed ? strings.search.unavailable : strings.search.loading}
+            </p>
           ) : !hasResults ? (
             <p className="py-6 text-center text-sm text-zinc-400">
               {strings.search.noDeities}
@@ -104,23 +138,23 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
                     {strings.search.deities}
                   </p>
                   <div className="space-y-1.5">
-                    {deityResults.map((entry) => (
+                    {deityResults.map((deity) => (
                       <Link
-                        key={entry.meta.slug}
-                        href={`/pantheon/${entry.meta.slug}`}
+                        key={deity.slug}
+                        href={`/pantheon/${deity.slug}`}
                         onClick={onClose}
                         className="flex items-center justify-between gap-3 rounded-lg border border-transparent bg-white/[0.03] px-3 py-2.5 text-sm transition hover:border-amber-200/35 hover:bg-amber-200/[0.06]"
                       >
                         <div>
                           <p className="font-serif font-semibold text-amber-50">
-                            {entry.meta.name}
+                            {deity.name}
                           </p>
                           <p className="text-xs italic text-[var(--sand-muted)]">
-                            {entry.meta.epithet[language]}
+                            {deity.epithet[language]}
                           </p>
                         </div>
                         <span className="text-xs uppercase tracking-wider text-amber-200/70">
-                          {entry.meta.domain}
+                          {deity.domain}
                         </span>
                       </Link>
                     ))}
@@ -134,18 +168,18 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
                     {strings.nav.stories}
                   </p>
                   <div className="space-y-1.5">
-                    {storyResults.map((entry) => (
+                    {storyResults.map((story) => (
                       <Link
-                        key={entry.meta.slug}
-                        href={`/stories/${entry.meta.slug}`}
+                        key={story.slug}
+                        href={`/stories/${story.slug}`}
                         onClick={onClose}
                         className="block rounded-lg border border-transparent bg-white/[0.03] px-3 py-2.5 text-sm transition hover:border-amber-200/35 hover:bg-amber-200/[0.06]"
                       >
                         <p className="font-serif font-semibold text-amber-50">
-                          {entry.meta.title[language]}
+                          {story.title[language]}
                         </p>
                         <p className="line-clamp-1 text-xs text-[var(--sand-muted)]">
-                          {entry.meta.summary[language]}
+                          {story.summary[language]}
                         </p>
                       </Link>
                     ))}
@@ -159,18 +193,18 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
                     {strings.nav.festivals}
                   </p>
                   <div className="space-y-1.5">
-                    {festivalResults.map((entry) => (
+                    {festivalResults.map((festival) => (
                       <Link
-                        key={entry.meta.slug}
-                        href={`/festivals/${entry.meta.slug}`}
+                        key={festival.slug}
+                        href={`/festivals/${festival.slug}`}
                         onClick={onClose}
                         className="block rounded-lg border border-transparent bg-white/[0.03] px-3 py-2.5 text-sm transition hover:border-amber-200/35 hover:bg-amber-200/[0.06]"
                       >
                         <p className="font-serif font-semibold text-amber-50">
-                          {entry.meta.name[language]}
+                          {festival.name[language]}
                         </p>
                         <p className="line-clamp-1 text-xs text-[var(--sand-muted)]">
-                          {entry.meta.date[language]}
+                          {festival.date[language]}
                         </p>
                       </Link>
                     ))}

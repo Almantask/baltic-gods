@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation";
-import { festivals, festivalBySlug } from "@/content/festivals";
+import { getFestivalCards, getFestivalDetail } from "@/lib/page-data";
 import { FestivalDetailContent } from "./FestivalDetailContent";
 
 export async function generateStaticParams() {
-  return festivals.map((entry) => ({ slug: entry.meta.slug }));
+  return getFestivalCards().map(({ slug }) => ({ slug }));
 }
 
 export default async function FestivalDetail({
@@ -12,10 +12,11 @@ export default async function FestivalDetail({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const detail = getFestivalDetail(slug);
 
-  if (!festivalBySlug[slug]) {
+  if (!detail) {
     notFound();
   }
 
-  return <FestivalDetailContent slug={slug} />;
+  return <FestivalDetailContent {...detail} />;
 }

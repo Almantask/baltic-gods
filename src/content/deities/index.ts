@@ -1,6 +1,7 @@
 // AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
 // Run 'npm run generate' to update.
 
+import "server-only";
 import * as React from "react";
 import dynamic from "next/dynamic";
 import type { DeityEntry } from "@/types/content";

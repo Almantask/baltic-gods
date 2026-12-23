@@ -1,12 +1,13 @@
 import { LocationDetailContent } from "@/app/locations/[id]/LocationDetailContent";
 import { locationMetas } from "@/content/locations";
+import { getLocationDetail } from "@/lib/page-data";
 import { renderWithProviders } from "../testing/render-with-providers";
 
 describe("Location detail content", () => {
   it("renders location information and significance", () => {
     const target = locationMetas[0];
     const { getAllByText, getByRole, getByText } = renderWithProviders(
-      <LocationDetailContent id={target.id} />,
+      <LocationDetailContent {...getLocationDetail(target.id)!} />,
     );
 
     expect(getByRole("heading", { name: target.name.lt })).toBeInTheDocument();
@@ -18,17 +19,14 @@ describe("Location detail content", () => {
   it("translates site type label", () => {
     const target = locationMetas.find((meta) => meta.siteType === "Sacred hilltops") ?? locationMetas[0];
     const { getAllByText } = renderWithProviders(
-      <LocationDetailContent id={target.id} />,
+      <LocationDetailContent {...getLocationDetail(target.id)!} />,
       { language: "en" },
     );
 
     expect(getAllByText(target.siteType).length).toBeGreaterThan(0);
   });
 
-  it("renders nothing for an unknown location id", () => {
-    const { container } = renderWithProviders(
-      <LocationDetailContent id="unknown-location" />,
-    );
-    expect(container.innerHTML).toBe("");
+  it("has no page data for an unknown location id", () => {
+    expect(getLocationDetail("unknown-location")).toBeUndefined();
   });
 });

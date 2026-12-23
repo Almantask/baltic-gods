@@ -1,14 +1,14 @@
 "use client";
 
-import Link from "next/link";
-import type { DeityMeta, Domain } from "@/types/content";
+import { Link } from "@/components/Link";
+import type { DeityCardData, Domain } from "@/types/content";
 import { domainPalette } from "@/lib/constants";
 import { getDeityMotif } from "@/lib/deity-visuals";
 import { DeitySigil } from "@/components/BalticMotifs";
 import { useTranslation } from "@/lib/i18n";
 
 interface Props {
-  deity: DeityMeta;
+  deity: DeityCardData;
   highlight?: boolean;
 }
 

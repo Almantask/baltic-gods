@@ -1,8 +1,9 @@
 'use client';
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
-import { searchLocations, filterDeities } from "@/lib/search";
+import { Link } from "@/components/Link";
+import { filterDeities, filterLocations, type SearchIndex } from "@/lib/search";
+import { toLocationPoint } from "@/lib/location-point";
 import { useTranslation } from "@/lib/i18n";
 import type { Domain } from "@/types/content";
 
@@ -12,19 +13,23 @@ const domainKey: Record<Domain, "domainGod" | "domainCreature" | "domainPerson">
   Person: "domainPerson",
 };
 
-export function SearchSection() {
+export function SearchSection({ deities, locations }: Pick<SearchIndex, "deities" | "locations">) {
   const { language, strings } = useTranslation();
   const [deityQuery, setDeityQuery] = useState("");
   const [locationQuery, setLocationQuery] = useState("");
 
   const deityMatches = useMemo(
-    () => filterDeities({ query: deityQuery }).slice(0, 4),
-    [deityQuery],
+    () => filterDeities(deities, { query: deityQuery }).slice(0, 4),
+    [deities, deityQuery],
   );
 
   const locationMatches = useMemo(
-    () => searchLocations(locationQuery, language).slice(0, 5),
-    [language, locationQuery],
+    () =>
+      filterLocations(
+        locations.map((location) => toLocationPoint(location, language)),
+        locationQuery,
+      ).slice(0, 5),
+    [language, locationQuery, locations],
   );
 
   const empty = !deityQuery && !locationQuery;
@@ -71,18 +76,18 @@ export function SearchSection() {
             <span className="text-xs text-zinc-400">{deityMatches.length}</span>
           </div>
           <div className="mt-3 space-y-3">
-            {deityMatches.map((entry) => (
+            {deityMatches.map((deity) => (
               <Link
-                key={entry.meta.slug}
-                href={`/pantheon/${entry.meta.slug}`}
+                key={deity.slug}
+                href={`/pantheon/${deity.slug}`}
                 className="flex items-start justify-between rounded-xl border border-white/10 bg-black/40 px-3 py-3 text-sm text-zinc-100 transition hover:border-amber-200/40"
               >
                 <div>
-                  <p className="font-semibold text-amber-100">{entry.meta.name}</p>
-                  <p className="text-zinc-300">{entry.meta.epithet[language]}</p>
+                  <p className="font-semibold text-amber-100">{deity.name}</p>
+                  <p className="text-zinc-300">{deity.epithet[language]}</p>
                 </div>
                 <span className="rounded-full bg-white/5 px-2 py-1 text-[0.7rem] uppercase">
-                  {strings.pantheon[domainKey[entry.meta.domain]]}
+                  {strings.pantheon[domainKey[deity.domain]]}
                 </span>
               </Link>
             ))}

@@ -1,13 +1,26 @@
 'use client';
 
-import { useEffect, useState } from "react";
-import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+import dynamic from "next/dynamic";
+import { Link } from "@/components/Link";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
 import { useTranslation } from "@/lib/i18n";
 import { SUPPORTED_LANGUAGES } from "@/lib/constants";
 import { SunMark } from "@/components/BalticMotifs";
-import { GlobalSearchModal } from "@/components/GlobalSearchModal";
+import { loadSearchIndex } from "@/lib/search-index";
+
+const importSearchModal = () => import("@/components/GlobalSearchModal");
+const GlobalSearchModal = dynamic(
+  () => importSearchModal().then((module) => module.GlobalSearchModal),
+  { ssr: false },
+);
+
+/** Fetches the search code and data early; opening the search reports any failure. */
+function warmSearch() {
+  importSearchModal().catch(() => undefined);
+  loadSearchIndex().catch(() => undefined);
+}
 
 const navLinks = [
   { href: "/", key: "home" },
@@ -22,17 +35,25 @@ export function TopNav() {
   const pathname = usePathname();
   const { language, setLanguage, strings } = useTranslation();
   const [searchOpen, setSearchOpen] = useState(false);
+  // Stays mounted once opened, so the query survives closing the search.
+  const [searchMounted, setSearchMounted] = useState(false);
+
+  const toggleSearch = useCallback(() => {
+    setSearchMounted(true);
+    setSearchOpen((prev) => !prev);
+  }, []);
+  const closeSearch = useCallback(() => setSearchOpen(false), []);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
-        setSearchOpen((prev) => !prev);
+        toggleSearch();
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, []);
+  }, [toggleSearch]);
 
   const onHome = pathname === "/";
   const isActive = (href: string) =>
@@ -90,7 +111,9 @@ export function TopNav() {
             <div className="flex items-center sm:gap-2">
               <button
                 type="button"
-                onClick={() => setSearchOpen(true)}
+                onClick={toggleSearch}
+                onPointerEnter={warmSearch}
+                onFocus={warmSearch}
                 aria-label={strings.search.openSearch}
                 title={`${strings.search.openSearch} (Ctrl+K)`}
                 className="inline-flex h-10 min-w-10 items-center justify-center gap-2 rounded-full px-3 text-[var(--sand)] transition hover:bg-white/10 hover:text-amber-100"
@@ -134,7 +157,7 @@ export function TopNav() {
           </div>
         </div>
       </header>
-      <GlobalSearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
+      {searchMounted && <GlobalSearchModal open={searchOpen} onClose={closeSearch} />}
     </>
   );
 }

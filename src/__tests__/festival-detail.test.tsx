@@ -1,13 +1,14 @@
 import { FestivalDetailContent } from "@/app/festivals/[slug]/FestivalDetailContent";
 import { DeityDetailContent } from "@/app/pantheon/[slug]/DeityDetailContent";
 import { renderWithProviders } from "../testing/render-with-providers";
+import { getDeityDetail, getFestivalDetail } from "@/lib/page-data";
 import { deities } from "@/content/deities";
 import { getFestivalsForDeity } from "@/content/festivals";
 
 describe("Festival detail page", () => {
   it("renders the header, date and linked beings", () => {
     const { getByRole, getByText } = renderWithProviders(
-      <FestivalDetailContent slug="jani" />,
+      <FestivalDetailContent {...getFestivalDetail("jani")!} />,
       { language: "en" },
     );
 
@@ -18,21 +19,22 @@ describe("Festival detail page", () => {
   });
 
   it("renders in Lithuanian by default", () => {
-    const { getByRole, getByText } = renderWithProviders(<FestivalDetailContent slug="velines" />);
+    const { getByRole, getByText } = renderWithProviders(
+      <FestivalDetailContent {...getFestivalDetail("velines")!} />,
+    );
 
     expect(getByRole("heading", { level: 1 })).toHaveTextContent("Vėlinės");
     expect(getByText("Šaltiniai")).toBeInTheDocument();
   });
 
-  it("returns null for unknown slug", () => {
-    const { container } = renderWithProviders(<FestivalDetailContent slug="nonexistent" />);
-    expect(container.innerHTML).toBe("");
+  it("has no page data for an unknown slug", () => {
+    expect(getFestivalDetail("nonexistent")).toBeUndefined();
   });
 });
 
 describe("Festivals block on deity pages", () => {
   it("lists festivals that name the deity", () => {
-    const { getByRole, getAllByRole } = renderWithProviders(<DeityDetailContent slug="janis" />, {
+    const { getByRole, getAllByRole } = renderWithProviders(<DeityDetailContent {...getDeityDetail("janis")!} />, {
       language: "en",
     });
 
@@ -43,7 +45,7 @@ describe("Festivals block on deity pages", () => {
 
   it("is absent when no festival names the deity", () => {
     const unlinked = deities.find((d) => getFestivalsForDeity(d.meta.slug).length === 0)!;
-    const { queryByRole } = renderWithProviders(<DeityDetailContent slug={unlinked.meta.slug} />, {
+    const { queryByRole } = renderWithProviders(<DeityDetailContent {...getDeityDetail(unlinked.meta.slug)!} />, {
       language: "en",
     });
 

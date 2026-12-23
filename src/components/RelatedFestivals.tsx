@@ -1,11 +1,11 @@
 "use client";
 
-import type { FestivalEntry } from "@/types/content";
+import type { FestivalCardData } from "@/types/content";
 import { FestivalCard } from "@/components/FestivalCard";
 import { useTranslation } from "@/lib/i18n";
 
 /** "Festivals" block shown on deity and location pages. Renders nothing when the list is empty. */
-export function RelatedFestivals({ festivals }: { festivals: FestivalEntry[] }) {
+export function RelatedFestivals({ festivals }: { festivals: FestivalCardData[] }) {
   const { strings } = useTranslation();
   if (festivals.length === 0) return null;
 
@@ -18,8 +18,8 @@ export function RelatedFestivals({ festivals }: { festivals: FestivalEntry[] }) 
         <p className="text-xs text-[var(--sand-muted)]">{strings.festivals.relatedIntro}</p>
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {festivals.map((entry) => (
-          <FestivalCard key={entry.meta.slug} festival={entry.meta} compact />
+        {festivals.map((festival) => (
+          <FestivalCard key={festival.slug} festival={festival} compact />
         ))}
       </div>
     </section>
