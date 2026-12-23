@@ -24,6 +24,6 @@ Your primary goal is to provide a comprehensive and structured report on mytholo
 
 - Focus on authentic sources when possible.
 - If a deity name sounds reconstructed, mention it.
-- Use the standard Baltic mythology checklist in `ai/research/baltic_mythology_checklist.md` as context.
+- Use the existing content pages in `src/content/` (deities, locations, stories, festivals) and the citation keys in `ai/agents/resources/sources.md` as context. Do not write research files to `ai/research/` (retired).
 - Always provide common English, Lithuanian, and Latvian names.
 - Your output will be consumed by the research-orchestrator agent for cross-referencing.

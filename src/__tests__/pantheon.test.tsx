@@ -7,10 +7,10 @@ describe("Pantheon page", () => {
     const user = userEvent.setup();
     const { getByText, getAllByText, getByRole } = renderWithProviders(<PantheonPage />);
 
-    expect(getByText(/Medinė/)).toBeInTheDocument();
-    expect(getAllByText(/Pantheon/i).length).toBeGreaterThan(0);
+    expect(getAllByText(/Medinė/).length).toBeGreaterThan(0);
+    expect(getAllByText(/Panteonas/i).length).toBeGreaterThan(0);
 
-    await user.click(getByRole("button", { name: "God" }));
-    expect(getByText(/Bangpūtys/)).toBeInTheDocument();
-  });
+    await user.click(getByRole("button", { name: "Dievas" }));
+    expect(getAllByText(/Bangpūtys/).length).toBeGreaterThan(0);
+  }, 30000); // renders every deity card, so it needs more than the 5 s default
 });

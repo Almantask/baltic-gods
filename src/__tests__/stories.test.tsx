@@ -6,9 +6,9 @@ describe("Stories page", () => {
   it("shows stories listing with title and story cards", () => {
     const { getByText } = renderWithProviders(<StoriesPage />);
 
-    expect(getByText("Legends & Tales")).toBeInTheDocument();
-    expect(getByText("The Thunder Oak of Perkūnas")).toBeInTheDocument();
-    expect(getByText("The Weaving of Laima")).toBeInTheDocument();
+    expect(getByText("Legendos ir pasakojimai")).toBeInTheDocument();
+    expect(getByText("Perkūno griaustinio ąžuolas")).toBeInTheDocument();
+    expect(getByText("Laimos audimas")).toBeInTheDocument();
   });
 
   it("filters stories by keyword search", async () => {
@@ -16,20 +16,20 @@ describe("Stories page", () => {
     const { getByText, queryByText, getByPlaceholderText } =
       renderWithProviders(<StoriesPage />);
 
-    expect(getByText("The Thunder Oak of Perkūnas")).toBeInTheDocument();
-    expect(getByText("Velnias and the Fiddler")).toBeInTheDocument();
+    expect(getByText("Perkūno griaustinio ąžuolas")).toBeInTheDocument();
+    expect(getByText("Velnias ir smuikininkas")).toBeInTheDocument();
 
-    const input = getByPlaceholderText("Storm, amber, fate...");
-    await user.type(input, "fiddler");
+    const input = getByPlaceholderText("Audra, gintaras, likimas...");
+    await user.type(input, "smuikininkas");
 
-    expect(getByText("Velnias and the Fiddler")).toBeInTheDocument();
-    expect(queryByText("The Thunder Oak of Perkūnas")).not.toBeInTheDocument();
+    expect(getByText("Velnias ir smuikininkas")).toBeInTheDocument();
+    expect(queryByText("Perkūno griaustinio ąžuolas")).not.toBeInTheDocument();
   });
 
   it("shows being and location tags on story cards", () => {
     const { getAllByText, getByText } = renderWithProviders(<StoriesPage />);
 
     expect(getAllByText("Perkūnas").length).toBeGreaterThan(0);
-    expect(getByText("Šventoji Oak Sanctuary")).toBeInTheDocument();
+    expect(getByText("Šventosios ąžuolų šventovė")).toBeInTheDocument();
   });
 });

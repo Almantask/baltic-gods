@@ -90,6 +90,79 @@ To find authentic tales/legends with specific metadata (region, tribe, year, ref
 - **LNDB Digital Collections (Latvia)**: [lndb.lv](https://lndb.lv)
 - **Kultūras Dati**: [kulturasdati.lv](https://kulturasdati.lv) - Latvian Cultural Data Registry.
 
+## Citation Keys (Source Abbreviations)
+
+Short keys used in content pages' Section 6 and in older research notes. Moved here from the retired `ai/research/baltic_mythology_checklist.md` (2026-12-18).
+
+### Lithuanian (LT)
+| Abbrev. | Full Reference |
+|---|---|
+| **Łas** | Łasicki, Jan: *De Diis Samagitarum* (1582; publ. 1615) — lists ~73 deities |
+| **Str** | Stryjkowski, Maciej: *Kronika polska, litewska, żmódzka* (1582) |
+| **Prae** | Praetorius, Matthäus: *Deliciae Prussicae* (ms. ~1690) |
+| **Nar** | Narbutas, Teodoras: *Lietuvių tautos istorija*, 9 vols (1835–41) |
+| **VLE** | *Visuotinė lietuvių enciklopedija* (online, Mokslo ir enciklopedijų leidybos centras) |
+| **Vel** | Vėlius, Norbertas: *Baltų religijos ir mitologijos šaltiniai*, 4 vols (1996–2005) |
+| **Vel2** | Vėlius, Norbertas: *Senovės baltų pasaulėžiūra* (1983) |
+| **Ber** | Beresnevičius, Gintaras: *Lietuvių religija ir mitologija* (2004) |
+| **Grei** | Greimas, Algirdas Julius: *Of Gods and Men* (1992) |
+| **Bas** | Basanavičius, Jonas: *Lietuviškos pasakos* (1898–1902) |
+| **Hyp** | *Hypatian (Ipatios) Chronicle* — 1252 & 1261 entries |
+| **Dlug** | Długosz, Jan: *Annales seu Cronicae* (1455) |
+| **Bych** | *Chronicle of Bychowiec* (early 16th c.) |
+| **Gimb** | Gimbutas, Marija: *The Balts* (1963); *The Living Goddesses* (1999) |
+| **Young** | Young, Francis: *Pagans in the Early Modern Baltic* (2022) — English translations of Latin primary sources |
+| **Krėvė** | Krėvė-Mickevičius, Vincas: *Šarūnas* and literary-mythological works |
+| **Malec** | Malecki, Jan: *Libellus* (Little Book, 16th c.) |
+| **Mierz** | Mierzyński, Antoni: *Mythologiae Lituanicae Monumenta*, 2 vols (1892–96) |
+| **Būga** | Būga, Kazimieras: *Rinktiniai raštai* (1958–62), 3 vols — deity-name etymologies |
+| **Dund** | Dundulienė, Pranė: symbol studies — *Paukščiai* (1982); *Gyvūnai* (1983); *Medis* (1979) |
+| **Bal** | Balys, Jonas: *Lietuvių mitologiškos sakmės* (1956) — folk-belief index |
+| **Laur** | Laurinkienė, Nijolė: *Senovės lietuvių dievas Perkūnas* (1996) |
+| **Razaus** | Razauskas, Dainius: *Iš baltų mitinio vaizdyno juodraščių* (2008) |
+| **Kerb** | Kerbelytė, Bronislava: *Lietuvių pasakojamosios tautosakos katalogas* (1999–2002) |
+| **Jes** | Jesuit mission reports: Lithuanian missions (1569–1650) |
+| **WTR** | Witch Trial Records: LT & LV 16th–17th c. ecclesiastical court records |
+| **Sut** | Sutartinės — Lithuanian polyphonic song tradition |
+| **Raud** | Raudos — Lithuanian funeral laments |
+| **Ruigys** | Ruigys, Pilypas (Philipp Ruhig): *Littauisch-Deutsches Lexikon* (1747) |
+| **Brod** | Brodovskis, Jokūbas (Jacob Brodowski): *Lexicon Germanico-Lithuanicum* (ms. early 18th c.) |
+
+### Latvian (LV)
+| Abbrev. | Full Reference |
+|---|---|
+| **Bar** | Barons, Krišjānis: *Latvju dainas*, 6 vols (1894–1915) — 217,996 folk songs |
+| **Šmits** | Šmits, Pēteris: *Latviešu mitoloģija* (1918) + *Latviešu pasakas un teikas*, 15 vols (1925–37) |
+| **Ein** | Einhorn, Paul: *Historia Lettica* (1649) |
+| **Fab** | Fabricius, Dionysius: *Livonicae historiae compendiosa series* (1610) |
+| **Mann** | Mannhardt, Wilhelm: *Letto-Preussische Götterlehre* (1936, posth.) |
+| **Biez** | Biezais, Haralds: *Die Hauptgöttinnen der alten Letten* (1955); *Die himmlische Götterfamilie* (1972) |
+| **LNE** | *Latvijas Nacionālā enciklopēdija* (latvijasenoklopedija.lv) |
+| **Bil** | Biļķins, Vilis: *Senlatviešu dievības* (1955) |
+| **Pump** | Pumpurs, Andrejs: *Lāčplēsis* (1888) — Latvian national epic |
+| **Kokare** | Kokare, Elza: *Latviešu galvenie mitoloģiskie tēli* (1999) |
+| **Kur** | Kursīte, Janīna: *Mītiskais folklorā, literatūrā, mākslā* (1999) |
+| **Bēr** | Bērziņš, Ludvigs: *Latviešu tautas ticējumi* (1911–22) |
+| **Urt** | Urtāns, Juris: *Latvijas senā svētvietas* (1993) |
+| **Zep** | Zepa, Baiba ed.: *Māras zeme* (2000) |
+| **End** | Endzelīns, Jānis: *Latvijas vietu vārdi* (1922–25) |
+| **HenLiv** | Henricus de Lettis: *Chronicon Livoniae* (c.1227) |
+
+### Old Prussian (PR)
+| Abbrev. | Full Reference |
+|---|---|
+| **Grunau** | Grunau, Simon: *Preussische Chronik* (1529) |
+| **Dur** | Peter von Dusburg: *Chronicon terrae Prussiae* (1326) |
+| **Sud** | *Sudauer Büchlein* (Sudovian Book, 16th c.) — Sudovian/Yotvingian deity list |
+| **Chr** | Treaty of Christburg (1249) — earliest Prussian religious prohibitions |
+| **Col** | *Collato Episcopi Varmiensis* (1418 memorandum) |
+| **Wais** | Waisselius, Matthäus: *Chronica Alter Prusscher* (1599) |
+| **Hart** | Hartknoch, Christoph: *Alt- und neues Prussien* (1684) |
+| **Topo** | Toporov, Vladimir N.: *Prusskij jazyk* (1975–90), 5 vols |
+| **Ivanov** | Ivanov & Toporov: *Исследования в области славянских древностей* (1974) |
+| **LRC** | *Livländische Reimchronik* (Livonian Rhymed Chronicle, c.1290) |
+| **AdBr** | Adam of Bremen: *Gesta Hammaburgensis* (c.1076) |
+
 ## Key Metadata Markers to Seek
 - **Region**: Look for "Aukštaitija", "Žemaitija" (Samogitia), "Dzūkija", "Suvalkija", "Kurzeme", "Latgale", "Vidzeme".
 - **Tribe**: "Latvians", "Lithuanians", "Old Prussians", "Curonians", "Semigallians", "Jotvingians".

@@ -10,23 +10,32 @@ export const aukstaitijaOaksMeta: LocationMeta = {
   coordinates: [55.3, 26.0],
   region: "Lithuania",
   description: {
-    en: "A ridge where split oaks are left upright to ring when storms roll north.",
-    lt: "Kalvagūbris, kur skelti ąžuolai palikti stovėti ir skambėti, kai audros rieda į šiaurę.",
-    lv: "Grēda, kur šķelti ozoli atstāti stāvus, lai skanētu, kad vētras virzās uz ziemeļiem.",
+    en: "Oaks bound to the thunder god Perkūnas, evoking the holy oaks and sacred forests of Lithuanian tradition.",
+    lt: "Su griaustinio dievu Perkūnu siejami ąžuolai, primenantys lietuvių tradicijos šventus ąžuolus ir girias.",
+    lv: "Ar pērkona dievu Pērkonu saistīti ozoli, kas atgādina lietuviešu tradīcijas svētos ozolus un mežus.",
   },
   siteType: "Sacred groves",
   aura: "amber",
   deity: "perkunas",
   significance: {
-    en: "Offerings of iron nails and barley echo between trees during spring storms.",
-    lt: "Geležinių vinių ir miežių aukos aidi tarp medžių pavasario audrų metu.",
-    lv: "Dzelzs naglu un miežu upuru atbalsis skan starp kokiem pavasara vētrās.",
+    en: "The oak was held to be Perkūnas's tree and dwelling; lightning-struck oaks were revered and his ritual fire was fed with oak wood.",
+    lt: "Ąžuolas laikytas Perkūno medžiu ir buveine; žaibo trenkti ąžuolai buvo gerbiami, o apeiginė jo ugnis kūrenta ąžuolinėmis malkomis.",
+    lv: "Ozolu uzskatīja par Pērkona koku un mājokli; zibens spertus ozolus godāja, bet viņa rituālo uguni kurināja ar ozola malku.",
   },
-  tribe: { en: "All Baltic Tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
-  period: { en: "Pre-Christian Oral Tradition", lt: "Ikikrikščioniškoji žodinė tradicija", lv: "Pirmskristīgā mutvārdu tradīcija" },
+  tribe: {
+    en: "Lithuanians",
+    lt: "Lietuviai",
+    lv: "Lietuvieši",
+  },
+  period: {
+    en: "Sources from the 15th century; cult surviving into the 18th century",
+    lt: "Šaltiniai nuo XV a.; kultas išliko iki XVIII a.",
+    lv: "Avoti kopš 15. gadsimta; kults saglabājās līdz 18. gadsimtam",
+  },
   references: [
-    "Jan Łasicki: De Diis Samagitarum", "Norbertas Vėlius: Baltų religijos ir mitologijos šaltiniai",
-    "Lietuvos kultūros vertybių registras / VLE: Aukštaitija Thunder Oaks (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: medžių kultas (https://www.vle.lt/straipsnis/medziu-kultas/)",
+    "Visuotinė lietuvių enciklopedija: Perkūnas (https://www.vle.lt/straipsnis/perkunas/)",
+    "Eglė Keturakienė: Medžio simbolika XIX a. lietuvių literatūroje. Acta humanitarica universitatis Saulensis 13 (2011) (https://epublications.vu.lt/object/elaba:6163341/6163341.pdf)",
   ],
 };
 
@@ -86,38 +95,48 @@ export const siauliaiHillMeta: LocationMeta = {
   tribe: { en: "Lithuanians / Samogitians", lt: "Lietuviai / Žemaičiai", lv: "Lietuvieši / Žemaiši" },
   period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
   references: [
-    "Vėlius: Senovės baltų pasaulėžiūra", "VLE: Saulė",
-    "Lietuvos kultūros vertybių registras / VLE: Saulės Kalnas (https://kvr.kultura.lt/)"
+    "Vėlius: Senovės baltų pasaulėžiūra",
+    "VLE: Saulė",
   ],
 };
 
 export const jurmalaShoreMeta: LocationMeta = {
   id: "jurmala-shore",
   name: {
-    en: "Jūrmala Veil",
-    lt: "Jūrmalos Šydas",
-    lv: "Jūrmalas Plīvurs",
+    en: "Jūrmala Shore",
+    lt: "Jūrmalos pajūris",
+    lv: "Jūrmalas piekraste",
   },
   coordinates: [56.97, 23.78],
   region: "Latvia",
   description: {
-    en: "A strand of sand where sea haze glows gold at dusk.",
-    lt: "Smėlio juosta, kur jūros dūmai žėri auksu prieblandoje.",
-    lv: "Smilšu josla, kur jūras migla zeltaini kvēlo krēslā.",
+    en: "The long shore of the Gulf of Riga west of Riga, a setting that evokes the Latvian songs of the sun sinking into the sea.",
+    lt: "Ilga Rygos įlankos pakrantė į vakarus nuo Rygos, primenanti latvių dainas apie jūron grimztančią saulę.",
+    lv: "Garā Rīgas jūras līča piekraste uz rietumiem no Rīgas, kas atsauc atmiņā latviešu dziesmas par jūrā grimstošo sauli.",
   },
-  siteType: "Seasonal festival locations",
+  siteType: "Springs, rivers, lakes with cult significance",
   aura: "mist",
   deity: "saule",
   significance: {
-    en: "Fisherfolk lay amber beads for calm waters before departure.",
-    lt: "Žvejai deda gintaro karolius ramiam vandeniui prieš išplaukiant.",
-    lv: "Zvejnieki liek dzintara krelles mierīgiem ūdeņiem pirms aizbraukšanas.",
+    en: "In Latvian songs Saule sleeps at night in a golden boat on the sea, and her daughters cross or wade into it at sunset.",
+    lt: "Latvių dainose Saulė nakčiai užmiega auksinėje valtyje jūroje, o jos dukterys saulėlydžio metu keliasi per jūrą ar brenda į ją.",
+    lv: "Latviešu dziesmās Saule naktī guļ zelta laivā jūrā, bet viņas meitas saulrietā pārceļas pār jūru vai iebrien tajā.",
   },
-  tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "Stone Age settlement; Latvian folk songs",
+    lt: "Akmens amžiaus gyvenvietės; latvių liaudies dainos",
+    lv: "Akmens laikmeta apmetnes; latviešu tautasdziesmas",
+  },
   references: [
-    "Biezais: Die Hauptgöttinnen der alten Letten", "Barons: Latvju Dainas",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Jūrmala Veil (https://enciklopedija.lv/skirklis/J%C5%ABrmala%20Veil)"
+    "Elza Kokare: A Survey of the Basic Structures in Latvian Mythology (https://www.folklore.ee/rl/pubte/ee/bif/bif1/kokare.html)",
+    "Visuotinė lietuvių enciklopedija: Saulės dukterys (https://www.vle.lt/straipsnis/saules-dukterys/)",
+    "LSM: Priedaine – senākā apdzīvotā vieta Jūrmalā (https://www.lsm.lv/raksts/dzive--stils/pilsetvide/priedaine-senaka-apdzivota-vieta-jurmala.a336293/)",
+    "LV portāls: 11. novembrī Jūrmalas pilsētai aprit sešdesmitā gadskārta (https://lvportals.lv/dienaskartiba/310337-11-novembri-jurmalas-pilsetai-aprit-sesdesmita-gadskarta-2019)",
   ],
 };
 
@@ -146,98 +165,115 @@ export const siguldaSpringsMeta: LocationMeta = {
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
   references: [
-    "Biezais: Die Hauptgöttinnen der alten Letten", "Urtāns: Latvijas senā svētvietas",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Sigulda Fate Springs (https://enciklopedija.lv/skirklis/Sigulda%20Fate%20Springs)"
+    "Biezais: Die Hauptgöttinnen der alten Letten",
+    "Urtāns: Latvijas senā svētvietas",
   ],
 };
 
 export const vilniusThreadMeta: LocationMeta = {
   id: "vilnius-thread",
   name: {
-    en: "Vilnius Loom Threshold",
-    lt: "Vilniaus Staklių Slenkstis",
-    lv: "Viļņas Stāvu Slieksnis",
+    en: "Laima's Thread",
+    lt: "Laimos siūlas",
+    lv: "Laimas pavediens",
   },
   coordinates: [54.68, 25.28],
   region: "Lithuania",
   description: {
-    en: "A hidden loft above an old loom where threads are tied and left to decide direction.",
-    lt: "Paslėpta palėpė virš senų staklių, kur siūlai surišami ir paliekami nuspręsti kryptį.",
-    lv: "Slēpts bēniņu stāvs virs vecām stellēm, kur diegi sasien un atstāj lemt virzienu.",
+    en: "The household loom and spinning room, the setting of Laima's thread of fate as it is spun and woven in Baltic tradition.",
+    lt: "Namų staklės ir verpimo kamara – erdvė, kurioje baltų tradicijoje verpiamas ir audžiamas Laimos likimo siūlas.",
+    lv: "Mājas stelles un vērpšanas istaba – vide, kurā baltu tradīcijā tiek vērpts un austs Laimas likteņa pavediens.",
   },
-  siteType: "Hearth cult zones",
+  siteType: "Household ritual sites",
   aura: "amber",
   deity: "laima",
   significance: {
-    en: "Midwives climb here before births to braid names into cloth.",
-    lt: "Pribuvėjos čia užlipa prieš gimdymus, kad supintų vardus į audinį.",
-    lv: "Vecmātes kāpj šeit pirms dzemdībām, lai iepītu vārdus audumā.",
+    en: "Spinning and weaving express Laima's work of deciding fate; in Lithuania the custom of girding a baby with a sash at christening lasted longest of all sash customs.",
+    lt: "Verpimas ir audimas išreiškia Laimos darbą – lemti likimą; Lietuvoje paprotys per krikštynas apjuosti kūdikį juosta išliko ilgiausiai iš visų juostos papročių.",
+    lv: "Vērpšana un aušana pauž Laimas darbu – lemt likteni; Lietuvā paraža kristībās apjozt bērnu ar jostu saglabājās visilgāk no visām jostas paražām.",
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  period: {
+    en: "Folk tradition; Laima first named in writing in 1666",
+    lt: "Tautosaka; Laima pirmą kartą raštu paminėta 1666 m.",
+    lv: "Folklora; Laima pirmo reizi rakstos minēta 1666. gadā",
+  },
   references: [
-    "Dundulienė: Medis", "Vėlius: Senovės baltų pasaulėžiūra",
-    "Lietuvos kultūros vertybių registras / VLE: Vilnius Loom Threshold (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: Laimė (https://www.vle.lt/straipsnis/laime-1/)",
+    "Visuotinė lietuvių enciklopedija: Laima (https://www.vle.lt/straipsnis/laima/)",
+    "Daiva Vaitkevičienė: Laima gimtuvėse ir krikštynose. Tautosakos darbai 16 (23), 2002, 123–139 (https://etalpykla.lituanistika.lt/fedora/objects/LT-LDB-0001:J.04~2002~1367185145490/datastreams/DS.002.0.01.ARTIC/content)",
   ],
 };
 
 export const kernaveMoundsMeta: LocationMeta = {
   id: "kernave-mounds",
   name: {
-    en: "Kernavė Earth Ridges",
-    lt: "Kernavės Žemės Kalvos",
-    lv: "Kernavē Zemes Grēdas",
+    en: "Kernavė Hillforts",
+    lt: "Kernavės piliakalniai",
+    lv: "Kernaves pilskalni",
   },
   coordinates: [54.88, 24.85],
   region: "Lithuania",
   description: {
-    en: "Ancient mounds where soil is turned by hand each equinox.",
-    lt: "Senoviniai piliakalniai, kur žemė verčiama rankomis kiekvieną lygiadienį.",
-    lv: "Seni pilskalni, kur zemi aprok ar rokām katrā ekvinokcijā.",
+    en: "Five hillforts above the Pajauta valley on the Neris, a medieval Lithuanian centre first named in writing in 1279.",
+    lt: "Penki piliakalniai virš Pajautos slėnio prie Neries – viduramžių Lietuvos centras, pirmą kartą paminėtas 1279 m.",
+    lv: "Pieci pilskalni virs Pajautas ielejas pie Neres – viduslaiku Lietuvas centrs, pirmo reizi minēts 1279. gadā.",
   },
   siteType: "Mythic hills / burial mounds",
   aura: "moss",
-  deity: "zemyna",
+  deity: "pajauta",
   significance: {
-    en: "Families pour milk into the earth and press their palms into the soil.",
-    lt: "Šeimos pila pieną į žemę ir spaudžia delnus į dirvą.",
-    lv: "Ģimenes lej pienu zemē un spiež plaukstas augsnē.",
+    en: "A ducal seat that flourished under Traidenis and Vytenis, the legendary seat of Duke Kernius, and a UNESCO World Heritage Site since 2004.",
+    lt: "Kunigaikščių rezidencija, klestėjusi valdant Traideniui ir Vyteniui, legendinio kunigaikščio Kerniaus sostas, nuo 2004 m. – UNESCO pasaulio paveldo objektas.",
+    lv: "Valdnieku rezidence, kas uzplauka Traideņa un Vīteņa laikā, leģendārā kņaza Kerņa mītne; kopš 2004. gada UNESCO Pasaules mantojuma objekts.",
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "Early Medieval", lt: "Anstyvieji Viduramžiai", lv: "Agrie Viduslaiki" },
+  period: {
+    en: "First mentioned in 1279 (13th century)",
+    lt: "Pirmą kartą paminėta 1279 m. (XIII a.)",
+    lv: "Pirmoreiz minēta 1279. gadā (13. gs.)",
+  },
   references: [
-    "VLE: Kernavė", "Beresnevičius: Lietuvių religija ir mitologija",
-    "Lietuvos kultūros vertybių registras / VLE: Kernavė Earth Ridges (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: Kernavė (https://www.vle.lt/straipsnis/kernave/)",
+    "Visuotinė lietuvių enciklopedija: Kernius (https://www.vle.lt/straipsnis/kernius/)",
+    "State Cultural Reserve of Kernavė: Site history (https://www.kernave.lt/site-history/)",
   ],
 };
 
 export const telsiaiAltarsMeta: LocationMeta = {
   id: "telsiai-altars",
   name: {
-    en: "Telšiai Clay Altars",
-    lt: "Telšių Molio Aukurai",
-    lv: "Telšu Māla Altāri",
+    en: "Duonkalnis Alka (Lake Biržulis)",
+    lt: "Duonkalnio alkas (Biržulio ežeras)",
+    lv: "Duonkalņa alks (Biržuļa ezers)",
   },
-  coordinates: [55.98, 22.25],
+  coordinates: [55.7736, 22.4194],
   region: "Lithuania",
   description: {
-    en: "Low clay pads hidden in hazel groves for grain thanks-giving.",
-    lt: "Žemi molio pakylos, paslėptos lazdynų giraitėse grūdų padėkos apeigoms.",
-    lv: "Zemi māla paaugstinājumi, paslēpti lazdu birzīs graudu pateicības rituāliem.",
+    en: "A former island in Lake Biržulis with an ancient offering place and, together with Spiginas, the oldest known graves in Lithuania.",
+    lt: "Buvusi Biržulio ežero sala su senąja aukojimo vieta ir, kartu su Spiginu, seniausiais žinomais kapais Lietuvoje.",
+    lv: "Bijušā Biržuļa ezera sala ar senu upurvietu un – kopā ar Spiginu – senākajiem zināmajiem kapiem Lietuvā.",
   },
   siteType: "Sacrifice / offering sites",
   aura: "amber",
-  deity: "zemyna",
+  deity: "",
   significance: {
-    en: "Rye crowns are left to dry as a pledge to the next harvest.",
-    lt: "Rugių vainikai paliekami džiūti kaip pažadas kitam derliui.",
-    lv: "Rudzu vainagi atstāti žāvēties kā solījums nākamajai ražai.",
+    en: "Part of a ritual landscape reaching from the Mesolithic to historical times; the alka was used from the 2nd millennium BC to the first centuries AD.",
+    lt: "Apeiginio kraštovaizdžio, gyvavusio nuo mezolito iki istorinių laikų, dalis; alkas naudotas nuo II tūkstantmečio pr. Kr. iki pirmųjų amžių po Kr.",
+    lv: "Daļa no rituālās ainavas, kas pastāvēja no mezolīta līdz vēsturiskajiem laikiem; alks izmantots no 2. gadu tūkstoša p.m.ē. līdz pirmajiem gadsimtiem m.ē.",
   },
   tribe: { en: "Samogitians", lt: "Žemaičiai", lv: "Žemaiši" },
-  period: { en: "Pre-Christian / 16th c.", lt: "Ikikrikščioniška / XVI a.", lv: "Pirmskristīgā / 16. gadst." },
+  period: {
+    en: "Mesolithic to the first centuries AD",
+    lt: "Mezolitas – pirmieji amžiai po Kr.",
+    lv: "Mezolīts – pirmie gadsimti m.ē.",
+  },
   references: [
-    "Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai",
-    "Lietuvos kultūros vertybių registras / VLE: Telšiai Clay Altars (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: alkas (https://www.vle.lt/straipsnis/alkas/)",
+    "Visuotinė lietuvių enciklopedija: Duonkalnio gyvenvietė, alkas ir kapinynas (https://www.vle.lt/straipsnis/duonkalnio-gyvenviete-alkas-ir-kapinynas/)",
+    "Visuotinė lietuvių enciklopedija: Biržulis (https://www.vle.lt/straipsnis/birzulis/)",
+    "Adomas Butrimas: Ritualinis kompleksas šiaurinėje Biržulio ežero pakrantėje. Liaudies kultūra 2017, no. 2 (https://www.lituanistika.lt/content/68901)",
+    "Adomas Butrimas: Donkalnio ir Spigino mezolito–neolito kapinynai (2012) (https://lituanistika.lt/content/47388)",
   ],
 };
 
@@ -266,8 +302,8 @@ export const druskininkaiMistMeta: LocationMeta = {
   tribe: { en: "Lithuanians (Dzukians)", lt: "Lietuviai (Dzūkai)", lv: "Lietuvieši (Dzūki)" },
   period: { en: "Folk tradition", lt: "Tautosaka", lv: "Folklora" },
   references: [
-    "Jonas Balys: Lietuvių mitologiškos sakmės", "Beresnevičius: Lietuvių religija ir mitologija",
-    "Lietuvos kultūros vertybių registras / VLE: Nemunas Mist Hollow (https://kvr.kultura.lt/)"
+    "Jonas Balys: Lietuvių mitologiškos sakmės",
+    "Beresnevičius: Lietuvių religija ir mitologija",
   ],
 };
 
@@ -308,30 +344,40 @@ export const svendubresStoneMeta: LocationMeta = {
 export const nidaDunesMeta: LocationMeta = {
   id: "nida-dunes",
   name: {
-    en: "Curonian Hollow",
-    lt: "Kuršių Įduba",
-    lv: "Kuršu Ieleja",
+    en: "Nida and the Curonian Spit Dunes",
+    lt: "Nida ir Kuršių nerijos kopos",
+    lv: "Nida un Kuršu kāpas",
   },
   coordinates: [55.3, 20.99],
   region: "Lithuania",
   description: {
-    en: "Wind-carved dunes that hide charcoal symbols under sand.",
-    lt: "Vėjo išskaptuotos kopos, slepiančios anglies simbolius po smėliu.",
-    lv: "Vēja veidotas kāpas, kas slēpj ogļu simbolus zem smiltīm.",
+    en: "Wandering dunes that once buried old Nida, and a fishermen's village cemetery with wooden krikštai grave markers.",
+    lt: "Keliaujančios kopos, kadaise užpusčiusios senąją Nidą, ir žvejų kaimo kapinės su mediniais krikštais.",
+    lv: "Ceļojošās kāpas, kas reiz apbēra veco Nidu, un zvejnieku ciema kapsēta ar koka kapu zīmēm – krikštiem.",
   },
-  siteType: "Sacrifice / offering sites",
+  siteType: "Burial/cremation sites",
   aura: "amber",
-  deity: "velnias",
+  deity: "",
   significance: {
-    en: "Fishermen ask for misdirection of storms toward open water.",
-    lt: "Žvejai prašo nukreipti audras atvirų vandenų link.",
-    lv: "Zvejnieki lūdz vētru novirzīšanu uz atklātu jūru.",
+    en: "The village was forced to move by drifting sand in 1673–76 and about 1732; folk legends tell of giants such as Neringa who could reshape the land.",
+    lt: "Slenkantis smėlis privertė kaimą keltis 1673–1676 m. ir apie 1732 m.; padavimai pasakoja apie milžinus, tokius kaip Neringa, galėjusius keisti žemės paviršių.",
+    lv: "Ceļojošās smiltis piespieda ciemu pārcelties 1673.–1676. gadā un ap 1732. gadu; teikas stāsta par milžiem, tādiem kā Neringa, kuri spēja pārveidot zemi.",
   },
-  tribe: { en: "Curonians", lt: "Kuršiai", lv: "Kurši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  tribe: {
+    en: "Curonian Spit people (kuršininkai)",
+    lt: "Kuršininkai",
+    lv: "Kuršu kāpu iedzīvotāji (kuršinieki)",
+  },
+  period: {
+    en: "First mentioned in 1437; later folk tradition",
+    lt: "Pirmą kartą paminėta 1437 m.; vėlesnė tautosaka",
+    lv: "Pirmoreiz minēta 1437. gadā; vēlākā folklora",
+  },
   references: [
-    "Matthäus Praetorius: Deliciae Prussicae", "VLE: Kuršių nerija",
-    "Lietuvos kultūros vertybių registras / VLE: Curonian Hollow (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: Kuršių nerija (https://www.vle.lt/straipsnis/kursiu-nerija/)",
+    "Visuotinė lietuvių enciklopedija: Nida (https://www.vle.lt/straipsnis/nida/)",
+    "Visuotinė lietuvių enciklopedija: milžinai (https://www.vle.lt/straipsnis/milzinai/)",
+    "Visuotinė lietuvių enciklopedija: krikštai (https://www.vle.lt/straipsnis/krikstai/)",
   ],
 };
 
@@ -368,60 +414,73 @@ export const valatkoniuDevilStoneMeta: LocationMeta = {
 export const dzukijaMeadowMeta: LocationMeta = {
   id: "dzukija-meadow",
   name: {
-    en: "Dzūkija Honey Verge",
-    lt: "Dzūkijos Medaus Paribys",
-    lv: "Dzūkijas Medus Robeža",
+    en: "Dzūkian Tree Beekeeping (Musteika)",
+    lt: "Dzūkų drevinė bitininkystė (Musteika)",
+    lv: "Dzūku dores biškopība (Musteika)",
   },
-  coordinates: [54.1, 24.0],
+  coordinates: [53.956, 24.365],
   region: "Lithuania",
   description: {
-    en: "A meadow ringed by lindens where hives are set on carved stands.",
-    lt: "Pieva, apsupta liepų, kur aviliai statomi ant drožtų stovų.",
-    lv: "Pļava, ko ieskauj liepas, kur stropi novietoti uz grebtiem statīviem.",
+    en: "The pine forests of Dzūkija around Musteika, where the tradition of keeping bees in hollow trees survives.",
+    lt: "Dzūkijos pušynai apie Musteiką, kur išliko drevinės bitininkystės tradicija.",
+    lv: "Dzūkijas priežu meži ap Musteiku, kur saglabājusies bišu turēšanas tradīcija koku dobumos.",
   },
-  siteType: "Sacrifice / offering sites",
+  siteType: "Settlement sites",
   aura: "moss",
   deity: "austeja",
   significance: {
-    en: "Smoke is wafted toward storms to keep bees calm and travelers patient.",
-    lt: "Dūmai pučiami audros link, kad bitės liktų ramios, o keliauninkai – kantrūs.",
-    lv: "Dūmi tiek virzīti pret vētrām, lai bites paliktu mierīgas un ceļotāji pacietīgi.",
+    en: "An ancient forest craft, revived with a hollow-tree apiary at Musteika in 2006 and listed in the Lithuanian inventory of intangible cultural heritage.",
+    lt: "Senas miško verslas, atgaivintas 2006 m. Musteikoje įkurtu dreviniu bitynu ir įtrauktas į Lietuvos nematerialaus kultūros paveldo vertybių sąvadą.",
+    lv: "Sena meža nodarbe, atjaunota ar 2006. gadā Musteikā ierīkoto dravu koku dobumos un iekļauta Lietuvas nemateriālā kultūras mantojuma sarakstā.",
   },
   tribe: { en: "Lithuanians (Dzukians)", lt: "Lietuviai (Dzūkai)", lv: "Lietuvieši (Dzūki)" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  period: {
+    en: "Peak in the 16th–17th centuries; living tradition",
+    lt: "Klestėjimas XVI–XVII a.; gyva tradicija",
+    lv: "Uzplaukums 16.–17. gadsimtā; dzīva tradīcija",
+  },
   references: [
-    "Jan Łasicki: De Diis Samagitarum", "Dundulienė: Gyvūnai",
-    "Lietuvos kultūros vertybių registras / VLE: Dzūkija Honey Verge (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: Lietuvos bitininkystė (https://www.vle.lt/straipsnis/lietuvos-bitininkyste/)",
+    "Visuotinė lietuvių enciklopedija: Musteika (https://www.vle.lt/straipsnis/musteika/)",
+    "Lietuvos nacionalinis kultūros centras: Lietuvos nematerialaus kultūros paveldo vertybių sąvadas. 2019 m. (2020)",
+    "Jan Łasicki: De diis Samagitarum (1615)",
   ],
 };
 
 export const latgaleHiveMeta: LocationMeta = {
   id: "latgale-hive",
   name: {
-    en: "Latgale Hollow Linden",
-    lt: "Latgalos Tuščiavidurė Liepa",
-    lv: "Latgales Dobā Liepa",
+    en: "Hollow Bee Trees (Dores)",
+    lt: "Bičių drevės (dorės)",
+    lv: "Dores koki",
   },
   coordinates: [56.3, 27.0],
   region: "Latvia",
   description: {
-    en: "An old tree fitted with clay plugs and guarded by woven charms.",
-    lt: "Senas medis su molio kamščiais, saugomas pinto burtų.",
-    lv: "Vecs koks ar māla aizbāžņiem, ko sargā austi burvji.",
+    en: "Old pines, lindens and oaks with bee hollows, the beginnings of beekeeping in the Latvian lands.",
+    lt: "Senos pušys, liepos ir ąžuolai su bičių drevėmis – bitininkystės pradžia latvių žemėse.",
+    lv: "Vecas priedes, liepas un ozoli ar bišu dorēm – biškopības pirmsākumi latviešu zemēs.",
   },
   siteType: "\"World tree\" analog sites",
   aura: "amber",
-  deity: "austeja",
+  deity: "",
   significance: {
-    en: "Villagers whisper requests into the hollow before leaving honeycomb as thanks.",
-    lt: "Kaimo žmonės šnibžda prašymus į drevę prieš palikdami korį kaip padėką.",
-    lv: "Ciema ļaudis čukst lūgumus dobumā, pirms atstāj šūnveida medū kā pateicību.",
+    en: "Forest bee trees bore possible ownership marks and belong to a beekeeping tradition at least a thousand years old.",
+    lt: "Miško drevės turėjo, manoma, nuosavybės ženklus ir priklauso bent tūkstantį metų siekiančiai bitininkystės tradicijai.",
+    lv: "Meža dores kokos mēdza iegriezt iespējamas īpašuma zīmes; tās pieder vismaz tūkstoš gadus senai biškopības tradīcijai.",
   },
-  tribe: { en: "Latgalians", lt: "Latgaliai", lv: "Latgalieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "At least a thousand years of tradition",
+    lt: "Bent tūkstančio metų tradicija",
+    lv: "Vismaz tūkstoš gadus sena tradīcija",
+  },
   references: [
-    "Barons: Latvju Dainas", "Šmits: Latviešu mitoloģija",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Latgale Hollow Linden (https://enciklopedija.lv/skirklis/Latgale%20Hollow%20Linden)"
+    "LSM: Saglabā liecības par dravniecības pirmsākumiem — senos dores kokus (2024) (https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/08.11.2024-saglaba-liecibas-par-dravniecibas-pirmsakumiem-senos-dores-kokus.a575737/)",
   ],
 };
 
@@ -450,38 +509,43 @@ export const aukstaiciaiLakeMeta: LocationMeta = {
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
   references: [
-    "Jan Łasicki: De Diis Samagitarum", "VLE: Mėnulis",
-    "Lietuvos kultūros vertybių registras / VLE: Lake Moon Ladder (https://kvr.kultura.lt/)"
+    "Jan Łasicki: De diis Samagitarum (1615)",
+    "Visuotinė lietuvių enciklopedija: mėnulio kultas (https://www.vle.lt/straipsnis/menulio-kultas/)",
   ],
 };
 
 export const ventspilsShoreMeta: LocationMeta = {
   id: "ventspils-shore",
   name: {
-    en: "Ventspils Tide Silver",
-    lt: "Ventspilio Potvynio Sidabras",
-    lv: "Ventspils Paisuma Sudrabs",
+    en: "Ventspils Shore",
+    lt: "Ventspilio pakrantė",
+    lv: "Ventspils krasts",
   },
   coordinates: [57.39, 21.56],
   region: "Latvia",
   description: {
-    en: "A strand where moonlight pulls phosphorescent curls from the surf.",
-    lt: "Pakrantė, kur mėnulio šviesa traukia fosforeskuojančias garbanas iš bangų.",
-    lv: "Krasts, kur mēnessgaisma izvelk fosforescējošas cirtas no viļņiem.",
+    en: "The mouth of the Venta on the Curonian coast, a harbour town that grew around a Livonian Order castle.",
+    lt: "Ventos žiotys Kuršo pajūryje – uostamiestis, išaugęs aplink Livonijos ordino pilį.",
+    lv: "Ventas grīva Kurzemes piekrastē – ostas pilsēta, kas izaugusi ap Livonijas ordeņa pili.",
   },
-  siteType: "Springs, rivers, lakes with cult significance",
+  siteType: "Settlement sites",
   aura: "amber",
   deity: "menulis",
   significance: {
-    en: "Sailors map moon height against carved posts for omen keeping.",
-    lt: "Jūreiviai žymi mėnulio aukštį prie drožtų stulpų ženklams saugoti.",
-    lv: "Jūrnieki atzīmē mēness augstumu pie grebtiem stabiem zīmju glabāšanai.",
+    en: "Old Curonian land and later a Hanseatic port; linked here thematically with Mēness, the Moon of Latvian mythology, with no attested local Moon cult.",
+    lt: "Senoji kuršių žemė, vėliau Hanzos uostas; čia teminiu ryšiu siejama su latvių mitologijos Mėnuliu (Mēness), nors vietinis Mėnulio kultas nepaliudytas.",
+    lv: "Sena kuršu zeme, vēlāk Hanzas osta; šeit tematiski saistīta ar latviešu mitoloģijas Mēnesi, lai gan vietējs Mēness kults nav apliecināts.",
   },
   tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  period: {
+    en: "Order castle first mentioned in 1290; town rights by 1378",
+    lt: "Ordino pilis pirmą kartą paminėta 1290 m.; miesto teisės – iki 1378 m.",
+    lv: "Ordeņa pils pirmoreiz minēta 1290. gadā; pilsētas tiesības – līdz 1378. gadam",
+  },
   references: [
-    "Barons: Latvju Dainas", "LNE: Mēness",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Ventspils Tide Silver (https://enciklopedija.lv/skirklis/Ventspils%20Tide%20Silver)"
+    "Nacionālā enciklopēdija: Ventspils (https://enciklopedija.lv/skirklis/172450-Ventspils)",
+    "Nacionālā enciklopēdija: latviešu mitoloģija (https://enciklopedija.lv/skirklis/242766)",
+    "Nacionālā enciklopēdija: kurši (https://enciklopedija.lv/skirklis/166403)",
   ],
 };
 
@@ -510,8 +574,8 @@ export const rigaSpiresMeta: LocationMeta = {
   tribe: { en: "All Baltic Tribes", lt: "Visos baltų gentys", lv: "Visas baltu ciltis" },
   period: { en: "Early Modern / Syncretic", lt: "Anstyvųjų naujųjų laikų / Sinkretiška", lv: "Agrie modernie laiki / Sinkrētisks" },
   references: [
-    "Maciej Stryjkowski: Chronicle", "Algirdas Julius Greimas: Of Gods and Men",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Riga Spire Line (https://enciklopedija.lv/skirklis/Riga%20Spire%20Line)"
+    "Maciej Stryjkowski: Chronicle",
+    "Algirdas Julius Greimas: Of Gods and Men",
   ],
 };
 
@@ -540,8 +604,8 @@ export const zemaitijaSkyMeta: LocationMeta = {
   tribe: { en: "Lithuanians / Samogitians", lt: "Lietuviai / Žemaičiai", lv: "Lietuvieši / Žemaiši" },
   period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
   references: [
-    "Vėlius: Senovės baltų pasaulėžiūra", "Dundulienė: Pagonybė Lietuvoje",
-    "Lietuvos kultūros vertybių registras / VLE: Žemaitija Star Field (https://kvr.kultura.lt/)"
+    "Vėlius: Senovės baltų pasaulėžiūra",
+    "Dundulienė: Pagonybė Lietuvoje",
   ],
 };
 
@@ -570,8 +634,8 @@ export const kaunasHearthMeta: LocationMeta = {
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
   references: [
-    "Stryjkowski: Chronicle", "VLE: Gabija",
-    "Lietuvos kultūros vertybių registras / VLE: Kaunas Hearth Archive (https://kvr.kultura.lt/)"
+    "Stryjkowski: Chronicle",
+    "VLE: Gabija",
   ],
 };
 
@@ -600,8 +664,8 @@ export const madonaEmberMeta: LocationMeta = {
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
   references: [
-    "Šmits: Latviešu mitoloģija", "Barons: Latvju Dainas",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Madona Ember Seat (https://enciklopedija.lv/skirklis/Madona%20Ember%20Seat)"
+    "Šmits: Latviešu mitoloģija",
+    "Barons: Latvju Dainas",
   ],
 };
 
@@ -630,98 +694,116 @@ export const klaipedaDriftMeta: LocationMeta = {
   tribe: { en: "Curonians / Lithuanians", lt: "Kuršiai / Lietuviai", lv: "Kurši / Lietuvieši" },
   period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
   references: [
-    "Praetorius: Deliciae Prussicae", "VLE: Bangpūtys",
-    "Lietuvos kultūros vertybių registras / VLE: Klaipėda Drift Line (https://kvr.kultura.lt/)"
+    "Praetorius: Deliciae Prussicae",
+    "VLE: Bangpūtys",
   ],
 };
 
 export const kolkaSurgeMeta: LocationMeta = {
   id: "kolka-surge",
   name: {
-    en: "Kolka Surge Watch",
-    lt: "Kolkos Bangų Sargyba",
-    lv: "Kolkas Viļņu Sardze",
+    en: "Cape Kolka",
+    lt: "Kolkos ragas",
+    lv: "Kolkasrags",
   },
   coordinates: [57.75, 22.58],
   region: "Latvia",
   description: {
-    en: "Sharp cape where two seas meet and winds tangle.",
-    lt: "Smaili kyšulys, kur susitinka dvi jūros ir vėjai susipina.",
-    lv: "Ass zemesrags, kur divas jūras satiekas un vēji savijas.",
+    en: "A sandy cape at the mouth of the Gulf of Riga, said in Livonian-coast legend to be sand dropped by the devil.",
+    lt: "Smėlėtas ragas prie Rygos įlankos įėjimo; lyvių pakrantės padavimas sako, kad tai velnio išmestas smėlis.",
+    lv: "Smilšains zemesrags pie ieejas Rīgas jūras līcī; lībiešu krasta teika vēsta, ka tās ir velna nomestās smiltis.",
   },
-  siteType: "Springs, rivers, lakes with cult significance",
+  siteType: "Legendary creation sites",
   aura: "mist",
-  deity: "bangputys",
+  deity: "velnias",
   significance: {
-    en: "Wind vanes carved as twin faces stand here to turn storms away from boats.",
-    lt: "Vėjarodės, drožtos kaip dvynių veidai, čia stovi, kad nukreiptų audras nuo laivų.",
-    lv: "Vēja rādītāji, grebti kā dvīņu sejas, stāv šeit, lai novērstu vētras no laivām.",
+    en: "Legend tells that the devil, building a dam to Saaremaa, flung down his load of sand when the cock crowed.",
+    lt: "Padavimas pasakoja, kad velnias, pildamas užtvanką į Saremos salą, pragydus gaidžiui numetė smėlio naštą.",
+    lv: "Teika stāsta, ka velns, būvēdams dambi uz Sāmsalu, gailim iedziedoties, nometa savu smilšu nastu.",
   },
-  tribe: { en: "Curonians / Latvians", lt: "Kuršiai / Latviai", lv: "Kurši / Latvieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  tribe: {
+    en: "Livonians",
+    lt: "Lyviai",
+    lv: "Lībieši",
+  },
+  period: {
+    en: "Seaway attested c. 1040; later folk legend",
+    lt: "Jūrų kelias paliudytas apie 1040 m.; vėlesnis padavimas",
+    lv: "Jūras ceļš apliecināts ap 1040. gadu; vēlāka teika",
+  },
   references: [
-    "Barons: Latvju Dainas", "LNE: Bangpūtys",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Kolka Surge Watch (https://enciklopedija.lv/skirklis/Kolka%20Surge%20Watch)"
+    "Dženeta Marinska: Jūras piekrastes kultūrainava un tās muzealizācijas iespējas. Kolkasraga piemērs (2015) (https://dom.lndb.lv/data/obj/file/31738411.pdf)",
+    "Aīda Rancāne: Mārtiņi, Nacionālā enciklopēdija (https://enciklopedija.lv/skirklis/304329-M%C4%81rti%C5%86i)",
   ],
 };
 
 export const samogitiaStandMeta: LocationMeta = {
   id: "samogitia-stand",
   name: {
-    en: "Samogitian Spruce Stand",
-    lt: "Žemaičių Eglių Giraitė",
-    lv: "Žemaiču Egļu Audze",
+    en: "Samogitian Sacred Grove",
+    lt: "Žemaičių šventoji giria",
+    lv: "Žemaišu svētbirzs",
   },
   coordinates: [55.5, 22.0],
   region: "Lithuania",
   description: {
-    en: "Tall spruces where ribbons mark paths approved for cutting.",
-    lt: "Aukštos eglės, kur juostelės žymi kirtimui patvirtintus takus.",
-    lv: "Augstas egles, kur lentītes iezīmē ciršanai apstiprinātas takas.",
+    en: "A stand of old trees representing the sacred forests of Samogitia, where hunting and felling were forbidden.",
+    lt: "Senų medžių giraitė, atstovaujanti šventosioms Žemaitijos girioms, kuriose buvo draudžiama medžioti ir kirsti medžius.",
+    lv: "Vecu koku audze, kas simbolizē Žemaitijas svētos mežus, kuros bija aizliegts medīt un cirst kokus.",
   },
-  siteType: "\"World tree\" analog sites",
+  siteType: "Sacred groves",
   aura: "moss",
   deity: "medine",
   significance: {
-    en: "Cutting begins only after tapping trunks to listen for hollow refusal.",
-    lt: "Kirtimas pradedamas tik pabeldus į kamienus ir išklausius tuščiavidurį atsisakymą.",
-    lv: "Ciršana sākas tikai pēc stumbru pieklauvēšanas, klausoties dobā atteikumā.",
+    en: "In sacred forests the holiest spot was usually where the oldest and thickest trees grew, often beside a sacred hill, stone or spring.",
+    lt: "Šventose giriose švenčiausia vieta paprastai būdavo ten, kur augo seniausi ir storiausi medžiai, dažnai šalia šventos kalvos, akmens ar šaltinio.",
+    lv: "Svētajos mežos vissvētākā vieta parasti bija tur, kur auga vecākie un resnākie koki, bieži blakus svētam pakalnam, akmenim vai avotam.",
   },
   tribe: { en: "Samogitians / Lithuanians", lt: "Žemaičiai / Lietuviai", lv: "Žemaiši / Lietuvieši" },
-  period: { en: "Pre-Christian / Folk", lt: "Ikikrikščioniška / Tautosaka", lv: "Pirmskristīgā / Folklora" },
+  period: {
+    en: "Sources from c. 1075; baptism of Samogitia in 1413",
+    lt: "Šaltiniai nuo apie 1075 m.; Žemaitijos krikštas 1413 m.",
+    lv: "Avoti no apm. 1075. gada; Žemaitijas kristīšana 1413. gadā",
+  },
   references: [
-    "Jan Łasicki: De Diis Samagitarum", "Vėlius: Baltų religijos ir mitologijos šaltiniai",
-    "Lietuvos kultūros vertybių registras / VLE: Samogitian Spruce Stand (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: medžių kultas (https://www.vle.lt/straipsnis/medziu-kultas/)",
+    "Visuotinė lietuvių enciklopedija: Medeina (https://www.vle.lt/straipsnis/medeina/)",
+    "Visuotinė lietuvių enciklopedija: alkas (https://www.vle.lt/straipsnis/alkas/)",
+    "Vykintas Vaitkevičius: Senosios Lietuvos šventvietės: Žemaitija (1998)",
   ],
 };
 
 export const gaujaCorridorMeta: LocationMeta = {
   id: "gauja-corridor",
   name: {
-    en: "Gauja Shadow Corridor",
-    lt: "Gaujos Šešėlių Koridorius",
-    lv: "Gaujas Ēnu Koridors",
+    en: "Gūtmaņa Cave (Gauja Valley)",
+    lt: "Gūtmanio ola (Gaujos slėnis)",
+    lv: "Gūtmaņa ala (Gaujas senleja)",
   },
-  coordinates: [57.25, 24.9],
+  coordinates: [57.1762, 24.8424],
   region: "Latvia",
   description: {
-    en: "A shaded walk where the light falls in narrow amber bands.",
-    lt: "Pavėsingas takas, kur šviesa krinta siauromis gintarinėmis juostomis.",
-    lv: "Ēnains celiņš, kur gaisma krīt šaurās dzintara joslās.",
+    en: "The largest cave in the Baltic states, hollowed in the reddish sandstone of the Gauja valley, with a stream flowing from it.",
+    lt: "Didžiausias Baltijos šalių urvas, susidaręs rausvame Gaujos slėnio smiltainyje; iš jo išteka upelis.",
+    lv: "Lielākā ala Baltijā, izskalota Gaujas senlejas sarkanīgajā smilšakmenī; no tās iztek strauts.",
   },
-  siteType: "Sacred groves",
+  siteType: "Sacred springs",
   aura: "amber",
-  deity: "medine",
+  deity: "",
   significance: {
-    en: "Pilgrims hang bark slips with family names asking for safe timber gathering.",
-    lt: "Piligrimai kabina žievės juosteles su šeimos vardais, prašydami saugaus medienos rinkimo.",
-    lv: "Svētceļnieki karina mizas lapiņas ar ģimeņu vārdiem, lūdzot drošu kokmateriālu vākšanu.",
+    en: "A place of worship until the 19th century; its water was held to have healing powers.",
+    lt: "Iki XIX a. buvusi garbinimo vieta; jos vandeniui priskirtos gydomosios galios.",
+    lv: "Līdz 19. gadsimtam pielūgsmes vieta; alas ūdenim piedēvēja dziedniecisku spēku.",
   },
   tribe: { en: "Latvians", lt: "Latviai", lv: "Latvieši" },
-  period: { en: "Medieval / Folk", lt: "Viduramžiai / Tautosaka", lv: "Viduslaiki / Folklora" },
+  period: {
+    en: "Worship until the 19th century; first mentioned in 1774",
+    lt: "Garbinimas iki XIX a.; pirmą kartą paminėta 1774 m.",
+    lv: "Pielūgsme līdz 19. gadsimtam; pirmoreiz minēta 1774. gadā",
+  },
   references: [
-    "Barons: Latvju Dainas", "LNE: Meža māte",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Gauja Shadow Corridor (https://enciklopedija.lv/skirklis/Gauja%20Shadow%20Corridor)"
+    "Visuotinė lietuvių enciklopedija: Gūtmanio ola (https://www.vle.lt/straipsnis/gutmanio-ola/)",
+    "Turaidas muzejrezervāts: Kā īstenība pārvēršas mītā un mīts īstenībā (https://tmr.gov.lv/lv/ka-isteniba-parversas-mita-un-mits-isteniba)",
   ],
 };
 export const anyksciaiForestMeta: LocationMeta = {
@@ -817,30 +899,38 @@ export const rundaleFieldsMeta: LocationMeta = {
 export const turaidaSpringsMeta: LocationMeta = {
   id: "turaida-springs",
   name: {
-    en: "Turaida Sacred Spring",
-    lt: "Turaidos šventasis šaltinis",
-    lv: "Turaidas svētais avots",
+    en: "Turaida Spring (Gūtmaņa Cave)",
+    lt: "Turaidos šaltinis (Gūtmanio ola)",
+    lv: "Turaidas avots (Gūtmaņa ala)",
   },
-  coordinates: [57.18, 24.85],
+  coordinates: [57.1762, 24.8424],
   region: "Latvia",
   description: {
-    en: "A crystal-clear spring in the Gauja river valley, dedicated to the weaver of fate.",
-    lt: "Krištolo skaidrumo šaltinis Gaujos upės slėnyje, skirtas likimo audėjai.",
-    lv: "Kristāldzidrs avots Gaujas upes ielejā, kas veltīts likteņa audējai.",
+    en: "The spring water of Gūtmaņa Cave, a sandstone cave in the Gauja valley near Turaida.",
+    lt: "Gūtmanio olos – smiltainio urvo Gaujos slėnyje prie Turaidos – šaltinio vanduo.",
+    lv: "Gūtmaņa alas – smilšakmens alas Gaujas senlejā pie Turaidas – avota ūdens.",
   },
-  siteType: "Springs, rivers, lakes with cult significance",
+  siteType: "Sacred springs",
   aura: "moss",
-  deity: "laima",
+  deity: "",
   significance: {
-    en: "Mothers visit the spring to wash newborn clothes, asking Laima for a lucky life.",
-    lt: "Motinos lankosi prie šaltinio, kad išskalbtų naujagimių drabužius, prašydamos Laimos sėkmingo gyvenimo.",
-    lv: "Mātes apmeklē avotu, lai izmazgātu jaundzimušo drēbes, lūdzot Laimai laimīgu dzīvi.",
+    en: "A place of worship until the 19th century with water held to heal, and the setting of the legend of the Rose of Turaida.",
+    lt: "Iki XIX a. garbinimo vieta, kurios vanduo laikytas gydomuoju, ir padavimo apie Turaidos rožę veiksmo vieta.",
+    lv: "Līdz 19. gadsimtam pielūgsmes vieta ar par dziedniecisku uzskatītu ūdeni un teikas par Turaidas Rozi norises vieta.",
   },
-  tribe: { en: "Livonians / Latvians", lt: "Lyviai / Latviai", lv: "Lībieši / Latvieši" },
-  period: { en: "13th Century Records", lt: "XIII a. rašytiniai šaltiniai", lv: "13. gadsimta rakstītie avoti" },
+  tribe: {
+    en: "Latvians",
+    lt: "Latviai",
+    lv: "Latvieši",
+  },
+  period: {
+    en: "Worship until the 19th century; legend set around 1620",
+    lt: "Garbinimas iki XIX a.; padavimo veiksmas apie 1620 m.",
+    lv: "Pielūgsme līdz 19. gadsimtam; teikas notikumi ap 1620. gadu",
+  },
   references: [
-    "Henricus de Lettis: Chronicon Livoniae", "Biezais: Die Hauptgöttinnen der alten Letten",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Turaida Sacred Spring (https://enciklopedija.lv/skirklis/Turaida%20Sacred%20Spring)"
+    "Visuotinė lietuvių enciklopedija: Gūtmanio ola (https://www.vle.lt/straipsnis/gutmanio-ola/)",
+    "Turaidas muzejrezervāts: Kā īstenība pārvēršas mītā un mīts īstenībā (https://tmr.gov.lv/lv/ka-isteniba-parversas-mita-un-mits-isteniba)",
   ],
 };
 
@@ -914,23 +1004,30 @@ export const sventaragisValleyMeta: LocationMeta = {
   coordinates: [54.686, 25.288],
   region: "Lithuania",
   description: {
-    en: "The sacred valley at the confluence of the Neris and Vilnia rivers where the Grand Dukes of Lithuania were cremated with their horses and war gear according to the mythic founder legend.",
-    lt: "Šventas slėnis Neries ir Vilnios santakoje, kuriame Lietuvos didieji kunigaikščiai buvo deginami pagal Šventaragio legendą.",
-    lv: "Svētā ieleja Nēres un Viļņas satekā, kurā Lietuvas dižkunigaiši tika kremēti saskaņā ar šo teiku.",
+    en: "The valley at the confluence of the Neris and Vilnia where, according to legend, Lithuanian dukes and leading nobles were cremated.",
+    lt: "Slėnis Neries ir Vilnios santakoje, kur, pasak legendos, buvo deginami Lietuvos kunigaikščiai ir kilmingieji.",
+    lv: "Ieleja Neres un Viļņas satekā, kur saskaņā ar teiku kremēja Lietuvas kņazus un dižciltīgos.",
   },
-  siteType: "Sacrifice / offering sites",
+  siteType: "Burial/cremation sites",
   aura: "amber",
-  deity: "dievas",
+  deity: "perkunas",
   significance: {
-    en: "The symbolic heart of pre-Christian Lithuania, recorded in 16th-century chronicles as the central royal cremation precinct.",
-    lt: "Simbolinė ikikrikščioniškos Lietuvos širdis, XVI a. kronikose įvardyta kaip kunigaikščių deginimo vieta.",
-    lv: "Pirmskristīgās Lietuvas simboliskā sirds, 16. gadsimta hronikās minēta kā dižkunigaišu kremācijas vieta.",
+    en: "A legendary ruler's cremation place recorded in 16th-century chronicles, where tradition also places a shrine of Perkūnas with an eternal fire.",
+    lt: "XVI a. kronikose aprašyta legendinė valdovų deginimo vieta, kurioje tradicija mini ir Perkūno šventovę su amžinąja ugnimi.",
+    lv: "16. gadsimta hronikās aprakstīta leģendāra valdnieku kremācijas vieta, kur tradīcija novieto arī Pērkona svētnīcu ar mūžīgo uguni.",
   },
   tribe: { en: "Lithuanians", lt: "Lietuviai", lv: "Lietuvieši" },
-  period: { en: "14th-16th Century Chronicles", lt: "XIV-XVI a. kronikos", lv: "14.-16. gadsimta hronikas" },
+  period: {
+    en: "16th-century chronicles (legend)",
+    lt: "XVI a. kronikos (legenda)",
+    lv: "16. gadsimta hronikas (teika)",
+  },
   references: [
-    "Chronicle of Bychowiec (c. 1530)", "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka (1582)", "Visuotinė lietuvių enciklopedija: Šventaragio slėnis (vle.lt)",
-    "Lietuvos kultūros vertybių registras / VLE: Šventaragis Valley (https://kvr.kultura.lt/)"
+    "Visuotinė lietuvių enciklopedija: Šventaragis (https://www.vle.lt/straipsnis/sventaragis/)",
+    "Perkūnui skirti ritualai ir šventovė (https://www4260.vu.lt/uploads/images/2013/Tautosakos%20darbai/PerkunuiSkirtiRitualaiIrSventove.pdf)",
+    "Vytautas Urbanavičius: Vilniaus Perkūno šventovės klausimu. Iš baltų kultūros istorijos (2000) (https://lituanistika.lt/content/58482)",
+    "Chronicle of Bychowiec (c. 1530)",
+    "Maciej Stryjkowski: Kronika Polska, Litewska, Żmódzka (1582)",
   ],
 };
 
@@ -1305,23 +1402,31 @@ export const zilaiskalnsHillMeta: LocationMeta = {
   coordinates: [57.55, 25.21],
   region: "Latvia",
   description: {
-    en: "A mist-shrouded hill in Vidzeme, long considered the premier site for divination and healing in Latvia.",
-    lt: "Rūko gaubiamas kalnas Vidžemyje, ilgai laikytas pagrindine pranašysčių ir gydymo vieta Latvijoje.",
-    lv: "Miglā tīts kalns Vidzemē, kas izsenis uzskatīts par galveno zīlēšanas un dziedniecības vietu Latvijā.",
+    en: "A sand hill rising from the Vidzeme plain near Valmiera, a protected cult site with an Offering Stone and a medieval cemetery.",
+    lt: "Iš Vidžemės lygumos netoli Valmieros iškylanti smėlio kalva – saugoma kulto vieta su aukų akmeniu ir viduramžių kapinėmis.",
+    lv: "No Vidzemes līdzenuma pie Valmieras paceļas smilšu pakalns – aizsargāta kulta vieta ar Upurakmeni un viduslaiku kapsētu.",
   },
-  siteType: "Mythic hills / burial mounds",
+  siteType: "Sacred hilltops",
   aura: "mist",
-  deity: "laima",
+  deity: "perkunas",
   significance: {
-    en: "Home to legendary seers, it was anciently a place where the threads of fate were believed to be visible.",
-    lt: "Legendinių aiškiaregių namai, senovėje tikėta, kad čia galima išvysti likimo gijas.",
-    lv: "Leģendāru zīlnieku mājvieta, senatnē ticēja, ka šeit ir saskatāmi likteņa pavedieni.",
+    en: "A sacred complex of holy trees, a healing spring and lesser Gods' Hills, where people gathered at Midsummer.",
+    lt: "Šventasis kompleksas su šventais medžiais, gydomuoju šaltiniu ir mažesnėmis Dievų kalvomis, kur žmonės rinkdavosi per Jonines.",
+    lv: "Svētvietu komplekss ar svētkokiem, dziedniecisku avotu un mazākiem Dievu kalniņiem, kur ļaudis pulcējās Jāņos.",
   },
-  tribe: { en: "Vidzeme Latvians / Livs", lt: "Vidžemės latviai / Lyviai", lv: "Vidzemes latvieši / Lībieši" },
-  period: { en: "Pre-Christian", lt: "Ikikrikščioniškas laikotarpis", lv: "Pirmskristīgā ēra" },
+  tribe: {
+    en: "Vidzeme Latvians",
+    lt: "Vidžemės latviai",
+    lv: "Vidzemes latvieši",
+  },
+  period: {
+    en: "Folk tradition; 17th-century cemetery",
+    lt: "Tautosaka; XVII a. kapinės",
+    lv: "Folklora; 17. gadsimta kapsēta",
+  },
   references: [
-    "Pēteris Šmits: Latviešu mitoloģija", "Valmiera Tourism: Zilaiskalns",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Zilaiskalns (Blue Hill) (https://enciklopedija.lv/skirklis/Zilaiskalns%20(Blue%20Hill))"
+    "Senvietas: Zilaiskalns Hill with the Sacrificial Stone (https://senvietas.lv/?p=2633)",
+    "LSM: Arheoloģiskajā izpētē Zilākalnā atklāti 24 cilvēku apbedījumi (2023) (https://www.lsm.lv/raksts/dzive--stils/vesture/02.07.2023-arheologiskaja-izpete-zilakalna-atklati-24-cilveku-apbedijumi.a515092/)",
   ],
 };
 
@@ -1332,26 +1437,31 @@ export const staburagsCliffMeta: LocationMeta = {
     lt: "Staburago uola",
     lv: "Staburags",
   },
-  coordinates: [56.41, 25.26],
+  coordinates: [56.5786, 25.4828],
   region: "Latvia",
   description: {
-    en: "A legendary 'weeping' sandstone cliff on the Daugava river, now submerged but living in myth.",
-    lt: "Legendinė „verkianti“ smiltainio uola prie Dauguvos upės, dabar apsemta, bet gyva mituose.",
-    lv: "Leģendārā 'raudošā' smilšakmens klints Daugavas krastā, tagad appludināta, bet dzīva mītos.",
+    en: "A legendary 'weeping' cliff on the Daugava, built up by lime-rich springs and submerged by the Pļaviņas reservoir.",
+    lt: "Legendinė „verkianti“ uola prie Dauguvos, suformuota kalkingų šaltinių ir apsemta Pliavinių tvenkinio.",
+    lv: "Leģendārā „raudošā“ klints Daugavas krastā, ko veidojuši kaļķaini avoti un appludinājusi Pļaviņu ūdenskrātuve.",
   },
   siteType: "Springs, rivers, lakes with cult significance",
   aura: "mist",
-  deity: "mara",
+  deity: "",
   significance: {
-    en: "Sacred to Staburadze and Māra, representing the grief and resilience of the submerged cultural spirit.",
-    lt: "Šventa Staburadei ir Mārai, simbolizuojanti apsemtos kultūrinės dvasios sielvartą ir atsparumą.",
-    lv: "Svēta Staburadzei un Mārai, simbolizējot appludinātā kultūras gara bēdas un izturību.",
+    en: "Home of the river goddess Staburadze in Pumpurs's epic Lāčplēsis and, since its flooding, a national symbol of the awakening.",
+    lt: "Pumpuro epe „Lāčplēsis“ – upės deivės Staburadzės namai, o po užtvindymo – tautinio atgimimo simbolis.",
+    lv: "Pumpura eposā „Lāčplēsis“ – upes dievietes Staburadzes mājvieta, bet pēc appludināšanas – tautas atmodas simbols.",
   },
   tribe: { en: "Selonians", lt: "Sėliai", lv: "Sēļi" },
-  period: { en: "Pre-Christian / Folk Memory", lt: "Ikikrikščioniškas / Tautosaka", lv: "Pirmskristīgā / Tautas atmiņa" },
+  period: {
+    en: "Folk legends and songs; flooded in 1965–1967",
+    lt: "Padavimai ir dainos; užtvindyta 1965–1967 m.",
+    lv: "Teikas un dziesmas; appludināts 1965.–1967. gadā",
+  },
   references: [
-    "Andrejs Pumpurs: Lāčplēsis", "Latvian Cultural Canon: Staburags",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Staburags Cliff (https://enciklopedija.lv/skirklis/Staburags%20Cliff)"
+    "LSM.lv: Staburags (https://www.lsm.lv/staburags)",
+    "LSM.lv: Latvijā augstākās klints stāsts iemūžināts dokumentālajā filmā (2025) (https://www.lsm.lv/raksts/dzive-stils/vesture/05.11.2025-latvija-augstakas-klints-stasts-iemuzinats-dokumentalaja-filma-ieraudzit-staburagu.a621314/)",
+    "Andrejs Pumpurs: Lāčplēsis (1888)",
   ],
 };
 
@@ -1452,26 +1562,31 @@ export const pokainiForestMeta: LocationMeta = {
     lt: "Pokainių miškas",
     lv: "Pokaiņu mežs",
   },
-  coordinates: [56.57, 23.08],
+  coordinates: [56.5769, 23.0711],
   region: "Latvia",
   description: {
-    en: "A mysterious woodland filled with anomalous stone piles and structures.",
-    lt: "Paslaptingas miškas, pilnas anomalių akmenų sankaupų ir struktūrų.",
-    lv: "Noslēpumains mežs, pilns ar anomālām akmeņu kaudzēm un struktūrām.",
+    en: "A woodland in Zemgale with stone piles and groups of uncertain origin, brought to light in the 1990s.",
+    lt: "Žiemgalos miškas su neaiškios kilmės akmenų krūvomis ir grupėmis, atrastomis XX a. paskutiniajame dešimtmetyje.",
+    lv: "Mežs Zemgalē ar neskaidras izcelsmes akmeņu krāvumiem un grupām, kas atklāti 20. gadsimta 90. gados.",
   },
   siteType: "Sacred groves",
   aura: "moss",
-  deity: "laima",
+  deity: "",
   significance: {
-    en: "Regarded as an ancient healing sanctuary where stones serve as energy conductors for health and fate.",
-    lt: "Laikoma senovine gydomąja šventykla, kurioje akmenys tarnauja kaip energijos laidininkai sveikatai ir likimui.",
-    lv: "Tiek uzskatīts par senu dziedniecības svētvietu, kur akmeņi kalpo kā veselības un likteņa enerģijas vadītāji.",
+    en: "Revered by many modern visitors as a sacred place; the national heritage authority regards the stones as part of an old agricultural landscape.",
+    lt: "Daugelio šiuolaikinių lankytojų laikomas šventa vieta; valstybinė paveldosaugos institucija akmenis laiko seno žemdirbystės kraštovaizdžio dalimi.",
+    lv: "Daudzi mūsdienu apmeklētāji to uzskata par svētvietu; valsts mantojuma iestāde akmeņus uzskata par senas lauksaimniecības ainavas daļu.",
   },
   tribe: { en: "Semigallians", lt: "Žiemgaliai", lv: "Zemgaļi" },
-  period: { en: "Undated Ancient / Modern Revival", lt: "Nedatuota senovė / Dabartinis atgimimas", lv: "Nedatēta senatne / Mūsdienu atdzimšana" },
+  period: {
+    en: "Undated; stone piles noticed in the 1990s",
+    lt: "Nedatuota; akmenų krūvos pastebėtos XX a. 10-ajame dešimtmetyje",
+    lv: "Nedatēts; akmeņu krāvumi pamanīti 20. gs. 90. gados",
+  },
   references: [
-    "Pokaiņu Mežs Information Center", "Folklore: Pokaiņi anomalies",
-    "Latvijas Nacionālā enciklopēdija / Pilskalni: Pokaiņi Forest (https://enciklopedija.lv/skirklis/Pokai%C5%86i%20Forest)"
+    "LSM: Pokaiņu meža takas nu ved arī gar plašiem izcirtumiem (2023) (https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/17.09.2023-pokainu-meza-takas-nu-ved-ari-gar-plasiem-izcirtumiem.a524040/)",
+    "LSM: Mežizstrāde posta Pokaiņu meža neoficiālās svētvietas (2024) (https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/27.07.2024-mezizstrade-posta-pokainu-meza-neoficialas-svetvietas.a562932/)",
+    "LVM Mammadaba: Pokaiņi Forest (https://atputa.lvm.lv/en/mammadaba-nature-objects/pokaini-forest)",
   ],
 };
 
@@ -1608,23 +1723,29 @@ export const romuvaSanctuaryMeta: LocationMeta = {
   coordinates: [54.5, 21.5],
   region: "Old Prussia",
   description: {
-    en: "The supreme central sanctuary of the Baltic world, legendary seat of the high priest Kriwe-Kriwajto.",
-    lt: "Aukščiausioji baltų šventovė, legendinė vyriausiojo vaidilos Krivių Krivaičio rezidencija.",
-    lv: "Baltu pasaules augstākā svētvieta, leģendārā augstā priestera Krīvu Krīva mājvieta.",
+    en: "The chief sanctuary of the Old Prussians as described by chroniclers, seat of the high priest called krivis; its site has never been securely located.",
+    lt: "Kronikininkų aprašyta svarbiausia prūsų šventovė, vyriausiojo žynio krivio buveinė; tiksli jos vieta nenustatyta.",
+    lv: "Hronistu aprakstītā galvenā seno prūšu svētvieta, augstā priestera krīva mājvieta; tās atrašanās vieta nav droši noteikta.",
   },
   siteType: "Sacred groves",
   aura: "moss",
   deity: "perkunas",
   significance: {
-    en: "Considered the spiritual capital for all Baltic tribes, holding the eternal fire and the sacred trinity of gods.",
-    lt: "Laikyta dvasine visų baltų genčių sostine, kurioje saugota amžinoji ugnis ir dievų trejybė.",
-    lv: "Tika uzskatīta par visu baltu cilšu garīgo galvaspilsētu, kur tika glabāta mūžīgā uguns un dievu trīsvienība.",
+    en: "Dusburg (1326) places it in Nadruvia; a 16th-century account adds an evergreen oak with images of three gods and an undying sacred fire.",
+    lt: "Dusburgietis (1326 m.) ją nurodo Nadruvoje; XVI a. pasakojimas mini visžalį ąžuolą su trijų dievų atvaizdais ir neužgęstančią šventąją ugnį.",
+    lv: "Dusburgs (1326) to novieto Nadruvā; 16. gadsimta apraksts min mūžzaļu ozolu ar trīs dievu attēliem un neizdziestošu svēto uguni.",
   },
   tribe: { en: "Nadrovians / All Prussians", lt: "Nadruviai / Visi prūsai", lv: "Nadruvi / Visi prūši" },
-  period: { en: "13th-16th Century Records", lt: "XIII-XVI a. rašytiniai šaltiniai", lv: "13.-16. gadsimta rakstītie avoti" },
+  period: {
+    en: "Chronicle accounts of the 14th–16th centuries",
+    lt: "XIV–XVI a. kronikų pasakojimai",
+    lv: "14.–16. gadsimta hroniku liecības",
+  },
   references: [
-    "Peter von Dusburg: Chronicon terrae Prussiae", "Simon Grunau: Preussische Chronik",
-    "Visuotinė lietuvių enciklopedija: Romuva Sanctuary (https://www.vle.lt/straipsnis/romuva-sanctuary/)"
+    "Peter von Dusburg: Chronicon terrae Prussiae (1326)",
+    "Simon Grunau: Preussische Chronik (c. 1529)",
+    "Visuotinė lietuvių enciklopedija: Romuva (https://www.vle.lt/straipsnis/romuva/)",
+    "Visuotinė lietuvių enciklopedija: Rikojotas (https://www.vle.lt/straipsnis/rikojotas/)",
   ],
 };
 

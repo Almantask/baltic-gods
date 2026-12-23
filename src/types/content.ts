@@ -119,3 +119,40 @@ export interface StoryEntry {
   Content: StoryContent;
   contentByLang: Record<Language, StoryContent>;
 }
+
+export type FestivalSeason = "winter" | "spring" | "summer" | "autumn";
+
+export type FestivalTradition = "Lithuanian" | "Latvian" | "Old Prussian";
+
+export interface FestivalMeta {
+  slug: string;
+  name: Record<Language, string>;
+  altNames: Record<Language, string>;
+  summary: Record<Language, string>;
+  /** Human-readable date or movable rule, e.g. "Night of 23–24 June". */
+  date: Record<Language, string>;
+  season: FestivalSeason;
+  /** Approximate day of year (1–366), used only to order festivals through the year. */
+  calendarOrder: number;
+  tradition: FestivalTradition;
+  /** Deity / creature / person slugs. Their pages list this festival. */
+  beings: string[];
+  /** Location ids. Their pages list this festival. */
+  locationIds?: string[];
+  storySlugs?: string[];
+  /** Parallel festivals in other traditions (e.g. Jāņi ↔ Rasos). */
+  relatedFestivals?: string[];
+  regionDetails: Record<Language, string>;
+  tribe: Record<Language, string>;
+  period: Record<Language, string>;
+  references: string[];
+  accent: string;
+}
+
+export type FestivalContent = ComponentType<Record<string, unknown>>;
+
+export interface FestivalEntry {
+  meta: FestivalMeta;
+  Content: FestivalContent;
+  contentByLang: Record<Language, FestivalContent>;
+}

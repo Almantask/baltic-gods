@@ -12,6 +12,6 @@ describe("DeityCard", () => {
   it("shows alt name badge when it differs from the primary name", () => {
     const { getByText } = renderWithProviders(<DeityCard deity={perkunasMeta} />);
 
-    expect(getByText(perkunasMeta.altNames.en)).toBeInTheDocument();
+    expect(getByText(perkunasMeta.altNames.lt)).toBeInTheDocument();
   });
 });

@@ -6,6 +6,8 @@ import { SacredMap } from "@/components/SacredMap";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { locationEntryById, findLocationPoint } from "@/content/locations";
 import { deityBySlug } from "@/content/deities";
+import { getFestivalsForLocation } from "@/content/festivals";
+import { RelatedFestivals } from "@/components/RelatedFestivals";
 import { auraPalette } from "@/lib/constants";
 import { useTranslation, formatReference } from "@/lib/i18n";
 
@@ -168,6 +170,8 @@ export function LocationDetailContent({ id }: { id: string }) {
           />
         </div>
       </div>
+
+      <RelatedFestivals festivals={getFestivalsForLocation(id)} />
 
       {(meta.references ?? []).length > 0 && (
         <section className="glass rounded-xl p-6">

@@ -3,12 +3,13 @@ import "./globals.css";
 import { Providers } from "@/components/Providers";
 import { TopNav } from "@/components/TopNav";
 import { Footer } from "@/components/Footer";
+import { DEFAULT_LANGUAGE } from "@/lib/constants";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://baltic-gods.lt"),
   title: "Baltic Gods",
   description:
-    "An archival atlas of Baltic deities, sacred geography, folk tales, and field reports across Lithuania, Latvia, and Old Prussia.",
+    "Archyvinis baltų dievybių, šventosios geografijos, tautosakos ir lauko įrašų atlasas Lietuvoje, Latvijoje ir Senojoje Prūsijoje.",
 };
 
 export default function RootLayout({
@@ -17,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang={DEFAULT_LANGUAGE}>
       <body className="flex min-h-screen flex-col bg-[var(--bg)] text-[var(--sand)] antialiased">
         <Providers>
           <TopNav />

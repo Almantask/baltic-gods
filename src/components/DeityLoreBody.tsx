@@ -116,8 +116,12 @@ export function DeityLoreBody({
     return () => observer.disconnect();
   }, [contentKey, factCheckLabel, onHeadingsReady]);
 
+  // The effect above moves React-rendered MDX nodes into a <details> element.
+  // Keying the container by contentKey makes React replace the whole container
+  // on a language/page change instead of removing those moved children one by
+  // one (which throws "removeChild … not a child of this node").
   return (
-    <div ref={containerRef} className="editorial-prose mt-4">
+    <div key={contentKey} ref={containerRef} className="editorial-prose mt-4">
       {children}
     </div>
   );

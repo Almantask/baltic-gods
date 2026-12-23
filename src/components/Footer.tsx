@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import { useTranslation } from "@/lib/i18n";
+import { SUPPORTED_LANGUAGES } from "@/lib/constants";
 import { AustrasKoksMark, JuostaDivider } from "@/components/BalticMotifs";
 
 const footerLinks = [
   { href: "/pantheon", key: "pantheon" },
   { href: "/stories", key: "stories" },
+  { href: "/festivals", key: "festivals" },
   { href: "/map", key: "map" },
   { href: "/field-report", key: "field" },
 ] as const;
@@ -49,7 +51,7 @@ export function Footer() {
           </nav>
 
           <div className="flex items-center gap-1.5 text-xs tracking-wider">
-            {(["en", "lt", "lv"] as const).map((code) => (
+            {SUPPORTED_LANGUAGES.map((code) => (
               <button
                 key={code}
                 type="button"

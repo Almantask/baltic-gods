@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { DEFAULT_LANGUAGE } from "@/lib/constants";
 import type { Language } from "@/types/content";
 
 type Dictionary = typeof translations.en;
@@ -8,7 +9,7 @@ type Dictionary = typeof translations.en;
 const translations = {
   en: {
     languageLabel: "English",
-    nav: { home: "Home", pantheon: "Pantheon", map: "Map", field: "Field Report", stories: "Stories" },
+    nav: { home: "Home", pantheon: "Pantheon", map: "Map", field: "Field Report", stories: "Stories", festivals: "Festivals" },
     home: {
       heroTitle: "Baltic Ethos: The Ancient Paths",
       subtitle: "Whispers in amber light, storms over moss, and the sacred paths woven between the Baltic pines.",
@@ -62,6 +63,28 @@ const translations = {
       storiesFound: "stories found",
       references: "References",
       backToStories: "Back to stories",
+    },
+    festivals: {
+      title: "Festivals",
+      heading: "The Ritual Year",
+      intro: "Calendar feasts and seasonal rites of the Lithuanian, Latvian, and Old Prussian traditions, in the order of the year.",
+      searchPlaceholder: "Search festivals",
+      inputPlaceholder: "Midsummer, masks, ancestors...",
+      festivalFound: "festival found",
+      festivalsFound: "festivals found",
+      noResults: "No festivals match this search.",
+      date: "Date",
+      tradition: "Tradition",
+      beings: "Beings",
+      locations: "Places",
+      related: "Festivals",
+      relatedIntro: "Feasts of the ritual year connected to this entry.",
+      parallels: "Parallel festivals",
+      references: "References",
+      backToFestivals: "Back to festivals",
+      factCheckToggle: "Scholarly Verification & Navigation Brief",
+      seasons: { winter: "Winter", spring: "Spring", summer: "Summer", autumn: "Autumn" },
+      traditions: { Lithuanian: "Lithuanian", Latvian: "Latvian", "Old Prussian": "Old Prussian" },
     },
     map: {
       title: "Sacred Map",
@@ -186,7 +209,7 @@ const translations = {
   },
   lt: {
     languageLabel: "Lietuvių",
-    nav: { home: "Pradžia", pantheon: "Panteonas", map: "Žemėlapis", field: "Lauko įrašas", stories: "Pasakojimai" },
+    nav: { home: "Pradžia", pantheon: "Panteonas", map: "Žemėlapis", field: "Lauko įrašas", stories: "Pasakojimai", festivals: "Šventės" },
     home: {
       heroTitle: "Baltų etosas: senieji keliai",
       subtitle: "Gintaro šviesos kuždesiai, samanos audros ir šventieji takai tarp Baltijos pušų.",
@@ -240,6 +263,28 @@ const translations = {
       storiesFound: "pasakojimai rasti",
       references: "Šaltiniai",
       backToStories: "Atgal į pasakojimus",
+    },
+    festivals: {
+      title: "Šventės",
+      heading: "Metų ratas",
+      intro: "Lietuvių, latvių ir senųjų prūsų kalendorinės šventės ir sezoninės apeigos – metų eigos tvarka.",
+      searchPlaceholder: "Ieškoti švenčių",
+      inputPlaceholder: "Joninės, kaukės, vėlės...",
+      festivalFound: "šventė rasta",
+      festivalsFound: "šventės rastos",
+      noResults: "Pagal šią paiešką švenčių nerasta.",
+      date: "Data",
+      tradition: "Tradicija",
+      beings: "Būtybės",
+      locations: "Vietos",
+      related: "Šventės",
+      relatedIntro: "Su šiuo įrašu susijusios metų rato šventės.",
+      parallels: "Atitinkamos šventės",
+      references: "Šaltiniai",
+      backToFestivals: "Atgal į šventes",
+      factCheckToggle: "Akademinė patikra ir navigacija",
+      seasons: { winter: "Žiema", spring: "Pavasaris", summer: "Vasara", autumn: "Ruduo" },
+      traditions: { Lithuanian: "Lietuvių", Latvian: "Latvių", "Old Prussian": "Prūsų" },
     },
     map: {
       title: "Šventas žemėlapis",
@@ -364,7 +409,7 @@ const translations = {
   },
   lv: {
     languageLabel: "Latviešu",
-    nav: { home: "Sākums", pantheon: "Panteons", map: "Karte", field: "Lauka ziņojums", stories: "Stāsti" },
+    nav: { home: "Sākums", pantheon: "Panteons", map: "Karte", field: "Lauka ziņojums", stories: "Stāsti", festivals: "Svētki" },
     home: {
       heroTitle: "Baltu ētoss: senie ceļi",
       subtitle: "Dzintara gaismas čuksti, sūnainas vētras un svētie ceļi starp Baltijas priedēm.",
@@ -418,6 +463,28 @@ const translations = {
       storiesFound: "stāsti atrasti",
       references: "Atsauces",
       backToStories: "Atpakaļ uz stāstiem",
+    },
+    festivals: {
+      title: "Svētki",
+      heading: "Gadskārta",
+      intro: "Lietuviešu, latviešu un prūšu gadskārtu svētki un sezonas rituāli – gada gaitas secībā.",
+      searchPlaceholder: "Meklēt svētkus",
+      inputPlaceholder: "Jāņi, maskas, veļi...",
+      festivalFound: "svētki atrasti",
+      festivalsFound: "svētki atrasti",
+      noResults: "Šim meklējumam svētki nav atrasti.",
+      date: "Datums",
+      tradition: "Tradīcija",
+      beings: "Būtnes",
+      locations: "Vietas",
+      related: "Svētki",
+      relatedIntro: "Ar šo ierakstu saistītie gadskārtas svētki.",
+      parallels: "Paralēlie svētki",
+      references: "Atsauces",
+      backToFestivals: "Atpakaļ uz svētkiem",
+      factCheckToggle: "Akadēmiskā pārbaude un navigācija",
+      seasons: { winter: "Ziema", spring: "Pavasaris", summer: "Vasara", autumn: "Rudens" },
+      traditions: { Lithuanian: "Lietuviešu", Latvian: "Latviešu", "Old Prussian": "Prūšu" },
     },
     map: {
       title: "Svētā karte",
@@ -549,14 +616,14 @@ interface I18nContextValue {
 }
 
 const I18nContext = createContext<I18nContextValue>({
-  language: "en",
+  language: DEFAULT_LANGUAGE,
   setLanguage: () => undefined,
-  strings: translations.en,
+  strings: translations[DEFAULT_LANGUAGE],
 });
 
 export function TranslationProvider({
   children,
-  initialLanguage = "en",
+  initialLanguage = DEFAULT_LANGUAGE,
 }: {
   children: React.ReactNode;
   initialLanguage?: Language;
@@ -615,7 +682,7 @@ export function resolveTranslatedText(
     return value[language];
   }
 
-  return value[language] ?? value.en ?? value.lt ?? value.lv ?? "";
+  return value[language] ?? value.lt ?? value.en ?? value.lv ?? "";
 }
 
 export interface FormattedReference {

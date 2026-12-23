@@ -11,7 +11,7 @@ describe("Field report coordinate picker", () => {
     const { getByTestId, getByText } = renderWithProviders(<FieldReportPage />);
 
     expect(getByTestId("coordinate-picker-map")).toBeInTheDocument();
-    expect(getByText(/Hold on the map/i)).toBeInTheDocument();
+    expect(getByText(/Palaikykite ant žemėlapio/i)).toBeInTheDocument();
   });
 
   it("does not show a pin when coordinates field is empty", () => {
@@ -28,7 +28,7 @@ describe("Field report coordinate picker", () => {
     const user = userEvent.setup();
     const { getByLabelText, queryAllByTestId } = renderWithProviders(<FieldReportPage />);
 
-    const coordInput = getByLabelText(/Coordinates/i);
+    const coordInput = getByLabelText(/Koordinatės/i);
     await user.type(coordInput, "55.30, 26.00");
 
     const markers = queryAllByTestId("map-marker");
@@ -42,7 +42,7 @@ describe("Field report coordinate picker", () => {
     const user = userEvent.setup();
     const { getByLabelText, queryAllByTestId } = renderWithProviders(<FieldReportPage />);
 
-    const coordInput = getByLabelText(/Coordinates/i);
+    const coordInput = getByLabelText(/Koordinatės/i);
     await user.type(coordInput, "not valid");
 
     expect(queryAllByTestId("map-marker").length).toBe(0);
@@ -67,7 +67,7 @@ describe("Field report coordinate picker", () => {
     // Advance timer past the 2-second long-press threshold
     act(() => jest.advanceTimersByTime(2000));
 
-    const coordInput = getByLabelText(/Coordinates/i) as HTMLInputElement;
+    const coordInput = getByLabelText(/Koordinatės/i) as HTMLInputElement;
     expect(coordInput.value).toBe("56.12345, 24.67890");
   });
 
@@ -91,7 +91,7 @@ describe("Field report coordinate picker", () => {
     act(() => { onMouseUp!(); });
     act(() => jest.advanceTimersByTime(1000));
 
-    const coordInput = getByLabelText(/Coordinates/i) as HTMLInputElement;
+    const coordInput = getByLabelText(/Koordinatės/i) as HTMLInputElement;
     expect(coordInput.value).toBe("");
   });
 
@@ -119,7 +119,7 @@ describe("Field report coordinate picker", () => {
     act(() => { onZoomStart!(); });
     act(() => jest.advanceTimersByTime(2000));
 
-    const coordInput = getByLabelText(/Coordinates/i) as HTMLInputElement;
+    const coordInput = getByLabelText(/Koordinatės/i) as HTMLInputElement;
     expect(coordInput.value).toBe("");
   });
 
@@ -128,7 +128,7 @@ describe("Field report coordinate picker", () => {
     const user = userEvent.setup();
     const { getByRole } = renderWithProviders(<FieldReportPage />);
 
-    const fullscreenBtn = getByRole("button", { name: /Fullscreen/i });
+    const fullscreenBtn = getByRole("button", { name: /Visas ekranas/i });
     expect(fullscreenBtn).toBeInTheDocument();
 
     const container = fullscreenBtn.closest(".coordinate-picker-container")!;

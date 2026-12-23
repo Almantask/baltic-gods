@@ -8,11 +8,11 @@ describe("Story detail page", () => {
     );
 
     expect(getByRole("heading", { level: 1 })).toHaveTextContent(
-      "The Thunder Oak of Perkūnas",
+      "Perkūno griaustinio ąžuolas",
     );
     expect(getByText("Perkūnas")).toBeInTheDocument();
     expect(getByText("Velnias")).toBeInTheDocument();
-    expect(getAllByText(/Oak/).length).toBeGreaterThan(0);
+    expect(getAllByText(/Ąžuol/i).length).toBeGreaterThan(0);
     expect(getAllByText(/Aukštaitij/).length).toBeGreaterThan(0);
     expect(getByTestId("map-canvas")).toBeInTheDocument();
   });
@@ -20,11 +20,11 @@ describe("Story detail page", () => {
   it("renders translated location tags when available", () => {
     const { getAllByText } = renderWithProviders(
       <StoryDetailContent slug="thunder-oak-of-perkunas" />,
-      { language: "lt" },
+      { language: "en" },
     );
 
     // Location names should come from translated LocationPoint data.
-    expect(getAllByText(/ąžuol/i).length).toBeGreaterThan(0);
+    expect(getAllByText(/Oak/i).length).toBeGreaterThan(0);
   });
 
   it("returns null for unknown slug", () => {

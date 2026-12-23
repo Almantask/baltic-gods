@@ -24,17 +24,17 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByPlaceholderText, getByRole, getByText } = renderWithProviders(<MapPage />);
 
-    expect(getByText(/Sacred Map/i)).toBeInTheDocument();
+    expect(getByText(/Šventas žemėlapis/i)).toBeInTheDocument();
     const input = getByPlaceholderText(/Ridge, dune, spring/i);
-    await user.type(input, "Aukštaitija Thunder");
+    await user.type(input, "Aukštaitijos Griaustinio");
 
     const aside = getByRole("complementary");
     const listItem = within(aside).getByRole("button", {
-      name: /Aukštaitija Thunder Oaks/i,
+      name: /Aukštaitijos Griaustinio Ąžuolai/i,
     });
     await user.click(listItem);
 
-    const coordPanel = within(aside).getByText(/Coordinate Panel/i).parentElement!;
+    const coordPanel = within(aside).getByText(/Koordinačių skydas/i).parentElement!;
     expect(
       within(coordPanel).getByText((content) => content.includes("55.300")),
     ).toBeInTheDocument();
@@ -49,11 +49,11 @@ describe("Map page", () => {
     expect(easeSpy).toBeDefined();
 
     const input = getByPlaceholderText(/Ridge, dune, spring/i);
-    await user.type(input, "Aukštaitija Thunder");
+    await user.type(input, "Aukštaitijos Griaustinio");
 
     const aside = getByRole("complementary");
     const listItem = within(aside).getByRole("button", {
-      name: /Aukštaitija Thunder Oaks/i,
+      name: /Aukštaitijos Griaustinio Ąžuolai/i,
     });
     await user.click(listItem);
 
@@ -66,30 +66,30 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole, getByLabelText } = renderWithProviders(<MapPage />);
 
-    const toggleBtn = getByRole("button", { name: /Hide legend/i });
+    const toggleBtn = getByRole("button", { name: /Slėpti legendą/i });
     expect(toggleBtn).toHaveAttribute("aria-expanded", "true");
 
     // Category buttons should be visible initially (use aria-pressed to target legend buttons)
-    const legendPanel = getByLabelText(/Hide legend/i).closest("[class*='absolute']")!;
+    const legendPanel = getByLabelText(/Slėpti legendą/i).closest("[class*='absolute']")!;
     expect(legendPanel.querySelector("[aria-pressed]")).toBeInTheDocument();
 
     // Collapse the legend
     await user.click(toggleBtn);
 
-    const showBtn = getByRole("button", { name: /Show legend/i });
+    const showBtn = getByRole("button", { name: /Rodyti legendą/i });
     expect(showBtn).toHaveAttribute("aria-expanded", "false");
     // Category buttons should be hidden (only the Near me button with aria-pressed remains)
-    const collapsedPanel = getByLabelText(/Show legend/i).closest("[class*='absolute']")!;
+    const collapsedPanel = getByLabelText(/Rodyti legendą/i).closest("[class*='absolute']")!;
     const collapsedPressedButtons = collapsedPanel.querySelectorAll("[aria-pressed]");
     // Only the Near me button should remain
     expect(collapsedPressedButtons.length).toBe(1);
-    expect(collapsedPressedButtons[0].textContent).toMatch(/Near me/i);
+    expect(collapsedPressedButtons[0].textContent).toMatch(/Šalia manęs/i);
 
     // Expand the legend again
     await user.click(showBtn);
 
-    expect(getByRole("button", { name: /Hide legend/i })).toHaveAttribute("aria-expanded", "true");
-    const expandedPanel = getByLabelText(/Hide legend/i).closest("[class*='absolute']")!;
+    expect(getByRole("button", { name: /Slėpti legendą/i })).toHaveAttribute("aria-expanded", "true");
+    const expandedPanel = getByLabelText(/Slėpti legendą/i).closest("[class*='absolute']")!;
     expect(expandedPanel.querySelector("[aria-pressed]")).toBeInTheDocument();
   });
 
@@ -97,7 +97,7 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole } = renderWithProviders(<MapPage />);
 
-    const nearBtn = getByRole("button", { name: /Near me/i });
+    const nearBtn = getByRole("button", { name: /Šalia manęs/i });
     expect(nearBtn).toHaveAttribute("aria-pressed", "false");
 
     await user.click(nearBtn);
@@ -113,7 +113,7 @@ describe("Map page", () => {
     const easeSpy = mapEl.__map?.easeTo;
     expect(easeSpy).toBeDefined();
 
-    await user.click(getByRole("button", { name: /Near me/i }));
+    await user.click(getByRole("button", { name: /Šalia manęs/i }));
 
     await act(async () => {
       expect(geoSuccessCallback).not.toBeNull();
@@ -132,7 +132,7 @@ describe("Map page", () => {
     const { getByRole } = renderWithProviders(<MapPage />);
 
     // Click "Near me" — triggers geolocation request
-    const nearBtn = getByRole("button", { name: /Near me/i });
+    const nearBtn = getByRole("button", { name: /Šalia manęs/i });
     await user.click(nearBtn);
 
     // Simulate geolocation returning coords near Aukštaitija Thunder Oaks (55.3, 26.0)
@@ -144,9 +144,9 @@ describe("Map page", () => {
     });
 
     const aside = getByRole("complementary");
-    // Aukštaitija Thunder Oaks should still be visible (distance ~0)
+    // Aukštaitijos Griaustinio Ąžuolai should still be visible (distance ~0)
     expect(
-      within(aside).getByRole("button", { name: /Aukštaitija Thunder Oaks/i }),
+      within(aside).getByRole("button", { name: /Aukštaitijos Griaustinio Ąžuolai/i }),
     ).toBeInTheDocument();
   });
 
@@ -154,7 +154,7 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole } = renderWithProviders(<MapPage />);
 
-    const nearBtn = getByRole("button", { name: /Near me/i });
+    const nearBtn = getByRole("button", { name: /Šalia manęs/i });
     await user.click(nearBtn);
 
     // Provide position far from any location to filter everything
@@ -171,7 +171,7 @@ describe("Map page", () => {
     expect(locationButtons.length).toBe(0);
 
     // Toggle off — all locations return
-    const activeBtn = getByRole("button", { name: /Near me/i });
+    const activeBtn = getByRole("button", { name: /Šalia manęs/i });
     await user.click(activeBtn);
 
     const restored = within(getByRole("complementary")).getAllByRole("button");
@@ -182,7 +182,7 @@ describe("Map page", () => {
     const user = userEvent.setup();
     const { getByRole } = renderWithProviders(<MapPage />);
 
-    const fullscreenBtn = getByRole("button", { name: /Fullscreen/i });
+    const fullscreenBtn = getByRole("button", { name: /Visas ekranas/i });
     expect(fullscreenBtn).toBeInTheDocument();
 
     // Mock requestFullscreen on the container element

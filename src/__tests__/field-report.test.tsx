@@ -9,10 +9,10 @@ describe("Field report page", () => {
       <FieldReportPage />,
     );
 
-    await user.type(getByLabelText(/Location/i), "Test Hollow");
-    await user.type(getByLabelText(/Description/i), "Quiet grove with moss.");
-    await user.click(getByText(/Send to the Archive/i));
+    await user.type(getByLabelText(/^Vieta$/i), "Test Hollow");
+    await user.type(getByLabelText(/Aprašas/i), "Quiet grove with moss.");
+    await user.click(getByText(/Siųsti į archyvą/i));
 
-    expect(getByText(/Archivists will trace/i)).toBeInTheDocument();
+    expect(getByText(/Archyvarai peržiūrės/i)).toBeInTheDocument();
   });
 });

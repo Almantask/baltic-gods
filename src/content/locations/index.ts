@@ -3,6 +3,7 @@
 
 import * as React from "react";
 import dynamic from "next/dynamic";
+import { DEFAULT_LANGUAGE } from "@/lib/constants";
 import type { Language, LocationEntry, LocationMeta, LocationPoint } from "@/types/content";
 import * as meta from "./meta";
 
@@ -11,7 +12,7 @@ import * as meta from "./meta";
 export const locationEntryById: Record<string, LocationEntry> = {
   "aglona-basilica-site": {
     meta: meta.aglonaBasilicaSiteMeta,
-    Content: dynamic(() => import("./en/aglona-basilica-site.mdx")),
+    Content: dynamic(() => import("./lt/aglona-basilica-site.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/aglona-basilica-site.mdx")),
       lt: dynamic(() => import("./lt/aglona-basilica-site.mdx")),
@@ -20,7 +21,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "aizkraukle-center": {
     meta: meta.aizkraukleCenterMeta,
-    Content: dynamic(() => import("./en/aizkraukle-center.mdx")),
+    Content: dynamic(() => import("./lt/aizkraukle-center.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/aizkraukle-center.mdx")),
       lt: dynamic(() => import("./lt/aizkraukle-center.mdx")),
@@ -29,7 +30,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "alka-hills": {
     meta: meta.alkaHillsMeta,
-    Content: dynamic(() => import("./en/alka-hills.mdx")),
+    Content: dynamic(() => import("./lt/alka-hills.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/alka-hills.mdx")),
       lt: dynamic(() => import("./lt/alka-hills.mdx")),
@@ -38,7 +39,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "alytus-confluence": {
     meta: meta.alytusConfluenceMeta,
-    Content: dynamic(() => import("./en/alytus-confluence.mdx")),
+    Content: dynamic(() => import("./lt/alytus-confluence.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/alytus-confluence.mdx")),
       lt: dynamic(() => import("./lt/alytus-confluence.mdx")),
@@ -47,7 +48,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "anyksciai-forest": {
     meta: meta.anyksciaiForestMeta,
-    Content: dynamic(() => import("./en/anyksciai-forest.mdx")),
+    Content: dynamic(() => import("./lt/anyksciai-forest.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/anyksciai-forest.mdx")),
       lt: dynamic(() => import("./lt/anyksciai-forest.mdx")),
@@ -56,7 +57,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "anyksciai-silelis": {
     meta: meta.anyksciaiSilelisMeta,
-    Content: dynamic(() => import("./en/anyksciai-silelis.mdx")),
+    Content: dynamic(() => import("./lt/anyksciai-silelis.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/anyksciai-silelis.mdx")),
       lt: dynamic(() => import("./lt/anyksciai-silelis.mdx")),
@@ -65,7 +66,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "araisi-lake": {
     meta: meta.araisiLakeMeta,
-    Content: dynamic(() => import("./en/araisi-lake.mdx")),
+    Content: dynamic(() => import("./lt/araisi-lake.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/araisi-lake.mdx")),
       lt: dynamic(() => import("./lt/araisi-lake.mdx")),
@@ -74,7 +75,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "aukstaiciai-lake": {
     meta: meta.aukstaiciaiLakeMeta,
-    Content: dynamic(() => import("./en/aukstaiciai-lake.mdx")),
+    Content: dynamic(() => import("./lt/aukstaiciai-lake.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/aukstaiciai-lake.mdx")),
       lt: dynamic(() => import("./lt/aukstaiciai-lake.mdx")),
@@ -83,7 +84,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "aukstaitija-oaks": {
     meta: meta.aukstaitijaOaksMeta,
-    Content: dynamic(() => import("./en/aukstaitija-oaks.mdx")),
+    Content: dynamic(() => import("./lt/aukstaitija-oaks.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/aukstaitija-oaks.mdx")),
       lt: dynamic(() => import("./lt/aukstaitija-oaks.mdx")),
@@ -92,7 +93,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "balga-fortress": {
     meta: meta.balgaFortressMeta,
-    Content: dynamic(() => import("./en/balga-fortress.mdx")),
+    Content: dynamic(() => import("./lt/balga-fortress.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/balga-fortress.mdx")),
       lt: dynamic(() => import("./lt/balga-fortress.mdx")),
@@ -101,7 +102,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "bauska-belt-curse": {
     meta: meta.bauskaBeltCurseMeta,
-    Content: dynamic(() => import("./en/bauska-belt-curse.mdx")),
+    Content: dynamic(() => import("./lt/bauska-belt-curse.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/bauska-belt-curse.mdx")),
       lt: dynamic(() => import("./lt/bauska-belt-curse.mdx")),
@@ -110,7 +111,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "beverina-castle": {
     meta: meta.beverinaCastleMeta,
-    Content: dynamic(() => import("./en/beverina-castle.mdx")),
+    Content: dynamic(() => import("./lt/beverina-castle.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/beverina-castle.mdx")),
       lt: dynamic(() => import("./lt/beverina-castle.mdx")),
@@ -119,7 +120,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "birstonas-springs": {
     meta: meta.birstonasSpringsMeta,
-    Content: dynamic(() => import("./en/birstonas-springs.mdx")),
+    Content: dynamic(() => import("./lt/birstonas-springs.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/birstonas-springs.mdx")),
       lt: dynamic(() => import("./lt/birstonas-springs.mdx")),
@@ -128,7 +129,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "birute-hill": {
     meta: meta.biruteHillMeta,
-    Content: dynamic(() => import("./en/birute-hill.mdx")),
+    Content: dynamic(() => import("./lt/birute-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/birute-hill.mdx")),
       lt: dynamic(() => import("./lt/birute-hill.mdx")),
@@ -137,7 +138,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "birzai-grove": {
     meta: meta.birzaiGroveMeta,
-    Content: dynamic(() => import("./en/birzai-grove.mdx")),
+    Content: dynamic(() => import("./lt/birzai-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/birzai-grove.mdx")),
       lt: dynamic(() => import("./lt/birzai-grove.mdx")),
@@ -146,7 +147,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "burtnieks-lake": {
     meta: meta.burtnieksLakeMeta,
-    Content: dynamic(() => import("./en/burtnieks-lake.mdx")),
+    Content: dynamic(() => import("./lt/burtnieks-lake.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/burtnieks-lake.mdx")),
       lt: dynamic(() => import("./lt/burtnieks-lake.mdx")),
@@ -155,7 +156,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "cesis-hill": {
     meta: meta.cesisHillMeta,
-    Content: dynamic(() => import("./en/cesis-hill.mdx")),
+    Content: dynamic(() => import("./lt/cesis-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/cesis-hill.mdx")),
       lt: dynamic(() => import("./lt/cesis-hill.mdx")),
@@ -164,7 +165,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "cesvaine-sumpurnu-zeme": {
     meta: meta.cesvaineSumpurnuZemeMeta,
-    Content: dynamic(() => import("./en/cesvaine-sumpurnu-zeme.mdx")),
+    Content: dynamic(() => import("./lt/cesvaine-sumpurnu-zeme.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/cesvaine-sumpurnu-zeme.mdx")),
       lt: dynamic(() => import("./lt/cesvaine-sumpurnu-zeme.mdx")),
@@ -173,7 +174,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "daugava-bends": {
     meta: meta.daugavaBendsMeta,
-    Content: dynamic(() => import("./en/daugava-bends.mdx")),
+    Content: dynamic(() => import("./lt/daugava-bends.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/daugava-bends.mdx")),
       lt: dynamic(() => import("./lt/daugava-bends.mdx")),
@@ -182,7 +183,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "daugmale-hillfort": {
     meta: meta.daugmaleHillfortMeta,
-    Content: dynamic(() => import("./en/daugmale-hillfort.mdx")),
+    Content: dynamic(() => import("./lt/daugmale-hillfort.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/daugmale-hillfort.mdx")),
       lt: dynamic(() => import("./lt/daugmale-hillfort.mdx")),
@@ -191,7 +192,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "dobele-mound": {
     meta: meta.dobeleMoundMeta,
-    Content: dynamic(() => import("./en/dobele-mound.mdx")),
+    Content: dynamic(() => import("./lt/dobele-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/dobele-mound.mdx")),
       lt: dynamic(() => import("./lt/dobele-mound.mdx")),
@@ -200,7 +201,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "druskininkai-mist": {
     meta: meta.druskininkaiMistMeta,
-    Content: dynamic(() => import("./en/druskininkai-mist.mdx")),
+    Content: dynamic(() => import("./lt/druskininkai-mist.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/druskininkai-mist.mdx")),
       lt: dynamic(() => import("./lt/druskininkai-mist.mdx")),
@@ -209,7 +210,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "dubingiai-sanctuary": {
     meta: meta.dubingiaiSanctuaryMeta,
-    Content: dynamic(() => import("./en/dubingiai-sanctuary.mdx")),
+    Content: dynamic(() => import("./lt/dubingiai-sanctuary.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/dubingiai-sanctuary.mdx")),
       lt: dynamic(() => import("./lt/dubingiai-sanctuary.mdx")),
@@ -218,7 +219,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "durbe-site": {
     meta: meta.durbeSiteMeta,
-    Content: dynamic(() => import("./en/durbe-site.mdx")),
+    Content: dynamic(() => import("./lt/durbe-site.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/durbe-site.mdx")),
       lt: dynamic(() => import("./lt/durbe-site.mdx")),
@@ -227,7 +228,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "dzukija-meadow": {
     meta: meta.dzukijaMeadowMeta,
-    Content: dynamic(() => import("./en/dzukija-meadow.mdx")),
+    Content: dynamic(() => import("./lt/dzukija-meadow.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/dzukija-meadow.mdx")),
       lt: dynamic(() => import("./lt/dzukija-meadow.mdx")),
@@ -236,7 +237,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "dzukste-pienava-kurbads": {
     meta: meta.dzukstePienavaKurbadsMeta,
-    Content: dynamic(() => import("./en/dzukste-pienava-kurbads.mdx")),
+    Content: dynamic(() => import("./lt/dzukste-pienava-kurbads.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/dzukste-pienava-kurbads.mdx")),
       lt: dynamic(() => import("./lt/dzukste-pienava-kurbads.mdx")),
@@ -245,7 +246,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "eleja-stone": {
     meta: meta.elejaStoneMeta,
-    Content: dynamic(() => import("./en/eleja-stone.mdx")),
+    Content: dynamic(() => import("./lt/eleja-stone.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/eleja-stone.mdx")),
       lt: dynamic(() => import("./lt/eleja-stone.mdx")),
@@ -254,7 +255,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "erglu-klintis": {
     meta: meta.ergluKlintisMeta,
-    Content: dynamic(() => import("./en/erglu-klintis.mdx")),
+    Content: dynamic(() => import("./lt/erglu-klintis.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/erglu-klintis.mdx")),
       lt: dynamic(() => import("./lt/erglu-klintis.mdx")),
@@ -263,7 +264,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "gauja-corridor": {
     meta: meta.gaujaCorridorMeta,
-    Content: dynamic(() => import("./en/gauja-corridor.mdx")),
+    Content: dynamic(() => import("./lt/gauja-corridor.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/gauja-corridor.mdx")),
       lt: dynamic(() => import("./lt/gauja-corridor.mdx")),
@@ -272,7 +273,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "girgzdute-hill": {
     meta: meta.girgzduteHillMeta,
-    Content: dynamic(() => import("./en/girgzdute-hill.mdx")),
+    Content: dynamic(() => import("./lt/girgzdute-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/girgzdute-hill.mdx")),
       lt: dynamic(() => import("./lt/girgzdute-hill.mdx")),
@@ -281,7 +282,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "grobina-site": {
     meta: meta.grobinaSiteMeta,
-    Content: dynamic(() => import("./en/grobina-site.mdx")),
+    Content: dynamic(() => import("./lt/grobina-site.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/grobina-site.mdx")),
       lt: dynamic(() => import("./lt/grobina-site.mdx")),
@@ -290,7 +291,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "gulbene-ticejumi": {
     meta: meta.gulbeneTicejumiMeta,
-    Content: dynamic(() => import("./en/gulbene-ticejumi.mdx")),
+    Content: dynamic(() => import("./lt/gulbene-ticejumi.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/gulbene-ticejumi.mdx")),
       lt: dynamic(() => import("./lt/gulbene-ticejumi.mdx")),
@@ -299,7 +300,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "heiligenbeil-grove": {
     meta: meta.heiligenbeilGroveMeta,
-    Content: dynamic(() => import("./en/heiligenbeil-grove.mdx")),
+    Content: dynamic(() => import("./lt/heiligenbeil-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/heiligenbeil-grove.mdx")),
       lt: dynamic(() => import("./lt/heiligenbeil-grove.mdx")),
@@ -308,7 +309,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "hill-of-crosses": {
     meta: meta.hillOfCrossesMeta,
-    Content: dynamic(() => import("./en/hill-of-crosses.mdx")),
+    Content: dynamic(() => import("./lt/hill-of-crosses.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/hill-of-crosses.mdx")),
       lt: dynamic(() => import("./lt/hill-of-crosses.mdx")),
@@ -317,7 +318,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "honeda-sanctuary": {
     meta: meta.honedaSanctuaryMeta,
-    Content: dynamic(() => import("./en/honeda-sanctuary.mdx")),
+    Content: dynamic(() => import("./lt/honeda-sanctuary.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/honeda-sanctuary.mdx")),
       lt: dynamic(() => import("./lt/honeda-sanctuary.mdx")),
@@ -326,7 +327,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "ikskile-island": {
     meta: meta.ikskileIslandMeta,
-    Content: dynamic(() => import("./en/ikskile-island.mdx")),
+    Content: dynamic(() => import("./lt/ikskile-island.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/ikskile-island.mdx")),
       lt: dynamic(() => import("./lt/ikskile-island.mdx")),
@@ -335,7 +336,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "imbare-fort": {
     meta: meta.imbareFortMeta,
-    Content: dynamic(() => import("./en/imbare-fort.mdx")),
+    Content: dynamic(() => import("./lt/imbare-fort.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/imbare-fort.mdx")),
       lt: dynamic(() => import("./lt/imbare-fort.mdx")),
@@ -344,7 +345,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "joniskis-grove": {
     meta: meta.joniskisGroveMeta,
-    Content: dynamic(() => import("./en/joniskis-grove.mdx")),
+    Content: dynamic(() => import("./lt/joniskis-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/joniskis-grove.mdx")),
       lt: dynamic(() => import("./lt/joniskis-grove.mdx")),
@@ -353,7 +354,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "jurmala-shore": {
     meta: meta.jurmalaShoreMeta,
-    Content: dynamic(() => import("./en/jurmala-shore.mdx")),
+    Content: dynamic(() => import("./lt/jurmala-shore.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/jurmala-shore.mdx")),
       lt: dynamic(() => import("./lt/jurmala-shore.mdx")),
@@ -362,7 +363,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kaunas-confluence": {
     meta: meta.kaunasConfluenceMeta,
-    Content: dynamic(() => import("./en/kaunas-confluence.mdx")),
+    Content: dynamic(() => import("./lt/kaunas-confluence.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kaunas-confluence.mdx")),
       lt: dynamic(() => import("./lt/kaunas-confluence.mdx")),
@@ -371,7 +372,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kaunas-hearth": {
     meta: meta.kaunasHearthMeta,
-    Content: dynamic(() => import("./en/kaunas-hearth.mdx")),
+    Content: dynamic(() => import("./lt/kaunas-hearth.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kaunas-hearth.mdx")),
       lt: dynamic(() => import("./lt/kaunas-hearth.mdx")),
@@ -380,7 +381,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kauno-marios": {
     meta: meta.kaunoMariosMeta,
-    Content: dynamic(() => import("./en/kauno-marios.mdx")),
+    Content: dynamic(() => import("./lt/kauno-marios.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kauno-marios.mdx")),
       lt: dynamic(() => import("./lt/kauno-marios.mdx")),
@@ -389,7 +390,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kaup-burial": {
     meta: meta.kaupBurialMeta,
-    Content: dynamic(() => import("./en/kaup-burial.mdx")),
+    Content: dynamic(() => import("./lt/kaup-burial.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kaup-burial.mdx")),
       lt: dynamic(() => import("./lt/kaup-burial.mdx")),
@@ -398,7 +399,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kemeri-sanctuary": {
     meta: meta.kemeriSanctuaryMeta,
-    Content: dynamic(() => import("./en/kemeri-sanctuary.mdx")),
+    Content: dynamic(() => import("./lt/kemeri-sanctuary.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kemeri-sanctuary.mdx")),
       lt: dynamic(() => import("./lt/kemeri-sanctuary.mdx")),
@@ -407,7 +408,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kernave-mounds": {
     meta: meta.kernaveMoundsMeta,
-    Content: dynamic(() => import("./en/kernave-mounds.mdx")),
+    Content: dynamic(() => import("./lt/kernave-mounds.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kernave-mounds.mdx")),
       lt: dynamic(() => import("./lt/kernave-mounds.mdx")),
@@ -416,7 +417,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "klaipeda-drift": {
     meta: meta.klaipedaDriftMeta,
-    Content: dynamic(() => import("./en/klaipeda-drift.mdx")),
+    Content: dynamic(() => import("./lt/klaipeda-drift.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/klaipeda-drift.mdx")),
       lt: dynamic(() => import("./lt/klaipeda-drift.mdx")),
@@ -425,7 +426,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "koknese-ford": {
     meta: meta.koknesesFordMeta,
-    Content: dynamic(() => import("./en/koknese-ford.mdx")),
+    Content: dynamic(() => import("./lt/koknese-ford.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/koknese-ford.mdx")),
       lt: dynamic(() => import("./lt/koknese-ford.mdx")),
@@ -434,7 +435,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kolka-surge": {
     meta: meta.kolkaSurgeMeta,
-    Content: dynamic(() => import("./en/kolka-surge.mdx")),
+    Content: dynamic(() => import("./lt/kolka-surge.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kolka-surge.mdx")),
       lt: dynamic(() => import("./lt/kolka-surge.mdx")),
@@ -443,7 +444,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kronvalda-parks-maurs": {
     meta: meta.kronvaldaParksMaursMeta,
-    Content: dynamic(() => import("./en/kronvalda-parks-maurs.mdx")),
+    Content: dynamic(() => import("./lt/kronvalda-parks-maurs.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kronvalda-parks-maurs.mdx")),
       lt: dynamic(() => import("./lt/kronvalda-parks-maurs.mdx")),
@@ -452,7 +453,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "krustpils-mound": {
     meta: meta.krustpilsMoundMeta,
-    Content: dynamic(() => import("./en/krustpils-mound.mdx")),
+    Content: dynamic(() => import("./lt/krustpils-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/krustpils-mound.mdx")),
       lt: dynamic(() => import("./lt/krustpils-mound.mdx")),
@@ -461,7 +462,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "kuldiga-spring": {
     meta: meta.kuldigaSpringMeta,
-    Content: dynamic(() => import("./en/kuldiga-spring.mdx")),
+    Content: dynamic(() => import("./lt/kuldiga-spring.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/kuldiga-spring.mdx")),
       lt: dynamic(() => import("./lt/kuldiga-spring.mdx")),
@@ -470,7 +471,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "labiau-fortress": {
     meta: meta.labiauFortressMeta,
-    Content: dynamic(() => import("./en/labiau-fortress.mdx")),
+    Content: dynamic(() => import("./lt/labiau-fortress.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/labiau-fortress.mdx")),
       lt: dynamic(() => import("./lt/labiau-fortress.mdx")),
@@ -479,7 +480,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "latgale-hive": {
     meta: meta.latgaleHiveMeta,
-    Content: dynamic(() => import("./en/latgale-hive.mdx")),
+    Content: dynamic(() => import("./lt/latgale-hive.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/latgale-hive.mdx")),
       lt: dynamic(() => import("./lt/latgale-hive.mdx")),
@@ -488,7 +489,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "lielupe-confluence": {
     meta: meta.lielupeConfluenceMeta,
-    Content: dynamic(() => import("./en/lielupe-confluence.mdx")),
+    Content: dynamic(() => import("./lt/lielupe-confluence.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/lielupe-confluence.mdx")),
       lt: dynamic(() => import("./lt/lielupe-confluence.mdx")),
@@ -497,7 +498,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "lielvarde-park": {
     meta: meta.lielvardeParkMeta,
-    Content: dynamic(() => import("./en/lielvarde-park.mdx")),
+    Content: dynamic(() => import("./lt/lielvarde-park.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/lielvarde-park.mdx")),
       lt: dynamic(() => import("./lt/lielvarde-park.mdx")),
@@ -506,7 +507,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "limbazu-ezers": {
     meta: meta.limbazuEzersMeta,
-    Content: dynamic(() => import("./en/limbazu-ezers.mdx")),
+    Content: dynamic(() => import("./lt/limbazu-ezers.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/limbazu-ezers.mdx")),
       lt: dynamic(() => import("./lt/limbazu-ezers.mdx")),
@@ -515,7 +516,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "lopaiciai-complex": {
     meta: meta.lopaiciaiComplexMeta,
-    Content: dynamic(() => import("./en/lopaiciai-complex.mdx")),
+    Content: dynamic(() => import("./lt/lopaiciai-complex.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/lopaiciai-complex.mdx")),
       lt: dynamic(() => import("./lt/lopaiciai-complex.mdx")),
@@ -524,7 +525,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "lubana-lake": {
     meta: meta.lubanaLakeMeta,
-    Content: dynamic(() => import("./en/lubana-lake.mdx")),
+    Content: dynamic(() => import("./lt/lubana-lake.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/lubana-lake.mdx")),
       lt: dynamic(() => import("./lt/lubana-lake.mdx")),
@@ -533,7 +534,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "madona-ember": {
     meta: meta.madonaEmberMeta,
-    Content: dynamic(() => import("./en/madona-ember.mdx")),
+    Content: dynamic(() => import("./lt/madona-ember.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/madona-ember.mdx")),
       lt: dynamic(() => import("./lt/madona-ember.mdx")),
@@ -542,7 +543,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "medininkai-castle": {
     meta: meta.medininkaiCastleMeta,
-    Content: dynamic(() => import("./en/medininkai-castle.mdx")),
+    Content: dynamic(() => import("./lt/medininkai-castle.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/medininkai-castle.mdx")),
       lt: dynamic(() => import("./lt/medininkai-castle.mdx")),
@@ -551,7 +552,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "medvegalis-hill": {
     meta: meta.medvegalisHillMeta,
-    Content: dynamic(() => import("./en/medvegalis-hill.mdx")),
+    Content: dynamic(() => import("./lt/medvegalis-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/medvegalis-hill.mdx")),
       lt: dynamic(() => import("./lt/medvegalis-hill.mdx")),
@@ -560,7 +561,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "mezotne-mound": {
     meta: meta.mezotneMoundMeta,
-    Content: dynamic(() => import("./en/mezotne-mound.mdx")),
+    Content: dynamic(() => import("./lt/mezotne-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/mezotne-mound.mdx")),
       lt: dynamic(() => import("./lt/mezotne-mound.mdx")),
@@ -569,7 +570,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "nida-dunes": {
     meta: meta.nidaDunesMeta,
-    Content: dynamic(() => import("./en/nida-dunes.mdx")),
+    Content: dynamic(() => import("./lt/nida-dunes.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/nida-dunes.mdx")),
       lt: dynamic(() => import("./lt/nida-dunes.mdx")),
@@ -578,7 +579,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "pagramantis-oak": {
     meta: meta.pagramantisOakMeta,
-    Content: dynamic(() => import("./en/pagramantis-oak.mdx")),
+    Content: dynamic(() => import("./lt/pagramantis-oak.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/pagramantis-oak.mdx")),
       lt: dynamic(() => import("./lt/pagramantis-oak.mdx")),
@@ -587,7 +588,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "palanga-amber": {
     meta: meta.palangaAmberMeta,
-    Content: dynamic(() => import("./en/palanga-amber.mdx")),
+    Content: dynamic(() => import("./lt/palanga-amber.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/palanga-amber.mdx")),
       lt: dynamic(() => import("./lt/palanga-amber.mdx")),
@@ -596,7 +597,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "panemune-mound": {
     meta: meta.panemuneMoundMeta,
-    Content: dynamic(() => import("./en/panemune-mound.mdx")),
+    Content: dynamic(() => import("./lt/panemune-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/panemune-mound.mdx")),
       lt: dynamic(() => import("./lt/panemune-mound.mdx")),
@@ -605,7 +606,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "panevezys-springs": {
     meta: meta.panevezysSpringsMeta,
-    Content: dynamic(() => import("./en/panevezys-springs.mdx")),
+    Content: dynamic(() => import("./lt/panevezys-springs.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/panevezys-springs.mdx")),
       lt: dynamic(() => import("./lt/panevezys-springs.mdx")),
@@ -614,7 +615,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "platelia-lake": {
     meta: meta.plateliaLakeMeta,
-    Content: dynamic(() => import("./en/platelia-lake.mdx")),
+    Content: dynamic(() => import("./lt/platelia-lake.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/platelia-lake.mdx")),
       lt: dynamic(() => import("./lt/platelia-lake.mdx")),
@@ -623,7 +624,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "pokaini-forest": {
     meta: meta.pokainiForestMeta,
-    Content: dynamic(() => import("./en/pokaini-forest.mdx")),
+    Content: dynamic(() => import("./lt/pokaini-forest.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/pokaini-forest.mdx")),
       lt: dynamic(() => import("./lt/pokaini-forest.mdx")),
@@ -632,7 +633,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "pomeranian-stones": {
     meta: meta.pomeranianStonesMeta,
-    Content: dynamic(() => import("./en/pomeranian-stones.mdx")),
+    Content: dynamic(() => import("./lt/pomeranian-stones.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/pomeranian-stones.mdx")),
       lt: dynamic(() => import("./lt/pomeranian-stones.mdx")),
@@ -641,7 +642,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "puckoriu-aukuras": {
     meta: meta.puckoriuAukurasMeta,
-    Content: dynamic(() => import("./en/puckoriu-aukuras.mdx")),
+    Content: dynamic(() => import("./lt/puckoriu-aukuras.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/puckoriu-aukuras.mdx")),
       lt: dynamic(() => import("./lt/puckoriu-aukuras.mdx")),
@@ -650,7 +651,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "puntukas-boulder": {
     meta: meta.puntukasBoulderMeta,
-    Content: dynamic(() => import("./en/puntukas-boulder.mdx")),
+    Content: dynamic(() => import("./lt/puntukas-boulder.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/puntukas-boulder.mdx")),
       lt: dynamic(() => import("./lt/puntukas-boulder.mdx")),
@@ -659,7 +660,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "ragnit-mound": {
     meta: meta.ragnitMoundMeta,
-    Content: dynamic(() => import("./en/ragnit-mound.mdx")),
+    Content: dynamic(() => import("./lt/ragnit-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/ragnit-mound.mdx")),
       lt: dynamic(() => import("./lt/ragnit-mound.mdx")),
@@ -668,7 +669,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rambynas-hill": {
     meta: meta.rambynasHillMeta,
-    Content: dynamic(() => import("./en/rambynas-hill.mdx")),
+    Content: dynamic(() => import("./lt/rambynas-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rambynas-hill.mdx")),
       lt: dynamic(() => import("./lt/rambynas-hill.mdx")),
@@ -677,7 +678,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rauna-sumpurnene": {
     meta: meta.raunaSumpurneneMeta,
-    Content: dynamic(() => import("./en/rauna-sumpurnene.mdx")),
+    Content: dynamic(() => import("./lt/rauna-sumpurnene.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rauna-sumpurnene.mdx")),
       lt: dynamic(() => import("./lt/rauna-sumpurnene.mdx")),
@@ -686,7 +687,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rezekne-hill": {
     meta: meta.rezekneHillMeta,
-    Content: dynamic(() => import("./en/rezekne-hill.mdx")),
+    Content: dynamic(() => import("./lt/rezekne-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rezekne-hill.mdx")),
       lt: dynamic(() => import("./lt/rezekne-hill.mdx")),
@@ -695,7 +696,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "riga-spires": {
     meta: meta.rigaSpiresMeta,
-    Content: dynamic(() => import("./en/riga-spires.mdx")),
+    Content: dynamic(() => import("./lt/riga-spires.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/riga-spires.mdx")),
       lt: dynamic(() => import("./lt/riga-spires.mdx")),
@@ -704,7 +705,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "romuva-grove": {
     meta: meta.romuvaGroveMeta,
-    Content: dynamic(() => import("./en/romuva-grove.mdx")),
+    Content: dynamic(() => import("./lt/romuva-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/romuva-grove.mdx")),
       lt: dynamic(() => import("./lt/romuva-grove.mdx")),
@@ -713,7 +714,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "romuva-sanctuary": {
     meta: meta.romuvaSanctuaryMeta,
-    Content: dynamic(() => import("./en/romuva-sanctuary.mdx")),
+    Content: dynamic(() => import("./lt/romuva-sanctuary.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/romuva-sanctuary.mdx")),
       lt: dynamic(() => import("./lt/romuva-sanctuary.mdx")),
@@ -722,7 +723,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rumsiskes-museum": {
     meta: meta.rumsiskesMuseumMeta,
-    Content: dynamic(() => import("./en/rumsiskes-museum.mdx")),
+    Content: dynamic(() => import("./lt/rumsiskes-museum.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rumsiskes-museum.mdx")),
       lt: dynamic(() => import("./lt/rumsiskes-museum.mdx")),
@@ -731,7 +732,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rundale-fields": {
     meta: meta.rundaleFieldsMeta,
-    Content: dynamic(() => import("./en/rundale-fields.mdx")),
+    Content: dynamic(() => import("./lt/rundale-fields.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rundale-fields.mdx")),
       lt: dynamic(() => import("./lt/rundale-fields.mdx")),
@@ -740,7 +741,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "rundale-surroundings": {
     meta: meta.rundaleSurroundingsMeta,
-    Content: dynamic(() => import("./en/rundale-surroundings.mdx")),
+    Content: dynamic(() => import("./lt/rundale-surroundings.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/rundale-surroundings.mdx")),
       lt: dynamic(() => import("./lt/rundale-surroundings.mdx")),
@@ -749,7 +750,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sabile-hill": {
     meta: meta.sabileHillMeta,
-    Content: dynamic(() => import("./en/sabile-hill.mdx")),
+    Content: dynamic(() => import("./lt/sabile-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sabile-hill.mdx")),
       lt: dynamic(() => import("./lt/sabile-hill.mdx")),
@@ -758,7 +759,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "salantai-burial": {
     meta: meta.salantaiBurialMeta,
-    Content: dynamic(() => import("./en/salantai-burial.mdx")),
+    Content: dynamic(() => import("./lt/salantai-burial.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/salantai-burial.mdx")),
       lt: dynamic(() => import("./lt/salantai-burial.mdx")),
@@ -767,7 +768,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sambia-peninsula-shrine": {
     meta: meta.sambiaPeninsulaShrineMeta,
-    Content: dynamic(() => import("./en/sambia-peninsula-shrine.mdx")),
+    Content: dynamic(() => import("./lt/sambia-peninsula-shrine.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sambia-peninsula-shrine.mdx")),
       lt: dynamic(() => import("./lt/sambia-peninsula-shrine.mdx")),
@@ -776,7 +777,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "samogitia-stand": {
     meta: meta.samogitiaStandMeta,
-    Content: dynamic(() => import("./en/samogitia-stand.mdx")),
+    Content: dynamic(() => import("./lt/samogitia-stand.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/samogitia-stand.mdx")),
       lt: dynamic(() => import("./lt/samogitia-stand.mdx")),
@@ -785,7 +786,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "satrija-hill": {
     meta: meta.satrijaHillMeta,
-    Content: dynamic(() => import("./en/satrija-hill.mdx")),
+    Content: dynamic(() => import("./lt/satrija-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/satrija-hill.mdx")),
       lt: dynamic(() => import("./lt/satrija-hill.mdx")),
@@ -794,7 +795,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "seimyniskeliai-fort": {
     meta: meta.seimyniskeliaiFortMeta,
-    Content: dynamic(() => import("./en/seimyniskeliai-fort.mdx")),
+    Content: dynamic(() => import("./lt/seimyniskeliai-fort.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/seimyniskeliai-fort.mdx")),
       lt: dynamic(() => import("./lt/seimyniskeliai-fort.mdx")),
@@ -803,7 +804,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "selpils-mound": {
     meta: meta.selpilsMoundMeta,
-    Content: dynamic(() => import("./en/selpils-mound.mdx")),
+    Content: dynamic(() => import("./lt/selpils-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/selpils-mound.mdx")),
       lt: dynamic(() => import("./lt/selpils-mound.mdx")),
@@ -812,7 +813,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "siauliai-hill": {
     meta: meta.siauliaiHillMeta,
-    Content: dynamic(() => import("./en/siauliai-hill.mdx")),
+    Content: dynamic(() => import("./lt/siauliai-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/siauliai-hill.mdx")),
       lt: dynamic(() => import("./lt/siauliai-hill.mdx")),
@@ -821,7 +822,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sigulda-springs": {
     meta: meta.siguldaSpringsMeta,
-    Content: dynamic(() => import("./en/sigulda-springs.mdx")),
+    Content: dynamic(() => import("./lt/sigulda-springs.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sigulda-springs.mdx")),
       lt: dynamic(() => import("./lt/sigulda-springs.mdx")),
@@ -830,7 +831,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sprude-hill": {
     meta: meta.sprudeHillMeta,
-    Content: dynamic(() => import("./en/sprude-hill.mdx")),
+    Content: dynamic(() => import("./lt/sprude-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sprude-hill.mdx")),
       lt: dynamic(() => import("./lt/sprude-hill.mdx")),
@@ -839,7 +840,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "staburags-cliff": {
     meta: meta.staburagsCliffMeta,
-    Content: dynamic(() => import("./en/staburags-cliff.mdx")),
+    Content: dynamic(() => import("./lt/staburags-cliff.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/staburags-cliff.mdx")),
       lt: dynamic(() => import("./lt/staburags-cliff.mdx")),
@@ -848,7 +849,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "stelmuze-oak": {
     meta: meta.stelmuzeOakMeta,
-    Content: dynamic(() => import("./en/stelmuze-oak.mdx")),
+    Content: dynamic(() => import("./lt/stelmuze-oak.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/stelmuze-oak.mdx")),
       lt: dynamic(() => import("./lt/stelmuze-oak.mdx")),
@@ -857,7 +858,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "svendubres-stone": {
     meta: meta.svendubresStoneMeta,
-    Content: dynamic(() => import("./en/svendubres-stone.mdx")),
+    Content: dynamic(() => import("./lt/svendubres-stone.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/svendubres-stone.mdx")),
       lt: dynamic(() => import("./lt/svendubres-stone.mdx")),
@@ -866,7 +867,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sventaragis-valley": {
     meta: meta.sventaragisValleyMeta,
-    Content: dynamic(() => import("./en/sventaragis-valley.mdx")),
+    Content: dynamic(() => import("./lt/sventaragis-valley.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sventaragis-valley.mdx")),
       lt: dynamic(() => import("./lt/sventaragis-valley.mdx")),
@@ -875,7 +876,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sventoji-oaks": {
     meta: meta.sventojiOaksMeta,
-    Content: dynamic(() => import("./en/sventoji-oaks.mdx")),
+    Content: dynamic(() => import("./lt/sventoji-oaks.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sventoji-oaks.mdx")),
       lt: dynamic(() => import("./lt/sventoji-oaks.mdx")),
@@ -884,7 +885,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "sventoji-shrine": {
     meta: meta.sventojiShrineMeta,
-    Content: dynamic(() => import("./en/sventoji-shrine.mdx")),
+    Content: dynamic(() => import("./lt/sventoji-shrine.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/sventoji-shrine.mdx")),
       lt: dynamic(() => import("./lt/sventoji-shrine.mdx")),
@@ -893,7 +894,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "swentomest-grove": {
     meta: meta.swentomestGroveMeta,
-    Content: dynamic(() => import("./en/swentomest-grove.mdx")),
+    Content: dynamic(() => import("./lt/swentomest-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/swentomest-grove.mdx")),
       lt: dynamic(() => import("./lt/swentomest-grove.mdx")),
@@ -902,7 +903,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "talsi-hills": {
     meta: meta.talsiHillsMeta,
-    Content: dynamic(() => import("./en/talsi-hills.mdx")),
+    Content: dynamic(() => import("./lt/talsi-hills.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/talsi-hills.mdx")),
       lt: dynamic(() => import("./lt/talsi-hills.mdx")),
@@ -911,7 +912,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "telsiai-altars": {
     meta: meta.telsiaiAltarsMeta,
-    Content: dynamic(() => import("./en/telsiai-altars.mdx")),
+    Content: dynamic(() => import("./lt/telsiai-altars.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/telsiai-altars.mdx")),
       lt: dynamic(() => import("./lt/telsiai-altars.mdx")),
@@ -920,7 +921,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "tervete-mound": {
     meta: meta.terveteMoundMeta,
-    Content: dynamic(() => import("./en/tervete-mound.mdx")),
+    Content: dynamic(() => import("./lt/tervete-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/tervete-mound.mdx")),
       lt: dynamic(() => import("./lt/tervete-mound.mdx")),
@@ -929,7 +930,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "tilsit-hill": {
     meta: meta.tilsitHillMeta,
-    Content: dynamic(() => import("./en/tilsit-hill.mdx")),
+    Content: dynamic(() => import("./lt/tilsit-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/tilsit-hill.mdx")),
       lt: dynamic(() => import("./lt/tilsit-hill.mdx")),
@@ -938,7 +939,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "truso-emporium": {
     meta: meta.trusoEmporiumMeta,
-    Content: dynamic(() => import("./en/truso-emporium.mdx")),
+    Content: dynamic(() => import("./lt/truso-emporium.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/truso-emporium.mdx")),
       lt: dynamic(() => import("./lt/truso-emporium.mdx")),
@@ -947,7 +948,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "turaida-hill": {
     meta: meta.turaidaHillMeta,
-    Content: dynamic(() => import("./en/turaida-hill.mdx")),
+    Content: dynamic(() => import("./lt/turaida-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/turaida-hill.mdx")),
       lt: dynamic(() => import("./lt/turaida-hill.mdx")),
@@ -956,7 +957,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "turaida-springs": {
     meta: meta.turaidaSpringsMeta,
-    Content: dynamic(() => import("./en/turaida-springs.mdx")),
+    Content: dynamic(() => import("./lt/turaida-springs.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/turaida-springs.mdx")),
       lt: dynamic(() => import("./lt/turaida-springs.mdx")),
@@ -965,7 +966,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "twangste-hill": {
     meta: meta.twangsteHillMeta,
-    Content: dynamic(() => import("./en/twangste-hill.mdx")),
+    Content: dynamic(() => import("./lt/twangste-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/twangste-hill.mdx")),
       lt: dynamic(() => import("./lt/twangste-hill.mdx")),
@@ -974,7 +975,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "tytuvenai-spring": {
     meta: meta.tytuvenaiSpringMeta,
-    Content: dynamic(() => import("./en/tytuvenai-spring.mdx")),
+    Content: dynamic(() => import("./lt/tytuvenai-spring.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/tytuvenai-spring.mdx")),
       lt: dynamic(() => import("./lt/tytuvenai-spring.mdx")),
@@ -983,7 +984,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "valatkoniu-devil-stone": {
     meta: meta.valatkoniuDevilStoneMeta,
-    Content: dynamic(() => import("./en/valatkoniu-devil-stone.mdx")),
+    Content: dynamic(() => import("./lt/valatkoniu-devil-stone.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/valatkoniu-devil-stone.mdx")),
       lt: dynamic(() => import("./lt/valatkoniu-devil-stone.mdx")),
@@ -992,7 +993,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "vecpiebalga-atu327a": {
     meta: meta.vecpiebalgaAtu327aMeta,
-    Content: dynamic(() => import("./en/vecpiebalga-atu327a.mdx")),
+    Content: dynamic(() => import("./lt/vecpiebalga-atu327a.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/vecpiebalga-atu327a.mdx")),
       lt: dynamic(() => import("./lt/vecpiebalga-atu327a.mdx")),
@@ -1001,7 +1002,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "veliuona-mound": {
     meta: meta.veliuonaMoundMeta,
-    Content: dynamic(() => import("./en/veliuona-mound.mdx")),
+    Content: dynamic(() => import("./lt/veliuona-mound.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/veliuona-mound.mdx")),
       lt: dynamic(() => import("./lt/veliuona-mound.mdx")),
@@ -1010,7 +1011,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "ventspils-shore": {
     meta: meta.ventspilsShoreMeta,
-    Content: dynamic(() => import("./en/ventspils-shore.mdx")),
+    Content: dynamic(() => import("./lt/ventspils-shore.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/ventspils-shore.mdx")),
       lt: dynamic(() => import("./lt/ventspils-shore.mdx")),
@@ -1019,7 +1020,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "verkiai-grove": {
     meta: meta.verkiaiGroveMeta,
-    Content: dynamic(() => import("./en/verkiai-grove.mdx")),
+    Content: dynamic(() => import("./lt/verkiai-grove.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/verkiai-grove.mdx")),
       lt: dynamic(() => import("./lt/verkiai-grove.mdx")),
@@ -1028,7 +1029,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "vido-akmuo": {
     meta: meta.vidoAkmuoMeta,
-    Content: dynamic(() => import("./en/vido-akmuo.mdx")),
+    Content: dynamic(() => import("./lt/vido-akmuo.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/vido-akmuo.mdx")),
       lt: dynamic(() => import("./lt/vido-akmuo.mdx")),
@@ -1037,7 +1038,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "vilnius-thread": {
     meta: meta.vilniusThreadMeta,
-    Content: dynamic(() => import("./en/vilnius-thread.mdx")),
+    Content: dynamic(() => import("./lt/vilnius-thread.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/vilnius-thread.mdx")),
       lt: dynamic(() => import("./lt/vilnius-thread.mdx")),
@@ -1046,7 +1047,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "witches-hill": {
     meta: meta.witchesHillMeta,
-    Content: dynamic(() => import("./en/witches-hill.mdx")),
+    Content: dynamic(() => import("./lt/witches-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/witches-hill.mdx")),
       lt: dynamic(() => import("./lt/witches-hill.mdx")),
@@ -1055,7 +1056,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "zagare-stones": {
     meta: meta.zagareStonesMeta,
-    Content: dynamic(() => import("./en/zagare-stones.mdx")),
+    Content: dynamic(() => import("./lt/zagare-stones.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zagare-stones.mdx")),
       lt: dynamic(() => import("./lt/zagare-stones.mdx")),
@@ -1064,7 +1065,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "zaltvyksle-spring": {
     meta: meta.zaltvyksleSpringMeta,
-    Content: dynamic(() => import("./en/zaltvyksle-spring.mdx")),
+    Content: dynamic(() => import("./lt/zaltvyksle-spring.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zaltvyksle-spring.mdx")),
       lt: dynamic(() => import("./lt/zaltvyksle-spring.mdx")),
@@ -1073,7 +1074,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "zemaitija-sky": {
     meta: meta.zemaitijaSkyMeta,
-    Content: dynamic(() => import("./en/zemaitija-sky.mdx")),
+    Content: dynamic(() => import("./lt/zemaitija-sky.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zemaitija-sky.mdx")),
       lt: dynamic(() => import("./lt/zemaitija-sky.mdx")),
@@ -1082,7 +1083,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "zilaiskalns-hill": {
     meta: meta.zilaiskalnsHillMeta,
-    Content: dynamic(() => import("./en/zilaiskalns-hill.mdx")),
+    Content: dynamic(() => import("./lt/zilaiskalns-hill.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zilaiskalns-hill.mdx")),
       lt: dynamic(() => import("./lt/zilaiskalns-hill.mdx")),
@@ -1091,7 +1092,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
   },
   "zuvintas-wetland": {
     meta: meta.zuvintasWetlandMeta,
-    Content: dynamic(() => import("./en/zuvintas-wetland.mdx")),
+    Content: dynamic(() => import("./lt/zuvintas-wetland.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zuvintas-wetland.mdx")),
       lt: dynamic(() => import("./lt/zuvintas-wetland.mdx")),
@@ -1120,13 +1121,13 @@ export function toLocationPoint(metaInfo: LocationMeta, language: Language, fall
   };
 }
 
-export function getLocationPoints(language: Language = "en") {
+export function getLocationPoints(language: Language = DEFAULT_LANGUAGE) {
   return locationEntries.map((entry) => toLocationPoint(entry.meta, language));
 }
 
 export function findLocationPoint(
   id: string,
-  language: Language = "en",
+  language: Language = DEFAULT_LANGUAGE,
   fallback?: LocationPoint,
 ) {
   const metaInfo = locationById[id];
@@ -1134,7 +1135,7 @@ export function findLocationPoint(
   return toLocationPoint(metaInfo, language, fallback);
 }
 
-export function getLocationsForDeity(deitySlug: string, language: Language = "en") {
+export function getLocationsForDeity(deitySlug: string, language: Language = DEFAULT_LANGUAGE) {
   return locationEntries
     .filter((entry) => entry.meta.deity === deitySlug)
     .map((entry) => toLocationPoint(entry.meta, language));

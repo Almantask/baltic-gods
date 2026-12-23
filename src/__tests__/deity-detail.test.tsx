@@ -2,6 +2,7 @@ import userEvent from "@testing-library/user-event";
 import { within } from "@testing-library/react";
 import { DeityDetailContent } from "@/app/pantheon/[slug]/DeityDetailContent";
 import { deities, deityBySlug } from "@/content/deities";
+import { findLocationPoint } from "@/content/locations";
 import { renderWithProviders } from "../testing/render-with-providers";
 
 jest.mock("next/navigation", () => ({
@@ -33,7 +34,7 @@ describe("Deity detail page", () => {
     );
 
     expect(getByRole("heading", { name: /Perkūnas/ })).toBeInTheDocument();
-    expect(getByText(/Lore/)).toBeInTheDocument();
+    expect(getByText(/Padavimai/)).toBeInTheDocument();
   });
 
   it("renders each deity without errors", () => {
@@ -57,13 +58,12 @@ describe("Deity detail page", () => {
     const { getAllByText } = renderWithProviders(
       <DeityDetailContent slug="perkunas" />,
     );
-    const entry = deityBySlug["perkunas"];
-    expect(getAllByText(entry.meta.domain).length).toBeGreaterThan(0);
+    expect(getAllByText("Dievas").length).toBeGreaterThan(0);
   });
 
   it("highlights first location by default", () => {
     const entry = deityBySlug["perkunas"];
-    const firstLocation = entry.meta.locations[0];
+    const firstLocation = findLocationPoint(entry.meta.locations[0].id, "lt", entry.meta.locations[0])!;
     const { getAllByText } = renderWithProviders(
       <DeityDetailContent slug="perkunas" />,
     );
@@ -73,34 +73,37 @@ describe("Deity detail page", () => {
   it("focuses on a category when clicking a legend category", async () => {
     const user = userEvent.setup();
     const entry = deityBySlug["perkunas"];
+    const localizedLocations = entry.meta.locations.map(
+      (loc) => findLocationPoint(loc.id, "lt", loc)!,
+    );
     const { getByRole, getByText } = renderWithProviders(
       <DeityDetailContent slug="perkunas" />,
     );
 
     // Both locations should be visible initially
-    for (const loc of entry.meta.locations) {
+    for (const loc of localizedLocations) {
       expect(getByText(loc.name)).toBeInTheDocument();
     }
 
-    // Find the "Sacred groves" legend button and click it to focus on that category alone
-    const legendButton = getByRole("button", { name: /Sacred groves/i, pressed: true });
+    // Find the "Šventieji miškeliai" (Sacred groves) legend button and click it to focus on that category alone
+    const legendButton = getByRole("button", { name: /Šventieji miškeliai/i, pressed: true });
     expect(legendButton).toHaveAttribute("aria-pressed", "true");
     await user.click(legendButton);
 
     // Sacred groves location should be visible in Points of Interest
-    const sacredGroveLoc = entry.meta.locations.find(
+    const sacredGroveLoc = localizedLocations.find(
       (l) => l.siteType === "Sacred groves",
     )!;
     const aside = getByRole("complementary");
     expect(within(aside).getByText(sacredGroveLoc.name)).toBeInTheDocument();
 
     // The other location (non-Sacred groves) should now be hidden
-    const otherLoc = entry.meta.locations.find(
+    const otherLoc = localizedLocations.find(
       (l) => l.siteType !== "Sacred groves",
     )!;
     expect(within(aside).queryByText(otherLoc.name)).toBeNull();
 
-    // Re-click "Sacred groves" to reset/unfocus back to all categories
+    // Re-click "Šventieji miškeliai" to reset/unfocus back to all categories
     await user.click(legendButton);
     expect(legendButton).toHaveAttribute("aria-pressed", "true");
     expect(within(aside).getByText(sacredGroveLoc.name)).toBeInTheDocument();

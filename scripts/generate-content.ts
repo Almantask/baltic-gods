@@ -5,10 +5,12 @@ import * as path from 'path';
 import * as storiesMetaMap from '../src/content/stories/meta';
 import * as deitiesMetaMap from '../src/content/deities/meta';
 import * as locationsMetaMap from '../src/content/locations/meta';
+import * as festivalsMetaMap from '../src/content/festivals/meta';
 
 const STORIES_DIR = path.join(process.cwd(), 'src/content/stories');
 const DEITIES_DIR = path.join(process.cwd(), 'src/content/deities');
 const LOCATIONS_DIR = path.join(process.cwd(), 'src/content/locations');
+const FESTIVALS_DIR = path.join(process.cwd(), 'src/content/festivals');
 
 // Stories
 function generateStoriesIndex() {
@@ -40,7 +42,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
 
       out += `  "${slug}": {
     meta: meta.${key},
-    Content: ${enImport},
+    Content: ${ltImport},
     contentByLang: {
       en: ${enImport},
       lt: ${ltImport},
@@ -68,6 +70,7 @@ function generateLocationsIndex() {
 
 import * as React from "react";
 import dynamic from "next/dynamic";
+import { DEFAULT_LANGUAGE } from "@/lib/constants";
 import type { Language, LocationEntry, LocationMeta, LocationPoint } from "@/types/content";
 import * as meta from "./meta";
 
@@ -90,7 +93,7 @@ export const locationEntryById: Record<string, LocationEntry> = {
 
       out += `  "${id}": {
     meta: meta.${key},
-    Content: ${enImport},
+    Content: ${ltImport},
     contentByLang: {
       en: ${enImport},
       lt: ${ltImport},
@@ -122,13 +125,13 @@ export function toLocationPoint(metaInfo: LocationMeta, language: Language, fall
   };
 }
 
-export function getLocationPoints(language: Language = "en") {
+export function getLocationPoints(language: Language = DEFAULT_LANGUAGE) {
   return locationEntries.map((entry) => toLocationPoint(entry.meta, language));
 }
 
 export function findLocationPoint(
   id: string,
-  language: Language = "en",
+  language: Language = DEFAULT_LANGUAGE,
   fallback?: LocationPoint,
 ) {
   const metaInfo = locationById[id];
@@ -136,7 +139,7 @@ export function findLocationPoint(
   return toLocationPoint(metaInfo, language, fallback);
 }
 
-export function getLocationsForDeity(deitySlug: string, language: Language = "en") {
+export function getLocationsForDeity(deitySlug: string, language: Language = DEFAULT_LANGUAGE) {
   return locationEntries
     .filter((entry) => entry.meta.deity === deitySlug)
     .map((entry) => toLocationPoint(entry.meta, language));
@@ -201,7 +204,7 @@ export const deityBySlug: Record<string, DeityEntry> = {
 
       out += `  "${slug}": {
     meta: meta.${key},
-    Content: ${enImport},
+    Content: ${ltImport},
     contentByLang: {
       en: ${enImport},
       lt: ${ltImport},
@@ -217,6 +220,69 @@ export const deities: DeityEntry[] = Object.values(deityBySlug);
 `;
 
   const outPath = path.join(DEITIES_DIR, 'index.ts');
+  fs.writeFileSync(outPath, out, 'utf-8');
+  console.log(`✓ Generated ${outPath}`);
+}
+
+// Festivals
+function generateFestivalsIndex() {
+  const metaKeys = Object.keys(festivalsMetaMap).sort((a, b) => {
+    const ma = (festivalsMetaMap as Record<string, { calendarOrder?: number }>)[a];
+    const mb = (festivalsMetaMap as Record<string, { calendarOrder?: number }>)[b];
+    return (ma?.calendarOrder ?? 0) - (mb?.calendarOrder ?? 0);
+  });
+  let out = `// AUTO-GENERATED FILE. DO NOT EDIT DIRECTLY.
+// Run 'npm run generate' to update.
+
+import * as React from "react";
+import dynamic from "next/dynamic";
+import type { FestivalEntry } from "@/types/content";
+import * as meta from "./meta";
+
+(React as unknown as { default?: typeof React }).default ??= React;
+
+export const festivalBySlug: Record<string, FestivalEntry> = {
+`;
+
+  for (const key of metaKeys) {
+    const metaObj = (festivalsMetaMap as Record<string, { slug?: string }>)[key];
+    if (metaObj && metaObj.slug) {
+      const slug = metaObj.slug;
+      const enExists = fs.existsSync(path.join(FESTIVALS_DIR, 'en', slug + '.mdx'));
+      const ltExists = fs.existsSync(path.join(FESTIVALS_DIR, 'lt', slug + '.mdx'));
+      const lvExists = fs.existsSync(path.join(FESTIVALS_DIR, 'lv', slug + '.mdx'));
+
+      const enImport = enExists ? `dynamic(() => import("./en/${slug}.mdx"))` : '() => null';
+      const ltImport = ltExists ? `dynamic(() => import("./lt/${slug}.mdx"))` : enImport;
+      const lvImport = lvExists ? `dynamic(() => import("./lv/${slug}.mdx"))` : enImport;
+
+      out += `  "${slug}": {
+    meta: meta.${key},
+    Content: ${ltImport},
+    contentByLang: {
+      en: ${enImport},
+      lt: ${ltImport},
+      lv: ${lvImport},
+    }
+  },\n`;
+    }
+  }
+
+  out += `};
+
+/** All festivals, ordered through the calendar year. */
+export const festivals: FestivalEntry[] = Object.values(festivalBySlug);
+
+export function getFestivalsForDeity(deitySlug: string): FestivalEntry[] {
+  return festivals.filter((entry) => entry.meta.beings.includes(deitySlug));
+}
+
+export function getFestivalsForLocation(locationId: string): FestivalEntry[] {
+  return festivals.filter((entry) => (entry.meta.locationIds ?? []).includes(locationId));
+}
+`;
+
+  const outPath = path.join(FESTIVALS_DIR, 'index.ts');
   fs.writeFileSync(outPath, out, 'utf-8');
   console.log(`✓ Generated ${outPath}`);
 }
@@ -242,6 +308,7 @@ function run() {
   generateStoriesIndex();
   generateLocationsIndex();
   generateDeitiesIndex();
+  generateFestivalsIndex();
   copyMapLibreAssets();
   console.log("Done!");
 }

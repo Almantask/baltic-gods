@@ -9,6 +9,8 @@ import { DeitySigil, JuostaDivider } from "@/components/BalticMotifs";
 import { DeityLoreBody, type TocHeading } from "@/components/DeityLoreBody";
 import { deityBySlug } from "@/content/deities";
 import { findLocationPoint } from "@/content/locations";
+import { getFestivalsForDeity } from "@/content/festivals";
+import { RelatedFestivals } from "@/components/RelatedFestivals";
 import { useSearchParams } from "next/navigation";
 import {
   useTranslation,
@@ -341,6 +343,8 @@ export function DeityDetailContent({ slug }: { slug: string }) {
           </section>
         </>
       )}
+
+      <RelatedFestivals festivals={getFestivalsForDeity(slug)} />
 
       {(entry.meta.gallery ?? []).length > 0 && (
         <section className="glass rounded-xl p-6 sm:p-8">

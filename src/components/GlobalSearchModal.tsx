@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { filterDeities, filterStories, searchLocations } from "@/lib/search";
+import { filterDeities, filterFestivals, filterStories, searchLocations } from "@/lib/search";
 import { useTranslation } from "@/lib/i18n";
 import { AuseklisMark } from "@/components/BalticMotifs";
 
@@ -39,6 +39,10 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
     () => (trimmed ? filterStories(trimmed).slice(0, 4) : []),
     [trimmed],
   );
+  const festivalResults = useMemo(
+    () => (trimmed ? filterFestivals(trimmed).slice(0, 4) : []),
+    [trimmed],
+  );
   const locationResults = useMemo(
     () => (trimmed ? searchLocations(trimmed, language).slice(0, 4) : []),
     [trimmed, language],
@@ -47,7 +51,10 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
   if (!open) return null;
 
   const hasResults =
-    deityResults.length > 0 || storyResults.length > 0 || locationResults.length > 0;
+    deityResults.length > 0 ||
+    storyResults.length > 0 ||
+    festivalResults.length > 0 ||
+    locationResults.length > 0;
 
   return (
     <div
@@ -139,6 +146,31 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
                         </p>
                         <p className="line-clamp-1 text-xs text-[var(--sand-muted)]">
                           {entry.meta.summary[language]}
+                        </p>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {festivalResults.length > 0 && (
+                <div>
+                  <p className="mb-2 text-xs uppercase tracking-[0.22em] text-amber-200/80">
+                    {strings.nav.festivals}
+                  </p>
+                  <div className="space-y-1.5">
+                    {festivalResults.map((entry) => (
+                      <Link
+                        key={entry.meta.slug}
+                        href={`/festivals/${entry.meta.slug}`}
+                        onClick={onClose}
+                        className="block rounded-lg border border-transparent bg-white/[0.03] px-3 py-2.5 text-sm transition hover:border-amber-200/35 hover:bg-amber-200/[0.06]"
+                      >
+                        <p className="font-serif font-semibold text-amber-50">
+                          {entry.meta.name[language]}
+                        </p>
+                        <p className="line-clamp-1 text-xs text-[var(--sand-muted)]">
+                          {entry.meta.date[language]}
                         </p>
                       </Link>
                     ))}

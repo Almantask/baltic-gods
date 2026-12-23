@@ -1,7 +1,9 @@
 import { deities } from "@/content/deities";
 import { getLocationPoints } from "@/content/locations";
 import { stories } from "@/content/stories";
-import type { DeityEntry, Domain, Language, StoryEntry } from "@/types/content";
+import { festivals } from "@/content/festivals";
+import { DEFAULT_LANGUAGE } from "@/lib/constants";
+import type { DeityEntry, Domain, FestivalEntry, Language, StoryEntry } from "@/types/content";
 
 const normalize = (value: string) => value.toLowerCase().trim();
 
@@ -21,7 +23,7 @@ export function filterDeities({
   });
 }
 
-export function searchLocations(query?: string, language: Language = "en") {
+export function searchLocations(query?: string, language: Language = DEFAULT_LANGUAGE) {
   const normalized = normalize(query ?? "");
   const locations = getLocationPoints(language);
   if (!normalized) return locations;
@@ -48,4 +50,14 @@ export function filterStories(query?: string): StoryEntry[] {
       Object.values(entry.meta.summary).some((v) => v.toLowerCase().includes(normalized))
     );
   });
+}
+
+export function filterFestivals(query?: string): FestivalEntry[] {
+  const normalized = normalize(query ?? "");
+  if (!normalized) return festivals;
+  return festivals.filter(({ meta }) =>
+    [meta.name, meta.altNames, meta.summary, meta.date].some((field) =>
+      Object.values(field).some((v) => v.toLowerCase().includes(normalized)),
+    ),
+  );
 }

@@ -1,4 +1,7 @@
-import type { Domain, SiteCategory } from "@/types/content";
+import type { Domain, Language, SiteCategory } from "@/types/content";
+
+export const DEFAULT_LANGUAGE: Language = "lt";
+export const SUPPORTED_LANGUAGES: readonly Language[] = ["lt", "en", "lv"] as const;
 
 export const domainPalette: Record<Domain, string> = {
   God: "#d6a74f",

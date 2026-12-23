@@ -9,20 +9,20 @@ describe("Location detail content", () => {
       <LocationDetailContent id={target.id} />,
     );
 
-    expect(getByRole("heading", { name: target.name.en })).toBeInTheDocument();
-    expect(getAllByText(target.significance.en).length).toBeGreaterThan(0);
-    expect(getByText(/Field notes/i)).toBeInTheDocument();
-    expect(getByText(/Map preview/i)).toBeInTheDocument();
+    expect(getByRole("heading", { name: target.name.lt })).toBeInTheDocument();
+    expect(getAllByText(target.significance.lt).length).toBeGreaterThan(0);
+    expect(getByText(/Lauko užrašai/i)).toBeInTheDocument();
+    expect(getByText(/Žemėlapio peržiūra/i)).toBeInTheDocument();
   });
 
   it("translates site type label", () => {
     const target = locationMetas.find((meta) => meta.siteType === "Sacred hilltops") ?? locationMetas[0];
     const { getAllByText } = renderWithProviders(
       <LocationDetailContent id={target.id} />,
-      { language: "lt" },
+      { language: "en" },
     );
 
-    expect(getAllByText(/Šventi/).length).toBeGreaterThan(0);
+    expect(getAllByText(target.siteType).length).toBeGreaterThan(0);
   });
 
   it("renders nothing for an unknown location id", () => {

@@ -11,7 +11,7 @@ import * as meta from "./meta";
 export const storyBySlug: Record<string, StoryEntry> = {
   "austeja-and-the-golden-hive": {
     meta: meta.austejaAndTheGoldenHiveMeta,
-    Content: dynamic(() => import("./en/austeja-and-the-golden-hive.mdx")),
+    Content: dynamic(() => import("./lt/austeja-and-the-golden-hive.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/austeja-and-the-golden-hive.mdx")),
       lt: dynamic(() => import("./lt/austeja-and-the-golden-hive.mdx")),
@@ -20,7 +20,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "bangputys-and-the-amber-fleet": {
     meta: meta.bangputysAndTheAmberFleetMeta,
-    Content: dynamic(() => import("./en/bangputys-and-the-amber-fleet.mdx")),
+    Content: dynamic(() => import("./lt/bangputys-and-the-amber-fleet.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/bangputys-and-the-amber-fleet.mdx")),
       lt: dynamic(() => import("./lt/bangputys-and-the-amber-fleet.mdx")),
@@ -29,7 +29,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "egle-queen-of-serpents": {
     meta: meta.egleQueenOfSerpentsMeta,
-    Content: dynamic(() => import("./en/egle-queen-of-serpents.mdx")),
+    Content: dynamic(() => import("./lt/egle-queen-of-serpents.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/egle-queen-of-serpents.mdx")),
       lt: dynamic(() => import("./lt/egle-queen-of-serpents.mdx")),
@@ -38,7 +38,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "gabijas-eternal-hearth": {
     meta: meta.gabijasHearthMeta,
-    Content: dynamic(() => import("./en/gabijas-eternal-hearth.mdx")),
+    Content: dynamic(() => import("./lt/gabijas-eternal-hearth.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/gabijas-eternal-hearth.mdx")),
       lt: dynamic(() => import("./lt/gabijas-eternal-hearth.mdx")),
@@ -47,7 +47,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "giltine-and-the-death-watch": {
     meta: meta.giltineDeathWatchMeta,
-    Content: dynamic(() => import("./en/giltine-and-the-death-watch.mdx")),
+    Content: dynamic(() => import("./lt/giltine-and-the-death-watch.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/giltine-and-the-death-watch.mdx")),
       lt: dynamic(() => import("./lt/giltine-and-the-death-watch.mdx")),
@@ -56,7 +56,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "jurate-and-kastytis": {
     meta: meta.jurateAndKastytisMeta,
-    Content: dynamic(() => import("./en/jurate-and-kastytis.mdx")),
+    Content: dynamic(() => import("./lt/jurate-and-kastytis.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/jurate-and-kastytis.mdx")),
       lt: dynamic(() => import("./lt/jurate-and-kastytis.mdx")),
@@ -65,7 +65,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "medeina-and-the-sacred-hare": {
     meta: meta.medeinaSacredHareMeta,
-    Content: dynamic(() => import("./en/medeina-and-the-sacred-hare.mdx")),
+    Content: dynamic(() => import("./lt/medeina-and-the-sacred-hare.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/medeina-and-the-sacred-hare.mdx")),
       lt: dynamic(() => import("./lt/medeina-and-the-sacred-hare.mdx")),
@@ -74,7 +74,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "perkunas-and-the-devil": {
     meta: meta.perkunasAndTheDevilMeta,
-    Content: dynamic(() => import("./en/perkunas-and-the-devil.mdx")),
+    Content: dynamic(() => import("./lt/perkunas-and-the-devil.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/perkunas-and-the-devil.mdx")),
       lt: dynamic(() => import("./lt/perkunas-and-the-devil.mdx")),
@@ -83,7 +83,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "pukis-and-the-dragon-wealth": {
     meta: meta.pukisWealthMeta,
-    Content: dynamic(() => import("./en/pukis-and-the-dragon-wealth.mdx")),
+    Content: dynamic(() => import("./lt/pukis-and-the-dragon-wealth.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/pukis-and-the-dragon-wealth.mdx")),
       lt: dynamic(() => import("./lt/pukis-and-the-dragon-wealth.mdx")),
@@ -92,7 +92,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "the-wedding-of-saule-and-menulis": {
     meta: meta.sauleAndMenulisMeta,
-    Content: dynamic(() => import("./en/the-wedding-of-saule-and-menulis.mdx")),
+    Content: dynamic(() => import("./lt/the-wedding-of-saule-and-menulis.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/the-wedding-of-saule-and-menulis.mdx")),
       lt: dynamic(() => import("./lt/the-wedding-of-saule-and-menulis.mdx")),
@@ -101,7 +101,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "the-quest-for-ausrine": {
     meta: meta.theQuestForAusrineMeta,
-    Content: dynamic(() => import("./en/the-quest-for-ausrine.mdx")),
+    Content: dynamic(() => import("./lt/the-quest-for-ausrine.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/the-quest-for-ausrine.mdx")),
       lt: dynamic(() => import("./lt/the-quest-for-ausrine.mdx")),
@@ -110,7 +110,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "thunder-oak-of-perkunas": {
     meta: meta.thunderOakMeta,
-    Content: dynamic(() => import("./en/thunder-oak-of-perkunas.mdx")),
+    Content: dynamic(() => import("./lt/thunder-oak-of-perkunas.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/thunder-oak-of-perkunas.mdx")),
       lt: dynamic(() => import("./lt/thunder-oak-of-perkunas.mdx")),
@@ -119,7 +119,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "velnias-and-the-fiddler": {
     meta: meta.velniasAndTheFiddlerMeta,
-    Content: dynamic(() => import("./en/velnias-and-the-fiddler.mdx")),
+    Content: dynamic(() => import("./lt/velnias-and-the-fiddler.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/velnias-and-the-fiddler.mdx")),
       lt: dynamic(() => import("./lt/velnias-and-the-fiddler.mdx")),
@@ -128,7 +128,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "velnio-akmuo": {
     meta: meta.velnioAkmuoMeta,
-    Content: dynamic(() => import("./en/velnio-akmuo.mdx")),
+    Content: dynamic(() => import("./lt/velnio-akmuo.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/velnio-akmuo.mdx")),
       lt: dynamic(() => import("./lt/velnio-akmuo.mdx")),
@@ -137,7 +137,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "the-weaving-of-laima": {
     meta: meta.weavingOfLaimaMeta,
-    Content: dynamic(() => import("./en/the-weaving-of-laima.mdx")),
+    Content: dynamic(() => import("./lt/the-weaving-of-laima.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/the-weaving-of-laima.mdx")),
       lt: dynamic(() => import("./lt/the-weaving-of-laima.mdx")),
@@ -146,7 +146,7 @@ export const storyBySlug: Record<string, StoryEntry> = {
   },
   "zemynas-blessing": {
     meta: meta.zemynasBlessingMeta,
-    Content: dynamic(() => import("./en/zemynas-blessing.mdx")),
+    Content: dynamic(() => import("./lt/zemynas-blessing.mdx")),
     contentByLang: {
       en: dynamic(() => import("./en/zemynas-blessing.mdx")),
       lt: dynamic(() => import("./lt/zemynas-blessing.mdx")),

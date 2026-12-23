@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
 import { useTranslation } from "@/lib/i18n";
+import { SUPPORTED_LANGUAGES } from "@/lib/constants";
 import { AuseklisMark } from "@/components/BalticMotifs";
 import { GlobalSearchModal } from "@/components/GlobalSearchModal";
 
@@ -12,6 +13,7 @@ const navLinks = [
   { href: "/", key: "home" },
   { href: "/pantheon", key: "pantheon" },
   { href: "/stories", key: "stories" },
+  { href: "/festivals", key: "festivals" },
   { href: "/map", key: "map" },
   { href: "/field-report", key: "field" },
 ] as const;
@@ -95,7 +97,7 @@ export function TopNav() {
               </button>
 
               <div className="flex items-center gap-0.5 text-xs tracking-wider">
-                {(["en", "lt", "lv"] as const).map((code) => (
+                {SUPPORTED_LANGUAGES.map((code) => (
                   <button
                     key={code}
                     type="button"
